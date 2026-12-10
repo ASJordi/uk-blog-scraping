@@ -1,5 +1,844 @@
 [
     {
+        "title": "Flu vaccine effectiveness this winter: what the early figures show",
+        "authors": [
+            "Blog Editor"
+        ],
+        "posted_on": "2026-12-10T16:40:38",
+        "categories": [
+            "flu",
+            "Winter"
+        ],
+        "content": [
+            {
+                "content": "Flu viruses change all the time, which is why we update the flu vaccine every year. Sometimes they carry on changing after the vaccine has been made. Scientists call this a \"drifted\" strain, which we had last year and are seeing again this year. The main strain circulating this year is not the same as we saw last year, but that could still change as we move through winter and another strain could become prominent.",
+                "tag": "p"
+            },
+            {
+                "content": "The main strain circulating so far this season is a type of flu called A (H1N1). Over the spring and summer, it changed more than we would usually expect.",
+                "tag": "p"
+            },
+            {
+                "content": "What does this mean for the flu vaccine and how effective is it?",
+                "tag": "h2"
+            },
+            {
+                "content": "The flu vaccine is still protecting people. Our early estimates show it reduces the risk of being admitted to hospital with flu by around:",
+                "tag": "p"
+            },
+            {
+                "content": "Alongside a difference in vaccine effectiveness, there will be multiple factors that contribute to the flu hospitalisation rates that we are seeing this winter. Having a flu vaccine is the best way to help prevent serious illness and can in some cases be the difference between needing hospital treatment and needing to spend time in intensive care (ICU).",
+                "tag": "p"
+            },
+            {
+                "content": "What do these figures mean in real terms?",
+                "tag": "h2"
+            },
+            {
+                "content": "Take 100 children who would have otherwise been hospitalised with flu. The vaccine prevents around 45 of those admissions. For adults aged 18 to 64, it prevents around 35 in every 100. For adults aged 65 and over, it prevents around 25 in every 100.",
+                "tag": "p"
+            },
+            {
+                "content": "Put simply, vaccination could prevent hospital admissions for flu in almost every other child. It could also prevent admissions in around 1 in 3 adults under 65, and 1 in 4 adults aged 65 and over. For people at higher risk, including older people and those with certain long-term health conditions, that can mean thousands fewer people needing hospital care and suffering the effects of a severe flu infection.",
+                "tag": "p"
+            },
+            {
+                "content": "Is this lower than last year?",
+                "tag": "h2"
+            },
+            {
+                "content": "Yes. Protection changes from year to year, depending in part on how closely the vaccine matches the viruses in circulation. The match this year is not as close as we would like, but the vaccine still gives a valuable level of protection against serious illness, especially for those most at risk.",
+                "tag": "p"
+            },
+            {
+                "content": "Why is protection lower for older adults?",
+                "tag": "h2"
+            },
+            {
+                "content": "Older people's immune systems do not work as well as those of younger adults and children, so this is one reason they may respond less strongly to vaccines. This is a well-known effect of ageing. It is why we offer older adults a vaccine designed to give them a stronger immune response.",
+                "tag": "p"
+            },
+            {
+                "content": "Even where protection is lower, the vaccine is still worthwhile as it will still help to prevent hospital admissions.",
+                "tag": "p"
+            },
+            {
+                "content": "Does this mean the vaccine is not working?",
+                "tag": "h2"
+            },
+            {
+                "content": "No. The vaccine is still working and still keeping people out of hospital. Last winter, when we also saw a drifted strain, we estimate the flu vaccine prevented around 100,000 hospital admissions and 7,000 deaths in England.",
+                "tag": "p"
+            },
+            {
+                "content": "The vaccine also protects against 3 types of flu. Protection against the main strain is slightly lower than we would have liked. But the vaccine should still give the expected level of protection against the other 2 types. These are circulating at low levels now and could increase in the coming weeks and months.",
+                "tag": "p"
+            },
+            {
+                "content": "Is it too late to get vaccinated?",
+                "tag": "h2"
+            },
+            {
+                "content": "No. Flu usually peaks in December or January, so there is still time to benefit. Flu is unpredictable, and in previous years different strains have circulated at different points in the same season. The sooner you are vaccinated, the sooner you help to protect yourself.",
+                "tag": "p"
+            },
+            {
+                "content": "If you are eligible, don't delay. Book your flu vaccine now.",
+                "tag": "p"
+            }
+        ],
+        "link": "https://ukhsa.blog.gov.uk/2026/12/10/flu-vaccine-effectiveness-this-winter-what-the-early-figures-show/",
+        "blog": "UK Health Security Agency",
+        "blog_link": "https://ukhsa.blog.gov.uk",
+        "description": "Flu viruses change all the time, which is why we update the flu vaccine every year. Sometimes they carry on changing after the vaccine has been made. Scientists call this a \"drifted\" strain, which we had last year and are \u2026"
+    },
+    {
+        "title": "Latest storm overflow monitoring data for the 2026 bathing water season\u00a0",
+        "authors": [
+            "defrablogs",
+            "Environment Agency"
+        ],
+        "posted_on": "2026-12-10T16:00:00",
+        "categories": [
+            "EDM",
+            "Regulated industry",
+            "Rivers",
+            "storm overflows",
+            "Water",
+            "Water Monitoring"
+        ],
+        "content": [
+            {
+                "content": "Today we have published the latest Event Duration Monitoring (EDM) data for storm overflows associated with designated bathing waters in England. You can view the data in full here: Defra Data Services Platform.\u00a0\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "EDM records the frequency and duration of storm overflow spills. What are storm overflows? Find out here. Event Duration Monitoring (EDM) is the primary source of data (External link) on the performance of storm overflows.\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "This regulatory data, provided to the Environment Agency by water companies following the end of the EDM bathing water reporting season (1 May to 30 September), provides important evidence about the frequency and duration of storm overflow discharges associated with bathing waters. We use it to target further investigation and regulatory action, inform improvements and investment, and work with water companies and local organisations ahead of the next bathing season.\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "What does the 2026 data show about storm overflows near bathing waters in general?\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "The 2026 EDM bathing season data shows an average of 3.7 spills per storm overflow, compared with 5.9 in 2025. The average duration per spill was 1.9 hours, down from 2.8 hours in 2025.\u00a0\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "Alongside the decreases in average spill count and average duration, the latest data shows total monitored spill events of 4,697 and total spill duration of 8,926 hours in 2026.\u00a0 Compared with 2025, this represents 31% fewer spill events and a 54% decrease in total spill duration.\u00a0\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "These reductions need to be considered in the context of the exceptionally dry weather during 2026, when fewer storm overflow discharges would be expected. The 2026 bathing season reporting period was exceptionally dry, with England receiving 66% of the long-term average of rainfall during the reporting period.\u00a0 Storm overflows are more likely to operate during periods of rainfall, so fewer spills would be expected during prolonged dry weather. At the same time, more dry days provide more opportunities to identify spills occurring during dry conditions.\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "The 2026 data also includes 13 new bathing waters and 121 additional storm overflows, meaning more data has been captured on spills near designated bathing waters.\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "The EDM data we receive from water companies for the bathing season are a sub-set of the EDM Annual Return data for all storm overflows, which is published by the Environment Agency each March.\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "What does Event Duration Monitoring data tell us about bathing water quality?\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "Bathing water quality in England has improved significantly over recent decades, reflecting sustained investment, stronger regulation and long-term action by the Environment Agency and our partners. While there is still more to do, monitoring and published data help show where improvements are being made and where further action is needed. Find out more in the\u00a0\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "\u00a02026 Bathing water classifications blog.\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "Storm overflows are one of several factors that can affect bathing water quality.\u00a0 Agricultural runoff, urban drainage, misconnections and wildlife can all play a part. This means EDM data should not be viewed on its own as a measure of bathing water quality or classification. The Environment Agency considers it alongside water-quality monitoring and other environmental evidence to understand pressures at individual sites and determine what action is needed.\u00a0\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "What is the Environment Agency doing to drive improvements in storm overflows?\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "We are taking action to reduce the impact of storm overflows. Through the Water Industry National Environment Programme, the Environment Agency sets out the environmental improvements water companies need to deliver. These requirements form part of the \u00a322.1 billion programme of environmental investment being delivered by water companies between 2025 and 2030, including around \u00a310.2 billion for storm overflow improvements.\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "Alongside this investment, we are strengthening how storm overflows are regulated, including introducing spill-frequency thresholds into permits, using EDM and other evidence to identify potential non-compliance, and investigating spills that occur during dry weather.\u00a0\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "Cleaning up bathing waters takes more than action on storm overflows. Water companies, farmers, local councils and communities all have a part to play, and we will keep working with them to drive improvements.\u00a0\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "Find out more\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "You can view the regulatory EDM 2026 Bathing Season data returns here: Regulatory EDM 2026 Bathing Season return\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "You can find the latest available Environment Agency information about designated bathing waters, including monitoring results and annual classifications, on Swimfo.\u00a0",
+                "tag": "p"
+            }
+        ],
+        "link": "https://environmentagency.blog.gov.uk/2026/12/10/latest-storm-overflow-monitoring-data-for-the-2026-bathing-water-season/",
+        "blog": "Environment Agency: For homes and habitats.",
+        "blog_link": "https://environmentagency.blog.gov.uk",
+        "description": "Today we have published the latest Event Duration Monitoring (EDM) data for storm overflows associated with designated bathing waters in England. You can view the data in full here: Defra Data Services Platform.\u00a0\u00a0 EDM records the frequency and duration of \u2026"
+    },
+    {
+        "title": "The Grade 7 shift: what changes when you become a senior delivery manager",
+        "authors": [
+            "Laura Chilcott, Head of Profession for Delivery Managment"
+        ],
+        "posted_on": "2026-12-10T13:16:42",
+        "categories": [
+            "Agile",
+            "Careers",
+            "Community of Practice",
+            "delivery management",
+            "multidisciplinary teams"
+        ],
+        "content": [
+            {
+                "content": "As Head of Profession for Delivery Management, I work with people across Digital, Data and Technology, from those with a \u2018new DM\u2019 twinkle in their eye to those ready to move\u00a0 into Senior Civil Servant roles. I\u2019ve spent more than 20 years in delivery roles, learning the craft at every level, and I know from experience how big the step from Senior Executive Officer (SEO) to Grade 7 can feel.",
+                "tag": "p"
+            },
+            {
+                "content": "We\u2019re expecting to recruit more delivery managers in 2027, including many at Grade 7. So now feels like a good time to share what I expect of senior delivery managers at DfE and what that means in practice.",
+                "tag": "p"
+            },
+            {
+                "content": "At the Department for Education (DfE), stepping up to Grade 7 means taking responsibility for more complex work, using your judgement and making a difference beyond your immediate team. ",
+                "tag": "p"
+            },
+            {
+                "content": "So what does that look like?",
+                "tag": "h2"
+            },
+            {
+                "content": "1. You don't just manage delivery. You take responsibility for outcomes.",
+                "tag": "h3"
+            },
+            {
+                "content": "At Grade 7, we expect you to see well beyond the next milestone. We expect you to understand what your team is trying to achieve, why it matters and how it supports wider organisational priorities. Use that understanding to make decisions.",
+                "tag": "p"
+            },
+            {
+                "content": "Imagine your team delivers everything it promised, but the evidence shows the product still isn\u2019t meeting users\u2019 needs. Are you delivering successfully? Not necessarily. Ask whether you\u2019re working on the right things and be ready to lead your team in a change of direction.",
+                "tag": "p"
+            },
+            {
+                "content": "2. You don't just solve problems. You stop them coming back.",
+                "tag": "h3"
+            },
+            {
+                "content": "Removing blockers is part of every delivery manager\u2019s job. At Grade 7, we expect you to find out why they keep happening and address the cause.",
+                "tag": "p"
+            },
+            {
+                "content": "If another team regularly delays your work, chasing a commitment or finding a workaround might get you through this month. To stop the delays recurring, work with that team to find out whether the problem is competing priorities, capacity or how decisions are made. You need to be ready to influence people who don\u2019t report to you or work in your team.",
+                "tag": "p"
+            },
+            {
+                "content": "3. You don't wait for direction. You help shape it.",
+                "tag": "h3"
+            },
+            {
+                "content": "You\u2019ll still work within DfE\u2019s priorities, and some decisions will sit with senior leaders. We expect you to bring judgement, ideas and recommendations. Not just problems.",
+                "tag": "p"
+            },
+            {
+                "content": "If you know a deadline is unrealistic, gather the evidence, explain the options and recommend a way forward. That gives senior leaders what they need to make an informed choice, even when the conversation is difficult.",
+                "tag": "p"
+            },
+            {
+                "content": "4. You don't just lead a team. You develop people.",
+                "tag": "h3"
+            },
+            {
+                "content": "At Grade 7, we expect you to help other people grow, whether or not you manage them, or they work in your direct team. Draw on your own hard-earned delivery management experience to mentor other delivery managers, coach a colleague through a difficult situation, give honest feedback, share what you\u2019ve learned with the wider delivery community or take time out to teach others.",
+                "tag": "p"
+            },
+            {
+                "content": "The aim is to help others build the confidence to make their own decisions.",
+                "tag": "p"
+            },
+            {
+                "content": "5. You don't just understand the bigger picture. You act on it.",
+                "tag": "h3"
+            },
+            {
+                "content": "At Grade 7, we expect you to understand how your work connects to the wider organisation, from DfE\u2019s priorities to the people who use our services.",
+                "tag": "p"
+            },
+            {
+                "content": "Imagine your team is about to build an online form for schools, but another team already runs a service that schools use for similar requests. Working in partnership with your product manager, you bring both teams together to check whether the existing service could meet both needs. If it can, you recommend adapting it and dropping the separate build. This reuse gives schools one place to go, leaves DfE with one service to maintain and crucially makes better use of taxpayers\u2019 money. You\u2019ve seen the bigger picture, and you\u2019ve acted on it.",
+                "tag": "p"
+            },
+            {
+                "content": "6. You don't just work within the system. You help improve it.",
+                "tag": "h3"
+            },
+            {
+                "content": "Some governance and processes protect delivery. Others make it harder than it needs to be. A senior delivery manager can tell the difference and act on it. That might mean challenging an unnecessary approval or improving how teams plan together.",
+                "tag": "p"
+            },
+            {
+                "content": "At Grade 7, you should be helping the organisation get better at delivering, not just getting better at navigating its problems.",
+                "tag": "p"
+            },
+            {
+                "content": "How Expectations Change at Grade 7",
+                "tag": "h2"
+            },
+            {
+                "content": "These questions aren\u2019t exclusive to Grade 7. Every delivery manager should be proactive and focused on outcomes. What changes at Grade 7 is the level of independence, complexity, influence and impact we expect you to demonstrate consistently.",
+                "tag": "p"
+            },
+            {
+                "content": "Thinking about becoming a senior delivery manager?",
+                "tag": "h3"
+            },
+            {
+                "content": "Whether you\u2019re an SEO delivery manager or coming from another profession, it\u2019s a chance to solve difficult problems and influence how important public services are delivered. You don\u2019t have to work it all out alone: the DfE Delivery Management community of practice offers mentoring, coaching and opportunities to learn from others.",
+                "tag": "p"
+            },
+            {
+                "content": "What if you're not there yet?",
+                "tag": "h3"
+            },
+            {
+                "content": "Nobody arrives at any grade knowing everything, especially if they're moving into digital delivery from another professions. The step up from SEO to Grade 7 is a big one, so start with one question: Where am I already making a difference beyond my immediate teams, and where could I do more? Pick one area to develop and talk it through with your manager, Head of Profession or another colleague.",
+                "tag": "p"
+            },
+            {
+                "content": "Further reading",
+                "tag": "h3"
+            }
+        ],
+        "link": "https://dfedigital.blog.gov.uk/2026/12/10/the-grade-7-shift-what-changes-when-you-become-a-senior-delivery-manager/",
+        "blog": "DfE Digital, Data and Technology",
+        "blog_link": "https://dfedigital.blog.gov.uk",
+        "description": "As Head of Profession for Delivery Management, I work with people across Digital, Data and Technology, from those with a \u2018new DM\u2019 twinkle in their eye to those ready to move\u00a0 into Senior Civil Servant roles. I\u2019ve spent more than \u2026"
+    },
+    {
+        "title": "Building resilience to wildlife disease in England: Publication of the refreshed England Wildlife Disease Strategy",
+        "authors": [
+            "Sophie Templer"
+        ],
+        "posted_on": "2026-12-10T11:49:54",
+        "categories": [
+            "Biosecurity",
+            "Wildlife"
+        ],
+        "content": [
+            {
+                "content": "Many of us will have seen the devastating impact of avian influenza on our internationally significant seabird populations, \u00a0and the loss of many of our cherished red squirrels to squirrel pox.",
+                "tag": "p"
+            },
+            {
+                "content": "But the impacts can reach far beyond the individual animal. The health of our wildlife is interconnected with the health of the environment, human health and wellbeing, \u00a0and the health and welfare of other animals.",
+                "tag": "p"
+            },
+            {
+                "content": "Wildlife disease can therefore have a wide range of impacts, including effects on biodiversity, the survival of threatened species, and the health of farmed animals and the economy that relies on them.",
+                "tag": "p"
+            },
+            {
+                "content": "That is why the updated England Wildlife Disease Strategy, published today, matters. It sets out how we will work together to better understand, prevent, prepare for and respond to disease threats affecting wildlife in England.",
+                "tag": "p"
+            },
+            {
+                "content": "Why an update was needed",
+                "tag": "p"
+            },
+            {
+                "content": "The 2009 England Wildlife Health Strategy gave government and stakeholders a framework for working together to reduce the impacts of wildlife diseases. Its core principles of proportionate, evidence-based action and collaboration remain just as relevant today. But a lot has changed since then.",
+                "tag": "p"
+            },
+            {
+                "content": "We now have new structures and partnerships for wildlife disease surveillance, risk assessment and response.",
+                "tag": "p"
+            },
+            {
+                "content": "The wider policy context has also developed, with the UK Biological Security Strategy embedding a One Health approach that recognises the connections between environmental, plant, animal and human health. The Environmental Improvement Plan 2025 also places nature recovery and stronger biosecurity among the government\u2019s priorities.",
+                "tag": "p"
+            },
+            {
+                "content": "The updated strategy brings together this work and sets out a clearer approach to managing wildlife disease in England.",
+                "tag": "p"
+            },
+            {
+                "content": "An end-to-end approach to wildlife disease",
+                "tag": "p"
+            },
+            {
+                "content": "One of the key changes in the updated strategy is a greater focus on resilience to disease, and being better prepared to respond quickly when outbreaks occur.",
+                "tag": "p"
+            },
+            {
+                "content": "The 2009 strategy had a strong focus on surveillance and mitigation of the impacts of disease, which are often the most effective actions available due to the difficulties of controlling the spread of disease in a natural environment.",
+                "tag": "p"
+            },
+            {
+                "content": "However, emerging diseases have shown us that crisis management principles, which are normally applied to disease control in kept animals, can also be beneficial for disease threats affecting wildlife.",
+                "tag": "p"
+            },
+            {
+                "content": "For example, Batrachochytrium salamandrivorans, a fungal disease affecting newts and salamanders, has caused severe declines in wild populations in Europe. Evidence shows that disease control measures such as systematic testing, habitat modifications, and disease control zones, and being better prepared to carry these out as soon as disease is detected, can help to halt the spread of disease.",
+                "tag": "p"
+            },
+            {
+                "content": "Preparedness and response are key features of crisis management approaches such as government\u2019s established Resilience Cycle.",
+                "tag": "p"
+            },
+            {
+                "content": "The updated strategy now follows this cycle, which takes us through anticipating and assessing potential threats, preventing and preparing for them, responding when incidents occur and supporting recovery afterwards.",
+                "tag": "p"
+            },
+            {
+                "content": "Crucially, it also includes learning from what happened so we can be better prepared next time.",
+                "tag": "p"
+            },
+            {
+                "content": "This matters because wildlife disease can be complex and unpredictable. Early detection can help us spot emerging threats, but an effective response also relies on bringing together the right expertise, having plans and capabilities ready and being able to adapt as the evidence changes.",
+                "tag": "p"
+            },
+            {
+                "content": "Additionally, prevention of disease at the cause, which includes having a holistic understanding of the factors contributing to disease, can further reduce impacts and save resources.",
+                "tag": "p"
+            },
+            {
+                "content": "The bigger picture",
+                "tag": "p"
+            },
+            {
+                "content": "Detecting disease does not automatically mean government should intervene.",
+                "tag": "p"
+            },
+            {
+                "content": "Disease can be a natural part of wildlife populations, and animals can live alongside pathogens without becoming ill. But animals that are already in poor health or under stress can be more vulnerable.",
+                "tag": "p"
+            },
+            {
+                "content": "This means disease should not be considered in isolation. Pressures such as habitat degradation and climate change can also affect wildlife health, and decisions on when and how to intervene need to take this wider picture into account.",
+                "tag": "p"
+            },
+            {
+                "content": "The updated strategy explains more clearly when government intervention may be needed to protect biodiversity and threatened species from the impacts of disease, alongside the other key considerations such as protection of human health and the wider economy.",
+                "tag": "p"
+            },
+            {
+                "content": "The strategy recognises how wildlife disease fits into the broader picture, and that actions to address it are inherently linked with ongoing environmental and conservation work.",
+                "tag": "p"
+            },
+            {
+                "content": "This stronger connection between wildlife disease, biodiversity and species recovery is particularly important as we work towards the goals in the Environmental Improvement Plan for thriving plants and wildlife and enhanced biosecurity.",
+                "tag": "p"
+            },
+            {
+                "content": "Working together",
+                "tag": "p"
+            },
+            {
+                "content": "One of the strongest themes running through the strategy is partnership.",
+                "tag": "p"
+            },
+            {
+                "content": "Wildlife disease is an issue that crosses organisational, geographical and sector boundaries, and no single organisation can manage wildlife disease alone.",
+                "tag": "p"
+            },
+            {
+                "content": "Depending on the issue, the response might involve Defra, the Animal and Plant Health Agency, the Centre for Environment, Fisheries and Aquaculture Science, Natural England, local authorities, researchers, conservation organisations, wildlife rescue centres, landowners, local communities and members of the public.",
+                "tag": "p"
+            },
+            {
+                "content": "This network of people and organisations holds invaluable expertise and capabilities that are vital for detecting threats, understanding their impacts and enacting proportionate responses. The strategy lays out who might be involved at different stages of wildlife disease management, including where action might be led by stakeholders, government, or both.",
+                "tag": "p"
+            },
+            {
+                "content": "The strategy itself was developed in collaboration with delivery partners, veterinary and scientific experts and sector stakeholders.",
+                "tag": "p"
+            },
+            {
+                "content": "The new strategy gives us an up-to-date framework for that shared effort. It is about being prepared, using the best available evidence and working across organisational boundaries so that when wildlife disease threatens animals, people or nature, we are better equipped to act.",
+                "tag": "p"
+            },
+            {
+                "content": "Read the England Wildlife Disease Strategy on GOV.UK.",
+                "tag": "p"
+            }
+        ],
+        "link": "https://defraenvironment.blog.gov.uk/2026/12/10/building-resilience-to-wildlife-disease-in-england-publication-of-the-refreshed-england-wildlife-disease-strategy/",
+        "blog": "Environment",
+        "blog_link": "https://defraenvironment.blog.gov.uk",
+        "description": "The updated strategy, published today, shows us how we can manage wildlife disease through collaboration, evidence and action."
+    },
+    {
+        "title": "Civil Service strengthens support for victims of domestic abuse and stalking",
+        "authors": [
+            "Simon Claydon"
+        ],
+        "posted_on": "2026-12-10T10:54:00",
+        "categories": [
+            "UK Civil Service"
+        ],
+        "content": [
+            {
+                "content": "Simon Claydon, Civil Service Workforce Director, highlights the importance of supporting civil servants who are experiencing domestic abuse or stalking.",
+                "tag": "p"
+            },
+            {
+                "content": "Supporting civil servants",
+                "tag": "h3"
+            },
+            {
+                "content": "We want our workplace to be a safe, compassionate and supportive environment for anyone impacted by domestic abuse or stalking.",
+                "tag": "p"
+            },
+            {
+                "content": "Last year, the government published the landmark \u201cFreedom from Violence and Abuse: a cross-government strategy to build a safer society for women and girls\u201d and a parallel Freedom from violence and abuse: men and boys explanatory note recognising that men and boys can also experience abusive and violent crimes. To support this, the Civil Service has refreshed its model domestic abuse guidance, and issued new model guidance on stalking and special leave for victims. Additional workplace training tools are also in development.",
+                "tag": "p"
+            },
+            {
+                "content": "Managers, colleagues and senior leaders can all play a vital role in fostering a supportive environment. Practical support begins with offering a discreet and listening ear while signposting employees towards sources of help - such as HR, the Employee Assistance Programme and specialist helplines. Civil servants can contact The Charity for Civil Servants which can provide financial and other support to people impacted by domestic abuse.",
+                "tag": "p"
+            },
+            {
+                "content": "Departments can also provide support through flexible working hours, temporary relocation, special leave and targeted wellbeing help. Look for support on your departmental intranet, speak to HR or ask your manager.",
+                "tag": "p"
+            },
+            {
+                "content": "Andrew, a male civil servant who was a victim of domestic abuse has bravely shared his experience of being supported by the Civil Service.",
+                "tag": "p"
+            },
+            {
+                "content": "\u2018From the moment I disclosed the abuse I\u2019d been suffering to my line manager, their empathy, kindness and support had helped me navigate a challenging and complicated home life, a demanding day job, and a long-term career.",
+                "tag": "p"
+            },
+            {
+                "content": "My needs at various points have been different and their support has responded to these challenges. They have connected me with professional domestic abuse agencies, given me flexibility to attend appointments and support my children through their recovery, and put in place appropriate support such as counselling, coaching and workplace adjustments.",
+                "tag": "p"
+            },
+            {
+                "content": "They have shown me kindness at a time when my self-esteem was at rock bottom. The sense of being valued and cared about was transformative.\u2019",
+                "tag": "p"
+            },
+            {
+                "content": "Bea, a female civil servant who was a victim of domestic abuse, bravely shared:",
+                "tag": "p"
+            },
+            {
+                "content": "\u2018Disclosing that I was experiencing abuse was incredibly difficult, but the response from my line manager, team and department made a massive difference. I was listened to, given time to process what had happened and supported to work flexibly from a place where I felt safe. At a time when so much felt uncertain, feeling heard, believed and supported at work meant more than I can put into words.\u2019",
+                "tag": "p"
+            },
+            {
+                "content": "National helplines",
+                "tag": "h3"
+            },
+            {
+                "content": "In an emergency, always call the police by dialling 999. National helplines include:",
+                "tag": "p"
+            },
+            {
+                "content": "Domestic abuse and stalking is everyone\u2019s business. Every survivor deserves to be seen, heard and supported. We urge anyone in the Civil Service or beyond who needs help to reach out today.",
+                "tag": "p"
+            }
+        ],
+        "link": "https://civilservice.blog.gov.uk/2026/12/10/civil-service-strengthens-support-for-victims-of-domestic-abuse-and-stalking/",
+        "blog": "Civil Service",
+        "blog_link": "https://civilservice.blog.gov.uk",
+        "description": "Simon Claydon, Civil Service Workforce Director, highlights the importance of supporting civil servants who are experiencing domestic abuse or stalking. Today is part of the 16 days of activism against gender-based violence. This annual initiative aims to challenge harmful attitudes, \u2026"
+    },
+    {
+        "title": "UK/US pharma partnership: what you need to know",
+        "authors": [
+            "DHSC Media Team"
+        ],
+        "posted_on": "2026-12-10T10:08:40",
+        "categories": [
+            "Medicines"
+        ],
+        "content": [
+            {
+                "content": "Researching new approaches to medicines value to help patients access innovative treatments",
+                "tag": "p"
+            },
+            {
+                "content": "Earlier this year, the Government announced a package of pilots and research projects, developed through a joint Government-industry \"Sprint\" Taskforce following confirmation of the UK-US pharmaceuticals partnership.",
+                "tag": "p"
+            },
+            {
+                "content": "The work aims to explore new approaches to medicines pricing, access and adoption, helping NHS patients benefit from innovative medicines faster and more fairly, while supporting a competitive UK life sciences sector.",
+                "tag": "p"
+            },
+            {
+                "content": "Led by NHS England and NICE, the pilots are now moving from design into implementation, alongside two longer-term research projects examining how we assess the value of medicines.",
+                "tag": "p"
+            },
+            {
+                "content": "This article explains the work underway to develop these two research projects, what they will explore and how it will help inform the future medicines environment.",
+                "tag": "p"
+            },
+            {
+                "content": "Why are we exploring new approaches to medicines value?",
+                "tag": "p"
+            },
+            {
+                "content": "Innovative medicines can deliver benefits that extend beyond improvements in patients' health and savings to the NHS. They might also help people remain in or return to work, support unpaid carers, improve educational outcomes and contribute to wider economic growth.",
+                "tag": "p"
+            },
+            {
+                "content": "It is important that we understand where these benefits may be realised and how they can then be recognised appropriately when decisions are made about the value of medicines.",
+                "tag": "p"
+            },
+            {
+                "content": "The research projects will help build the evidence needed to explore how medicines are assessed, funded and adopted, including whether existing approaches remain appropriate and where there may be opportunities for improvement.",
+                "tag": "p"
+            },
+            {
+                "content": "How are we exploring the value of medicines for rare diseases?",
+                "tag": "p"
+            },
+            {
+                "content": "NICE is taking forward dedicated research through its Health Technology Assessment Innovation Laboratory (HTA Lab) to examine whether its approaches to valuing medicines for rare diseases remain appropriate.",
+                "tag": "p"
+            },
+            {
+                "content": "Medicines for rare diseases can present particular challenges for existing methods of assessing value. This research will explore whether the current framework captures their benefits in a timely and proportionate way, and whether alternative approaches could be feasible.",
+                "tag": "p"
+            },
+            {
+                "content": "The project will consider both the Technology Appraisal and Highly Specialised Technologies routes, exploring a range of potential options, from maintaining and strengthening our existing approach to making more fundamental changes to how we assess treatments for rare diseases.",
+                "tag": "p"
+            },
+            {
+                "content": "The work is deliberately exploratory. The HTA Lab provides a space to test ideas and approaches outside live evaluations, working with experts, stakeholders and system partners.",
+                "tag": "p"
+            },
+            {
+                "content": "It does not prejudge the outcome or commit NICE to changing its methods. Any future changes to NICE's methods would need to follow its established processes, including public consultation where appropriate.",
+                "tag": "p"
+            },
+            {
+                "content": "The project began in autumn 2026 and is expected to run for approximately 2 years, although outputs may be published throughout this timeframe. Wider stakeholder engagement including lived experience and specialist expertise will help to shape the work as it develops.",
+                "tag": "p"
+            },
+            {
+                "content": "How could medicines deliver wider societal and economic benefits?",
+                "tag": "p"
+            },
+            {
+                "content": "In parallel, the Department of Health and Social Care (DHSC) is developing an independently led research programme examining how the wider societal and economic value of medicines and vaccines could be measured and potentially reflected in value assessments. DHSC intends to commission the research through the National Institute for Health and Care Research (NIHR).",
+                "tag": "p"
+            },
+            {
+                "content": "This recognises that the benefits of some clinically-effective treatments can extend beyond direct improvements in health and savings to the NHS.",
+                "tag": "p"
+            },
+            {
+                "content": "The research will examine a range of wider benefits, including:",
+                "tag": "p"
+            },
+            {
+                "content": "It will explore how these benefits can be defined, measured and valued robustly, as well as the practical and methodological challenges of incorporating them into decision-making.",
+                "tag": "p"
+            },
+            {
+                "content": "The research will also consider lessons from international approaches, whether wider benefits could be reflected within existing NICE and Joint Committee on Vaccination and Immunisation (JCVI) processes, or whether alternative frameworks might be needed.",
+                "tag": "p"
+            },
+            {
+                "content": "Importantly, it will examine the potential implications for different patients and health conditions, NHS expenditure and wider public spending, as well as the equity considerations involved.",
+                "tag": "p"
+            },
+            {
+                "content": "This work will complement the productivity pilot already being taken forward through NICE, which is testing the feasibility of recognising the value of medicines in helping people remain in or return to work within evaluations. Evidence from that pilot is intended to inform the wider research programme.",
+                "tag": "p"
+            },
+            {
+                "content": "What happens next?",
+                "tag": "p"
+            },
+            {
+                "content": "The pilots and research projects will generate evidence progressively, rather than waiting for a single final report.",
+                "tag": "p"
+            },
+            {
+                "content": "The two research projects are anticipated to report their findings in 2028. Their findings will support future discussions on ways to support access to innovative medicines, as part of reaching our wider target to increase spending on innovative medicines as a proportion of GDP.",
+                "tag": "p"
+            },
+            {
+                "content": "Ultimately, our objective is a medicines environment that recognises innovation appropriately, supports a thriving UK life sciences sector and, most importantly, enables NHS patients to benefit from effective new medicines rapidly and fairly in every part of the country.",
+                "tag": "p"
+            }
+        ],
+        "link": "https://healthmedia.blog.gov.uk/2026/12/10/uk-us-pharma-partnership-what-you-need-to-know/",
+        "blog": "Department of Health and Social Care Media Centre",
+        "blog_link": "https://healthmedia.blog.gov.uk",
+        "description": "Researching new approaches to medicines value to help patients access innovative treatments Earlier this year, the Government announced a package of pilots and research projects, developed through a joint Government-industry \"Sprint\" Taskforce following confirmation of the UK-US pharmaceuticals partnership. The \u2026"
+    },
+    {
+        "title": "The importance of science advisory councils",
+        "authors": [
+            "cstsecretariat"
+        ],
+        "posted_on": "2026-12-10T09:10:05",
+        "categories": [
+            "CST Blog"
+        ],
+        "content": [
+            {
+                "content": "Each year, the European science, technology and innovation councils meet to compare approaches and share lessons on approaches to advising government. This year the Swiss Science Council hosted the meeting in Bern on 12 and 13 November.",
+                "tag": "p"
+            },
+            {
+                "content": "Councils across Europe differ in make-up and remit, but meeting regularly allows us to learn from what works elsewhere and share what works well for us.",
+                "tag": "p"
+            },
+            {
+                "content": "Different remits but a shared challenge",
+                "tag": "h3"
+            },
+            {
+                "content": "A recurring question through this meeting was: \u201cwhen AI can produce a policy brief in seconds, how can a science council demonstrate value to decision makers?\u201d",
+                "tag": "p"
+            },
+            {
+                "content": "Advisory councils offer something unique. Their value lies in their ability to provide discourse, challenge assumptions, and create space for informed debate based on evidence.",
+                "tag": "p"
+            },
+            {
+                "content": "Lesson one: The process is as important as the output",
+                "tag": "h3"
+            },
+            {
+                "content": "Co-designing advice with policymakers, and meeting them where they are, gets the best results. Some councils have government representatives embedded in their membership, others focus on consulting political and independent stakeholders through interviews and workshops. In both situations, the councils achieve something that AI can\u2019t replicate \u2013 opportunities for discussion with experts.",
+                "tag": "p"
+            },
+            {
+                "content": "With AI changing so much of how we work, we should reflect on where engagement adds more than a document as the sole end product.",
+                "tag": "p"
+            },
+            {
+                "content": "Lesson two: Balance credibility, legitimacy and salience",
+                "tag": "h3"
+            },
+            {
+                "content": "Much of the discussion was framed around councils striking a balancing act between credibility, legitimacy and salience.",
+                "tag": "p"
+            },
+            {
+                "content": "This is a delicate balance to get right. On the one hand, a council with little connection to government risks having its advice overlooked. On the other hand, close integration with decision makers brings very high impact, but the agenda is largely set by political leadership. Meanwhile, the middle ground risks \u201cadvice theatre\u201d: advice that is selectively heeded or used to justify decisions already taken.",
+                "tag": "p"
+            },
+            {
+                "content": "Credibility should always be the cornerstone of sound science advice \u2013 without it, councils have no leverage. It is the \u2018foot in the door\u2019 that builds trust with decision makers and makes way for flexibility down the line on topic choices.",
+                "tag": "p"
+            },
+            {
+                "content": "CST shows how this balance can work in practice. It is an independent council, providing impartial, evidence-based advice directly to the Prime Minister and Cabinet. But it stays connected to government through consultation on its work programme and taking commissions on advice from the Prime Minister and other ministers. Once advice is delivered, members engage with ministers and officials to support its implementation, which helps keep CST\u2019s advice salient.",
+                "tag": "p"
+            },
+            {
+                "content": "Find out more about CST\u2019s ways of working on the CST website.",
+                "tag": "p"
+            }
+        ],
+        "link": "https://cst.blog.gov.uk/2026/12/10/the-importance-of-science-advisory-councils/",
+        "blog": "Council for Science and Technology",
+        "blog_link": "https://cst.blog.gov.uk",
+        "description": "The CST secretariat reflect on this year's meeting of European science advisory councils in Bern and what it means for science advice in the UK."
+    },
+    {
+        "title": "Building Content Club: a community for content designers",
+        "authors": [
+            "Tom Hebbert \u2013 Content Designer, DWP",
+            "Roger Wyatt \u2013 Senior Content Designer, Cabinet Office Digital",
+            "Steven Shukor \u2013 Principal Content Designer, Home Office"
+        ],
+        "posted_on": "2026-12-10T09:00:00",
+        "categories": [
+            "Community",
+            "Content Design"
+        ],
+        "content": [
+            {
+                "content": "Content designers in search of a community",
+                "tag": "h2"
+            },
+            {
+                "content": "For several years, there was a popular annual conference for UK public sector content designers called ConCon. This content conference was a highlight of the content design year and a place to learn about industry trends, share best practice, and network. Those who attended have fond memories of these events. The last ConCon ran as an online only event during the pandemic.",
+                "tag": "p"
+            },
+            {
+                "content": "Content teams have grown and the larger departments now have content design communities of practice. There\u2019s still immense value in coming together across government to learn, share, and reuse. Events allow us to build community and develop our practice together.",
+                "tag": "p"
+            },
+            {
+                "content": "Content Club",
+                "tag": "h2"
+            },
+            {
+                "content": "The cross-government Content Club aims to fill the void left by the ending of ConCon. Content Clubs are quarterly online talks on a specific topic, open to anyone with an interest in content across the public sector. Each Content Club lasts for one hour and recordings are shared after the live event.",
+                "tag": "p"
+            },
+            {
+                "content": "The idea of Content Club began as an initiative of the Home Office content design community. It evolved out of a successful series of content meetups on the topic of style guides that ran during 2024 and 2025. Surveys from attendees at the style guide meetups revealed a strong desire for a cross-government event covering a much wider range of content design topics.",
+                "tag": "p"
+            },
+            {
+                "content": "Volunteers assemble!",
+                "tag": "h2"
+            },
+            {
+                "content": "Content Club is run by a working group of volunteers from across central and local government. This working group meets every month to discuss possible topics and speakers for future talks. We bring our ideas to the table and review feedback from previous events.",
+                "tag": "p"
+            },
+            {
+                "content": "The key voluntary role for each talk is the theme lead. The theme lead works with the guest speaker to build out the theme of the talk. Volunteering for the different aspects of event management, including hosting and promoting the events, is a great professional development opportunity for everyone in the working group. Volunteering has connected us with content design colleagues beyond our own departments and introduced us to some of the thought leaders in content design.",
+                "tag": "p"
+            },
+            {
+                "content": "Working as a team across government has its challenges. The most significant challenge has been finding the right collaborative tools for everyone in the working group to access.",
+                "tag": "p"
+            },
+            {
+                "content": "Building momentum",
+                "tag": "h2"
+            },
+            {
+                "content": "Content Club launched in April 2025 when over 300 attendees joined for a talk and interactive activity led by form design specialist Caroline Jarrett. Attendee numbers for subsequent live events have maintained this momentum and audience engagement is high. Themes covered so far include:",
+                "tag": "p"
+            },
+            {
+                "content": "Content Club is now well into its second year. Feedback from attendees for the October 2026 talk told us that 64% of attendees are finding the Content Club talks \u2018extremely useful\u2019. The Halloween theme gave this popular session a distinctive identity. We\u2019re exploring how future events could use themes to create a similarly strong identity.",
+                "tag": "p"
+            },
+            {
+                "content": "We think Content Club can serve as a model for other Government Digital and Data professions who are interested in creating a cross-government community. It involves work, but finding a group of committed volunteers lessens the load and turns it into a shared task. Reach out to us through the UK Government Digital Slack if you want to find out more.",
+                "tag": "p"
+            },
+            {
+                "content": "Content club is an expanding online community bringing content designers together to learn, connect and strengthen our profession. We\u2019re just getting started.",
+                "tag": "p"
+            }
+        ],
+        "link": "https://designnotes.blog.gov.uk/2026/12/10/building-content-club-a-community-for-content-designers/",
+        "blog": "Design in government",
+        "blog_link": "https://designnotes.blog.gov.uk",
+        "description": "Now in its second year, Content Club is a volunteer-run cross-government community for content designers to learn and share."
+    },
+    {
         "title": "Less than one in five Options Assessments quantitatively assesses a genuinely different policy option",
         "authors": [
             "Stephen Gibson, RPC Chair"
