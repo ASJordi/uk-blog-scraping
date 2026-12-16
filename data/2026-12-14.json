@@ -1,5 +1,1281 @@
 [
     {
+        "title": "MHRA-NICE aligned pathway: your questions answered",
+        "authors": [
+            "Jenna Dilkes",
+            "Stephen Maddocks"
+        ],
+        "posted_on": "2026-12-15T17:15:37",
+        "categories": [
+            "aligned pathway",
+            "Integrated Scientific Advice",
+            "NICE"
+        ],
+        "content": [
+            {
+                "content": "As the MHRA and NICE collaborate more closely, we answer your most frequently asked questions about confidentiality and independence.",
+                "tag": "p"
+            },
+            {
+                "content": "Since we launched the aligned pathway and integrated scientific advice service in April 2026, we\u2019ve consistently heard the same 2 questions from companies: how do we protect confidential information, and how do we keep our decisions independent? Here, we explain the safeguards we\u2019ve put in place as the Medicines and Healthcare products Regulatory Agency (MHRA) and NICE continue to work more closely together.",
+                "tag": "p"
+            },
+            {
+                "content": "Why information sharing matters",
+                "tag": "h2"
+            },
+            {
+                "content": "Closer collaboration between the MHRA and NICE sits at the heart of the aligned pathway and integrated scientific advice service. It allows us to coordinate scheduling, align timelines and provide companies with a smoother, more predictable experience. We recognise that sharing information between 2 separate organisations naturally raises questions about how commercially sensitive data is handled, and we want to be clear and transparent about our approach.",
+                "tag": "p"
+            },
+            {
+                "content": "Consent to share information",
+                "tag": "h2"
+            },
+            {
+                "content": "Companies with a product scheduled to the aligned pathway, or accessing integrated scientific advice, are invited to provide their consent for the MHRA and NICE to share relevant information about their product. This may include product pipeline details (such as those registered on UK PharmaScan), anticipated regulatory and health technology assessment timelines, and relevant evidence generation plans (integrated scientific advice only). This consent underpins how we coordinate scheduling and provide aligned advice.Providing consent is not compulsory. However, companies that choose not to consent should be aware that this may limit our ability to fully align scheduling and advice, which could affect how smoothly a product progresses through the aligned pathway. For example, without knowing when marketing authorisation is expected, we cannot manage same-day publication of MHRA and NICE decisions. We may also be unable to confirm optimal NICE submission timings as accurately as we would like or help avoid conflicting scientific advice between our 2 organisations.Feedback from the initial integrated scientific advice projects has been positive; companies have described MHRA and NICE\u2019s ability to compare notes and provide aligned advice on areas such as endpoints and patient populations, as a key benefit.",
+                "tag": "p"
+            },
+            {
+                "content": "What stays confidential",
+                "tag": "h2"
+            },
+            {
+                "content": "Commercially sensitive information, such as detailed company data discussed during NICE committee meetings or any technical information submitted to the respective organisations, continues to be handled under strict confidentiality protocols regardless of whether a company has consented to information sharing.",
+                "tag": "p"
+            },
+            {
+                "content": "How confidentiality is maintained in public committee meetings",
+                "tag": "h2"
+            },
+            {
+                "content": "When following the aligned pathway, NICE appraisal committee meetings take place in public before marketing authorisation is granted. NICE can also publish draft and final draft guidance before the MHRA makes its decision, but any NICE recommendations remain subject to marketing authorisation. This process is a significant shift from the usual pathway to market access therefore we understand why companies want reassurance that this does not compromise confidentiality. Where commercially sensitive information needs to be discussed, this takes place in a private session, exactly as it always has. Nothing commercially sensitive is shared in the public part of a NICE committee meeting.This means companies can be confident that bringing committee meetings forward does not change how their sensitive information is protected; it simply changes the timing of the discussion relative to marketing authorisation.",
+                "tag": "p"
+            },
+            {
+                "content": "Prioritising confidentiality and transparency",
+                "tag": "h2"
+            },
+            {
+                "content": "As NICE and the MHRA continue to work more closely together, maintaining both confidentiality and transparency remains central to how we operate. Each organisation retains its own independent evaluation standards and decision-making processes, and robust data-sharing agreements ensure sensitive information is handled appropriately throughout. While the pathway is one part of a broader ecosystem, our ambition is that over time, it will make a significant contribution to speeding up NHS adoption of new medicines.",
+                "tag": "p"
+            },
+            {
+                "content": "Get involved",
+                "tag": "h2"
+            },
+            {
+                "content": "If you\u2019d like to discuss whether your product is suitable for the aligned pathway, contact scheduling@nice.org.uk. For further information on the operational information sharing programme, please contact partnerships@mhra.gov.uk.To access integrated scientific advice, visit GOV.UK to find out which type of advice suits your needs and submit a request form. Companies can get in touch with NICE Advice for an informal discussion if they are considering using the integrated scientific advice service.",
+                "tag": "p"
+            }
+        ],
+        "link": "https://medregs.blog.gov.uk/2026/12/15/mhra-nice-aligned-pathway-your-questions-answered/",
+        "blog": "MedRegs",
+        "blog_link": "https://medregs.blog.gov.uk",
+        "description": "As the MHRA and NICE collaborate more closely, we answer your most frequently asked questions about confidentiality and independence. Since we launched the aligned pathway and integrated scientific advice service in April 2026, we\u2019ve consistently heard the same 2 questions \u2026"
+    },
+    {
+        "title": "UKHSA Request A Lab Test Alpha Assessment",
+        "authors": [
+            "sreedevisharma"
+        ],
+        "posted_on": "2026-12-15T15:13:57",
+        "categories": [
+            "Alpha",
+            "Service assessments"
+        ],
+        "content": [
+            {
+                "content": "From: DHSCAssessment date: 03/12/2026Stage: Alpha assessmentResult: GreenService provider: UKHSA",
+                "tag": "p"
+            },
+            {
+                "content": "Service description",
+                "tag": "h2"
+            },
+            {
+                "content": "This service aims to solve the problem of:",
+                "tag": "p"
+            },
+            {
+                "content": "Service users",
+                "tag": "h2"
+            },
+            {
+                "content": "This service is for:",
+                "tag": "p"
+            },
+            {
+                "content": "The plan also identifies Results viewers and recipients. Secondary groups include Governance stakeholders, Information governance contacts and Laboratory managers.Within these groups, the service distinguishes clinical test selection, request form completion and send-away work; specimen reception, administrative Data Entry and detailed Biomedical Scientist book-in; and clinical Results use versus operational Results retrieval and transfer.The wider service includes public-health and surveillance users, customer/portal administration, support and system-to-system requesting. Their inclusion in a particular Alpha task or future release must be stated explicitly. Listing a group does not establish that it has participated in research or tested the prototype.",
+                "tag": "p"
+            },
+            {
+                "content": "Things the service team has done well:",
+                "tag": "h2"
+            },
+            {
+                "content": "Report contents",
+                "tag": "h2"
+            },
+            {
+                "content": "1. Understand users and their needs",
+                "tag": "h2"
+            },
+            {
+                "content": "Decision",
+                "tag": "h3"
+            },
+            {
+                "content": "The service was rated green for point 1 of the Standard.",
+                "tag": "p"
+            },
+            {
+                "content": "Optional advice to help the service team continually improve the service.",
+                "tag": "p"
+            },
+            {
+                "content": "2. Solve a whole problem for users",
+                "tag": "h2"
+            },
+            {
+                "content": "Decision",
+                "tag": "h3"
+            },
+            {
+                "content": "The service was rated green for point 2 of the Standard.",
+                "tag": "p"
+            },
+            {
+                "content": "3. Provide a joined-up experience across all channels",
+                "tag": "h2"
+            },
+            {
+                "content": "Decision",
+                "tag": "h3"
+            },
+            {
+                "content": "The service was rated green for point 3 of the Standard.",
+                "tag": "p"
+            },
+            {
+                "content": "4. Make the service simple to use",
+                "tag": "h2"
+            },
+            {
+                "content": "Decision",
+                "tag": "h3"
+            },
+            {
+                "content": "The service was rated green for point 4 of the Standard.",
+                "tag": "p"
+            },
+            {
+                "content": "Optional advice to help the service team continually improve the service.",
+                "tag": "p"
+            },
+            {
+                "content": "5. Make sure everyone can use the service",
+                "tag": "h2"
+            },
+            {
+                "content": "Decision",
+                "tag": "h3"
+            },
+            {
+                "content": "The service was rated green for point 5 of the Standard.",
+                "tag": "p"
+            },
+            {
+                "content": "Optional advice to help the service team continually improve the service.",
+                "tag": "p"
+            },
+            {
+                "content": "6. Have a multidisciplinary team",
+                "tag": "h2"
+            },
+            {
+                "content": "Decision",
+                "tag": "h3"
+            },
+            {
+                "content": "The service was rated green for point 6 of the Standard.",
+                "tag": "p"
+            },
+            {
+                "content": "Optional advice to help the service team continually improve the service.",
+                "tag": "p"
+            },
+            {
+                "content": "7. Use agile ways of working",
+                "tag": "h2"
+            },
+            {
+                "content": "Decision",
+                "tag": "h3"
+            },
+            {
+                "content": "The service was rated green for point 7 of the Standard.",
+                "tag": "p"
+            },
+            {
+                "content": "8. Iterate and improve frequently",
+                "tag": "h2"
+            },
+            {
+                "content": "Decision",
+                "tag": "h3"
+            },
+            {
+                "content": "The service was rated green for point 8 of the Standard.",
+                "tag": "p"
+            },
+            {
+                "content": "Optional advice to help the service team continually improve the service.",
+                "tag": "p"
+            },
+            {
+                "content": "9. Create a secure service which protects users\u2019 privacy",
+                "tag": "h2"
+            },
+            {
+                "content": "Decision",
+                "tag": "h3"
+            },
+            {
+                "content": "The service was rated green for point 9 of the Standard.",
+                "tag": "p"
+            },
+            {
+                "content": "Optional advice to help the service team continually improve the service.",
+                "tag": "p"
+            },
+            {
+                "content": "10. Define what success looks like and publish performance data",
+                "tag": "h2"
+            },
+            {
+                "content": "Decision",
+                "tag": "h3"
+            },
+            {
+                "content": "The service was rated green for point 10 of the Standard.",
+                "tag": "p"
+            },
+            {
+                "content": "Optional advice to help the service team continually improve the service.",
+                "tag": "p"
+            },
+            {
+                "content": "11. Choose the right tools and technology",
+                "tag": "h2"
+            },
+            {
+                "content": "Decision",
+                "tag": "h3"
+            },
+            {
+                "content": "The service was rated green for point 11 of the Standard.",
+                "tag": "p"
+            },
+            {
+                "content": "Optional advice to help the service team continually improve the service.",
+                "tag": "p"
+            },
+            {
+                "content": "12. Make new source code open",
+                "tag": "h2"
+            },
+            {
+                "content": "Decision",
+                "tag": "h3"
+            },
+            {
+                "content": "The service was rated green for point 12 of the Standard.",
+                "tag": "p"
+            },
+            {
+                "content": "Optional advice to help the service team continually improve the service.",
+                "tag": "p"
+            },
+            {
+                "content": "13. Use and contribute to open standards, common components and patterns",
+                "tag": "h2"
+            },
+            {
+                "content": "Decision",
+                "tag": "h3"
+            },
+            {
+                "content": "The service was rated green for point 13 of the Standard.",
+                "tag": "p"
+            },
+            {
+                "content": "Optional advice to help the service team continually improve the service.",
+                "tag": "p"
+            },
+            {
+                "content": "14. Operate a reliable service",
+                "tag": "h2"
+            },
+            {
+                "content": "Decision",
+                "tag": "h3"
+            },
+            {
+                "content": "The service was rated green for point 14 of the Standard.",
+                "tag": "p"
+            },
+            {
+                "content": "Optional advice to help the service team continually improve the service.",
+                "tag": "p"
+            }
+        ],
+        "link": "https://digitalhealth.blog.gov.uk/2026/12/15/ukhsa-request-a-lab-test-alpha-assessment/",
+        "blog": "Digital health and social care",
+        "blog_link": "https://digitalhealth.blog.gov.uk",
+        "description": "Read the alpha report for the Request A Lab Test From UKHSA"
+    },
+    {
+        "title": "Advancing autonomous technology in the maritime sector",
+        "authors": [
+            "Leanne Cassidy"
+        ],
+        "posted_on": "2026-12-15T15:02:07",
+        "categories": [
+            "UK Maritime Innovation Hub"
+        ],
+        "content": [
+            {
+                "content": "Developments in maritime autonomy and remote operations were the focus of a recent MCA event bringing together maritime innovators, industry specialists and the regulator.",
+                "tag": "p"
+            },
+            {
+                "content": "Organised by the Maritime and Coastguard Agency\u2019s (MCA) UK Maritime Innovation Hub, the event explored developments in autonomous vessel technology and regulations, and the importance of collaboration in supporting innovation across the maritime industry.",
+                "tag": "p"
+            },
+            {
+                "content": "Formally introduced in April 2026, the UK Maritime Innovation Hub helps organisations developing new maritime technologies, including autonomous and remotely operated vessels engage with the MCA on regulatory matters.",
+                "tag": "p"
+            },
+            {
+                "content": "Among the 40 attendees were those working on maritime autonomous surface ships (MASS). The event provided an opportunity to network and discuss remote operations from both regulatory and industry perspectives.",
+                "tag": "p"
+            },
+            {
+                "content": "The event was co-hosted at the National Oceanography Centre (NOC) in Southampton, a leading oceanographic institution. It has its own Innovation Hub which supports collaboration between researchers, industry and organisations developing marine technologies. A focus of the event was to encourage businesses developing new technologies to engage with the MCA early in the innovation process, helping the MCA identify relevant regulatory issues, evidence needs and suitable routes for trials, survey, approval or certification as the technology develops.",
+                "tag": "p"
+            },
+            {
+                "content": "Jonty Slater, Assistant Director of the MCA\u2019s UK Maritime Innovation Hub, said:",
+                "tag": "p"
+            },
+            {
+                "content": "Stuart Baker, Chief Executive of Maritime Solent and Chair of the UK Maritime Regions Network, attended the event. He said:",
+                "tag": "p"
+            },
+            {
+                "content": "Representatives from MSE International also attended, with an interest in exploring the future of maritime autonomy.",
+                "tag": "p"
+            },
+            {
+                "content": "Andr\u00e9 Cocuccio, Commercial Director of MSE International, said:",
+                "tag": "p"
+            },
+            {
+                "content": "The UK Maritime Innovation Hub is exploring opportunities for further events across the UK to continue these conversations and strengthen engagement with the maritime sector.",
+                "tag": "p"
+            },
+            {
+                "content": "Find out more about the UK Maritime Innovation Hub.",
+                "tag": "p"
+            }
+        ],
+        "link": "https://insidemca.blog.gov.uk/2026/12/15/advancing-autonomous-technology-in-the-maritime-sector/",
+        "blog": "Inside MCA",
+        "blog_link": "https://insidemca.blog.gov.uk",
+        "description": "Maritime innovators, industry specialists and the regulator came together to discuss maritime autonomy."
+    },
+    {
+        "title": "New videos: practical tips to help complete SFI actions successfully",
+        "authors": [
+            "Graham Higgins"
+        ],
+        "posted_on": "2026-12-15T14:51:05",
+        "categories": [
+            "Farming and Countryside Team",
+            "Sustainable Farming Incentive",
+            "Things we're doing",
+            "Ways to get involved"
+        ],
+        "content": [
+            {
+                "content": "Understanding your responsibilities for a Sustainable Farming Incentive (SFI) action - and how to implement it on your farm - is important.",
+                "tag": "p"
+            },
+            {
+                "content": "To help, we\u2019ve made three new videos offering practical advice on how to successfully establish and manage:",
+                "tag": "p"
+            },
+            {
+                "content": "These are the three SFI actions where farmers have commonly experienced issues when completing the action.",
+                "tag": "p"
+            },
+            {
+                "content": "The videos take you out onto farm to look at what successful delivery can look like in practice, including choosing the right location, establishing and managing the actions, and keeping appropriate evidence.",
+                "tag": "p"
+            },
+            {
+                "content": "They apply for any farmer, grower or land manager completing these actions through SFI24 or SFI26.",
+                "tag": "p"
+            },
+            {
+                "content": "The videos complement the full SFI guidance and provide visual information and advice on establishing and managing these actions. It's important to check and comply with the full SFI guidance on GOV.UK before carrying out work and consider how best to implement\u00a0actions on your farm.",
+                "tag": "p"
+            },
+            {
+                "content": "Scroll down this post for a quick overview of what each video covers, and to watch the full YouTube videos.",
+                "tag": "p"
+            },
+            {
+                "content": "Please do share the videos with your colleagues and neighbours - we hope that other farmers, advisers and agents will benefit from seeing how actions can be implemented on farm.",
+                "tag": "p"
+            },
+            {
+                "content": "How to manage winter bird food (CAHL2)",
+                "tag": "h2"
+            },
+            {
+                "content": "Winter bird food plots provide a supply of small seeds for farmland birds from late autumn into the winter.",
+                "tag": "p"
+            },
+            {
+                "content": "In the first video, Natural England adviser Will Pratt visits a well-established winter bird food plot in Shropshire and talks through some of the things to consider.",
+                "tag": "p"
+            },
+            {
+                "content": "Getting the location right is an important first step. Will explains that fertile areas with lower weed pressure can give a winter bird food mix the best chance of establishing successfully, rather than automatically using areas where conventional crops already struggle.",
+                "tag": "p"
+            },
+            {
+                "content": "He also looks at choosing a suitable seed mix. Under SFI26, the mix must contain at least 6 eligible small seed-bearing crops. The video shows how species can be selected to suit factors such as soil type, weed pressure and rotation, while providing seed at different points during the winter.",
+                "tag": "p"
+            },
+            {
+                "content": "Preparing a firm, fine, level and weed-free seedbed and sowing when soil temperature and moisture conditions are suitable can help the mixture get off to a strong start.",
+                "tag": "p"
+            },
+            {
+                "content": "Finally, Will looks at how the plot develops through winter and the value of keeping photographic evidence showing successful establishment and how your winter bird food develops over time.",
+                "tag": "p"
+            },
+            {
+                "content": "Read the specific requirements foror winter bird food (CAHL2) in the full SFI guidance on GOV.UK.",
+                "tag": "p"
+            },
+            {
+                "content": "How to manage legume fallow (CNUM3)",
+                "tag": "h2"
+            },
+            {
+                "content": "The second video looks at legume fallow and how it can be used within a farm rotation.",
+                "tag": "p"
+            },
+            {
+                "content": "A well-established legume fallow will provide flowering plants for pollinators and other insects. It also provides green cover over winter and helping to improve soil condition.",
+                "tag": "p"
+            },
+            {
+                "content": "Will talks through how to choose an appropriate field and seed mix. This includes considering soil type, existing weeds, the performance of previous crops and what you plan to grow afterwards.",
+                "tag": "p"
+            },
+            {
+                "content": "The mix needs at least 6 flowering species, including legumes, and should be suited to the particular conditions on your farm.",
+                "tag": "p"
+            },
+            {
+                "content": "Timing is also important. The video explains how prioritising establishment soon after harvest can give plants time to develop before winter. Legume fallow needs to be established by the autumn within 12-months of the action's start date and then maintained long enough to achieve the action\u2019s aim.",
+                "tag": "p"
+            },
+            {
+                "content": "Will also explains some of the management restrictions that apply. For example, the fallow cannot be grazed with livestock or used for forage, and fertilisers and manures cannot be applied.",
+                "tag": "p"
+            },
+            {
+                "content": "As with winter bird food, keeping evidence is important. Photographs at different times of year can demonstrate successful establishment, winter green cover and flowering during spring and summer.",
+                "tag": "p"
+            },
+            {
+                "content": "Check out the specific requirements for legume fallow (CNUM3) in the full SFI guidance on GOV.UK.",
+                "tag": "p"
+            },
+            {
+                "content": "How to manage grassland with very low nutrient inputs (CLIG3)",
+                "tag": "h2"
+            },
+            {
+                "content": "Our third video visits low input grassland with Wayne Davies, a farmer and Catchment Sensitive Farming Officer.",
+                "tag": "p"
+            },
+            {
+                "content": "Wayne explains how this type of permanent grassland can form an important part of sheep and beef farming systems while also benefiting wildlife, soils and water quality.",
+                "tag": "p"
+            },
+            {
+                "content": "For this action, farmers need to maintain an intact grass sward throughout the year. The sward needs a varied structure, allowing grasses and wildflowers to flower and some to go to seed.",
+                "tag": "p"
+            },
+            {
+                "content": "The video shows how grazing patterns can be adjusted to avoid keeping grass too tightly grazed, while also reducing the risk of poaching and bare ground.",
+                "tag": "p"
+            },
+            {
+                "content": "Wayne also covers managing the action where fields are cut for hay or silage. This includes leaving the grass ungrazed and uncut for at least 7 continuous weeks during spring and summer and leaving an uncut margin around the action area when cutting.",
+                "tag": "p"
+            },
+            {
+                "content": "The film also looks below ground, showing how diverse rooting and good soil structure can help water move down through the soil rather than running off the surface.",
+                "tag": "p"
+            },
+            {
+                "content": "Ensure your compliant with the specific requirements for managing grassland with very low nutrient inputs (CLIG3) in the full guidance on GOV.UK.",
+                "tag": "p"
+            },
+            {
+                "content": "Keeping evidence",
+                "tag": "h2"
+            },
+            {
+                "content": "To check you are complying with the requirements of this action, the Rural Payments Agency (RPA) will use site visits, checks of documentary evidence and regular monitoring with satellite imagery.",
+                "tag": "p"
+            },
+            {
+                "content": "You must keep evidence that you\u2019ve met the requirements of each SFI action. This includes pictures to demonstrate establishment and seed receipts showing you used the right mix.",
+                "tag": "p"
+            },
+            {
+                "content": "If you cannot show that you\u2019ve met the requirements, the RPA may find you non-compliant and ask you to repay money you\u2019ve already received.",
+                "tag": "p"
+            },
+            {
+                "content": "Taking part in future films",
+                "tag": "h2"
+            },
+            {
+                "content": "Would you like to help us make future films?",
+                "tag": "p"
+            },
+            {
+                "content": "Are you a farmer, adviser, agronomist or someone with experience and knowledge who would be willing to volunteer to appear in one of our films and share your expertise?",
+                "tag": "p"
+            },
+            {
+                "content": "Or perhaps you'd be happy for us to film on your farm?",
+                "tag": "p"
+            },
+            {
+                "content": "We're always looking for people with practical farming knowledge to help explain farming and environmental land management best practice.",
+                "tag": "p"
+            },
+            {
+                "content": "If you're interested, please email farmingengagement@defra.gov.uk. Tell us a little about yourself, your expertise and how you'd like to get involved.",
+                "tag": "p"
+            }
+        ],
+        "link": "https://defrafarming.blog.gov.uk/2026/12/15/new-videos-practical-tips-to-help-complete-sfi-actions-successfully/",
+        "blog": "Farming",
+        "blog_link": "https://defrafarming.blog.gov.uk",
+        "description": "Three new videos share practical advice to help you complete 3 SFI actions: winter bird food, legume fallow and grassland with very low nutrient inputs."
+    },
+    {
+        "title": "Infrastructure operators and key public bodies to report on how they\u2019re adapting to climate change",
+        "authors": [
+            "Katie Jenkins"
+        ],
+        "posted_on": "2026-12-15T14:11:53",
+        "categories": [
+            "Climate change",
+            "Research and data analysis"
+        ],
+        "content": [
+            {
+                "content": "What is adaptation reporting and why is it important?",
+                "tag": "p"
+            },
+            {
+                "content": "Whether it's a flooded railway, damaged telecoms infrastructure or disruption to essential services like water supply, the impacts of climate change can affect our everyday lives.",
+                "tag": "p"
+            },
+            {
+                "content": "For the organisations supplying these services, preparing for these impacts is critical. Understanding the risks early can help avoid expensive disruption, protect their operations and make better investment decisions.",
+                "tag": "p"
+            },
+            {
+                "content": "The Government can require infrastructure operators and certain types of public body to report on how they are adapting to climate change impacts.",
+                "tag": "p"
+            },
+            {
+                "content": "The Adaptation Reporting Power was established under the Climate Change Act 2008. It enables the Government to require certain public authorities, statutory bodies, and other organisations that carry out public functions to report regularly on how they are adapting to the impacts of climate change.",
+                "tag": "p"
+            },
+            {
+                "content": "The benefits of reporting go beyond the individual organisations and are felt across society. If the organisations delivering essential services are better prepared for the impacts of climate change, then so are the communities and businesses that rely on them.",
+                "tag": "p"
+            },
+            {
+                "content": "We know that reporting helps. In the previous round of reporting, nearly three-quarters of organisations responding to our evaluation said that the requirement to report had increased their awareness of climate risks.",
+                "tag": "p"
+            },
+            {
+                "content": "Many also reported improvements in their strategic planning, ability to prepare for climate change, and collaboration with other organisations.",
+                "tag": "p"
+            },
+            {
+                "content": "Today we have published our approach to the fifth round of adaptation reporting. Participating organisations will need to complete their reports by December 2029.",
+                "tag": "p"
+            },
+            {
+                "content": "Like the fourth round before it, this will help us understand what progress is being made, and where more action is needed. The information is also used by the Climate Change Committee in their independent advice to government on climate risk.",
+                "tag": "p"
+            },
+            {
+                "content": "What\u2019s new in this round of reporting?",
+                "tag": "p"
+            },
+            {
+                "content": "For the fifth round, we\u2019re making some important changes to strengthen reporting and get a more complete picture of adaptation activities in the UK. We consulted on our proposals earlier in the year, and received strong support for them.",
+                "tag": "p"
+            },
+            {
+                "content": "For the first time, we\u2019re bringing Strategic Authorities in England into the reporting process. These organisations bring local councils across a region together to drive growth and prosperity, often under the leadership of a Mayor. They oversee 10-year growth plans, spatial development strategies, adult skills funding and more.",
+                "tag": "p"
+            },
+            {
+                "content": "Their involvement in this round will help build a clearer picture of how climate risks differ across communities and support better planning at a regional level.",
+                "tag": "p"
+            },
+            {
+                "content": "We're also taking a targeted approach to requiring organisations to report. The last three round of reporting have been completely voluntary, which has left some gaps. We will fill them by using directions to require selected organisations to report, so we build a more complete picture of climate readiness in key sectors and places.",
+                "tag": "p"
+            },
+            {
+                "content": "Another priority of this round is examining interdependencies (understanding how disruption to one service can affect others).",
+                "tag": "p"
+            },
+            {
+                "content": "For example, extreme weather affecting electricity supply could also disrupt water services or transport. By encouraging organisations to consider these connections, we can help them work together to manage risks more effectively.",
+                "tag": "p"
+            },
+            {
+                "content": "How will Defra support the organisations that are required to report?",
+                "tag": "p"
+            },
+            {
+                "content": "Alongside the strategy, we\u2019ve published updated statutory guidance to help organisations assess and manage the risks they face from climate change.",
+                "tag": "p"
+            },
+            {
+                "content": "The guidance sets out how organisations can approach their risk assessments, develop practical plans to address the risks, and track their progress, as well as how they can assess and work with others on interdependencies.",
+                "tag": "p"
+            },
+            {
+                "content": "We've made reporting more flexible, allowing organisations to draw on existing reports where these already provide the information needed. This will help reduce unnecessary duplication and allow organisations to focus their efforts on delivery.",
+                "tag": "p"
+            },
+            {
+                "content": "We know there is no one-size-fits-all approach to adaptation, and challenges vary across sectors and regions. We will work with industry, regulators, and other partners to develop additional tailored guidance and support, focusing on sectors where many organisations will be required to report. For example, we will set up a dedicated support hub for Strategic Authorities.",
+                "tag": "p"
+            },
+            {
+                "content": "This tailored support will improve the quality of the information that organisations provide, and the value they get from the process. Ultimately, this gives us a richer, more useful evidence base on UK climate readiness, and leads to better adapted infrastructure and services. You can find out more in our strategy and statutory guidance.",
+                "tag": "p"
+            }
+        ],
+        "link": "https://defraenvironment.blog.gov.uk/2026/12/15/infrastructure-operators-and-key-public-bodies-to-report-on-how-theyre-adapting-to-climate-change/",
+        "blog": "Environment",
+        "blog_link": "https://defraenvironment.blog.gov.uk",
+        "description": "Reporting like this helps us understand what progress is being made and where more action is needed to help avoid disruption to services."
+    },
+    {
+        "title": "What are PFAS, and are they harmful to human health?",
+        "authors": [
+            "Blog Editor"
+        ],
+        "posted_on": "2026-12-15T13:22:21",
+        "categories": [
+            "Chemical and environmental hazards"
+        ],
+        "content": [
+            {
+                "content": "Authored by: Greg Hodgson, Head of Unit, Environmental Hazards & Emergencies Department, UKHSA",
+                "tag": "p"
+            },
+            {
+                "content": "What does PFAS stand for?",
+                "tag": "h2"
+            },
+            {
+                "content": "PFAS stands for per- and polyfluoroalkyl substances. They are a group of thousands of man-made chemicals. They have been used widely since the 1950s.",
+                "tag": "p"
+            },
+            {
+                "content": "Why do people call PFAS 'forever chemicals'?",
+                "tag": "h2"
+            },
+            {
+                "content": "People call PFAS 'forever chemicals' because they can stay in the environment for a very long time. They contain strong bonds between carbon and fluorine atoms. These bonds do not break down easily.",
+                "tag": "p"
+            },
+            {
+                "content": "Where are PFAS found?",
+                "tag": "h2"
+            },
+            {
+                "content": "PFAS can resist water, oil and stains, and they can withstand high temperatures. This makes them useful in many industries and everyday products, including:",
+                "tag": "p"
+            },
+            {
+                "content": "How might I be exposed to PFAS?",
+                "tag": "h2"
+            },
+            {
+                "content": "PFAS can be found in food, drinking water, air, dust and soil. For most people, food and drinking water are thought to be the main ways PFAS get into the body. Other possible routes are breathing in dust and skin contact with products that contain PFAS.",
+                "tag": "p"
+            },
+            {
+                "content": "Higher levels of PFAS have been found in the land in some areas, for example around industrial sites where PFAS were made or used. Even if there are high levels of PFAS in soil or water in these areas, this does not always mean that people living nearby have been exposed.",
+                "tag": "p"
+            },
+            {
+                "content": "If you are worried about PFAS exposure through your work, speak to your employer or contact the appropriate enforcing authority (such as the Health and Safety Executive).",
+                "tag": "p"
+            },
+            {
+                "content": "Do PFAS stay in my body?",
+                "tag": "h2"
+            },
+            {
+                "content": "Some PFAS can build up in your body gradually if you are exposed to them regularly. This does not mean they stay in your body forever. Different PFAS behave differently. Some leave the body within days to months, and others can stay for years.",
+                "tag": "p"
+            },
+            {
+                "content": "Are PFAS harmful to health?",
+                "tag": "h2"
+            },
+            {
+                "content": "The evidence is mixed, and the long-term effects of most PFAS are not well understood. Researchers in the UK and around the world are still studying them.",
+                "tag": "p"
+            },
+            {
+                "content": "Only a small number of PFAS have been well studied. The most researched are perfluorooctanoic acid (PFOA), perfluorooctane sulfonic acid (PFOS) and perfluorohexane sulphonate (PFHxS). The UK has banned or restricted these chemicals, but they are still in the environment because they were made and used in the past.",
+                "tag": "p"
+            },
+            {
+                "content": "Studies have linked exposure to PFOA or PFOS to:",
+                "tag": "p"
+            },
+            {
+                "content": "More research is needed to understand whether these changes lead to health problems",
+                "tag": "p"
+            },
+            {
+                "content": "Some studies suggest that PFOA and PFOS may be linked to certain cancers, such as kidney and testicular cancer. The overall evidence is mixed.",
+                "tag": "p"
+            },
+            {
+                "content": "At present, it is hard to say for certain whether any PFAS cause specific health conditions in humans.",
+                "tag": "p"
+            },
+            {
+                "content": "Do I need a blood test for PFAS?",
+                "tag": "h2"
+            },
+            {
+                "content": "No. Blood testing for PFAS is not recommended for individuals, either through the NHS or privately.",
+                "tag": "p"
+            },
+            {
+                "content": "Many people in the UK are likely to have some PFAS in their blood. A test result cannot tell you where the PFAS came from, because PFAS are in food, drinking water, air and everyday products. It also cannot predict future health problems or prove that any illness you have now is due to PFAS exposure. Results can sometimes cause worry without giving useful answers.",
+                "tag": "p"
+            },
+            {
+                "content": "Do I need any health checks or treatment for PFAS?",
+                "tag": "h2"
+            },
+            {
+                "content": "No. At present, the evidence does not show a need for PFAS testing, extra health monitoring or medical treatment. There is also no evidence that lowering the amount of PFAS in your body would improve your health.",
+                "tag": "p"
+            },
+            {
+                "content": "Take up the routine health checks, vaccinations and screening the NHS offers. Follow the advice of your doctor or other healthcare professional.",
+                "tag": "p"
+            },
+            {
+                "content": "What if there are high levels of PFAS in my area?",
+                "tag": "h2"
+            },
+            {
+                "content": "If there is a managed PFAS situation near you, you may have been given specific local advice through your local council, the NHS, or from a public health professional. In this case you should follow the specific local advice you have been provided with.",
+                "tag": "p"
+            },
+            {
+                "content": "Are PFAS safe in pregnancy?",
+                "tag": "h2"
+            },
+            {
+                "content": "Some studies have found that some PFAS can cross the placenta, so a baby may be exposed during pregnancy. Higher lifetime exposure in a mother may be linked to a small drop in the baby's birth weight.",
+                "tag": "p"
+            },
+            {
+                "content": "Doctors and midwives check a baby's growth as part of routine NHS care. No extra checks or tests are recommended for women who may have been exposed to PFAS. You are encouraged to attend the routine appointments that the NHS offers during pregnancy and after your baby is born.",
+                "tag": "p"
+            },
+            {
+                "content": "Can I breastfeed if I have been exposed to PFAS?",
+                "tag": "h2"
+            },
+            {
+                "content": "Yes. While some studies have shown that a small amount of PFAS can pass from mother to baby through breastfeeding,",
+                "tag": "p"
+            },
+            {
+                "content": "Breast milk is the best source of nutrition for most babies. The benefits of breastfeeding outweigh any possible risks from PFAS. Breastfeeding or giving breast milk is recommended where possible.",
+                "tag": "p"
+            },
+            {
+                "content": "Where can I get further advice and support?",
+                "tag": "h2"
+            },
+            {
+                "content": "The UK Health Security Agency (UKHSA) has published information for the public on PFAS, along with clinical guidance for health professionals and a public fact sheet.",
+                "tag": "p"
+            },
+            {
+                "content": "There is information available online from the NHS to help you manage any health or wellbeing concerns you have.",
+                "tag": "p"
+            },
+            {
+                "content": "You can read about The Environment Agency's role in PFAS on their website.",
+                "tag": "p"
+            },
+            {
+                "content": "What is the UK government doing about PFAS?",
+                "tag": "h2"
+            },
+            {
+                "content": "The government has published a cross-government, science-led PFAS Plan to improve understanding of how PFAS affect public health and the environment, and to coordinate action to reduce the risks. It sets out the overall approach and includes actions to understand the sources of PFAS and how people are exposed, tackle the ways PFAS enter and move through the environment, and reduce ongoing exposure.",
+                "tag": "p"
+            },
+            {
+                "content": "UKHSA gives risk assessment advice on environmental incidents involving PFAS. It also supports work across government to build the evidence on the long-term health risks of PFAS. This helps to shape government policy.",
+                "tag": "p"
+            },
+            {
+                "content": "What action has been taken to restrict PFAS?",
+                "tag": "h2"
+            },
+            {
+                "content": "Some PFAS are restricted in the UK and internationally through a number of laws and agreements. The UK has signed the Stockholm Convention on Persistent Organic Pollutants, a global treaty that came into force on 17 May 2004.",
+                "tag": "p"
+            }
+        ],
+        "link": "https://ukhsa.blog.gov.uk/2026/12/15/what-are-pfas-and-are-they-harmful-to-human-health/",
+        "blog": "UK Health Security Agency",
+        "blog_link": "https://ukhsa.blog.gov.uk",
+        "description": "Authored by: Greg Hodgson, Head of Unit, Environmental Hazards & Emergencies Department, UKHSA What does PFAS stand for? PFAS stands for per- and polyfluoroalkyl substances. They are a group of thousands of man-made chemicals. They have been used widely since \u2026"
+    },
+    {
+        "title": "Updated driving instructor code of practice and ADI part 2 test: webinar recap",
+        "authors": [
+            "Darren Russell",
+            "Colin Stewart"
+        ],
+        "posted_on": "2026-12-15T11:51:09",
+        "categories": [
+            "Driving instructors",
+            "Resources for instructors"
+        ],
+        "content": [
+            {
+                "content": "On 25 November 2026, we hosted a joint webinar with the National Associations Strategic Partnership (NASP) for approved driving instructors (ADIs) and potential driving instructors (PDIs).",
+                "tag": "p"
+            },
+            {
+                "content": "Together, we talked about 2 pieces of work we're doing to progress and protect the driving instructor profession: the updated code of practice for driving instructors, and our work on reviewing the ADI part 2 test.",
+                "tag": "p"
+            },
+            {
+                "content": "Thank you to everyone who joined the webinar and asked questions.",
+                "tag": "p"
+            },
+            {
+                "content": "If you couldn't join us, this post gives you a recap of what we covered and a link to the recording.",
+                "tag": "p"
+            },
+            {
+                "content": "Watch the webinar recording",
+                "tag": "h3"
+            },
+            {
+                "content": "The recording of the webinar is available to watch using the link below.",
+                "tag": "p"
+            },
+            {
+                "content": "It includes an overview of the updated code, how associations will support driving instructors, and the changes to the ADI part 2 test.",
+                "tag": "p"
+            },
+            {
+                "content": "Some of the questions we answered during the session were about:",
+                "tag": "p"
+            },
+            {
+                "content": "DVSA webinar \u2013 Driver training industry updates: December 2026 - YouTube",
+                "tag": "p"
+            },
+            {
+                "content": "To make navigation easier, we've added timestamps in the video description. You can select a relevant timestamp to jump to a particular section, or to go to the question and answer session.",
+                "tag": "p"
+            },
+            {
+                "content": "Questions we could not get to during the webinar",
+                "tag": "h3"
+            },
+            {
+                "content": "We were not able to get to all of the questions within the session, so we\u2019d like to give a quick overview of some important areas where you asked questions.",
+                "tag": "p"
+            },
+            {
+                "content": "Updated code of practice questions",
+                "tag": "h3"
+            },
+            {
+                "content": "Q. When does the code take effect, who does it apply to, and do instructors need to sign it now or only at their next application or registration renewal?",
+                "tag": "p"
+            },
+            {
+                "content": "A. The exact date of when the code will take effect is to be confirmed. New instructors will agree to the code through their application. Existing ADIs will be required to complete the declaration at their next renewal or other application, with an earlier voluntary sign-up opportunity planned when they next log in.The revised code of practice will apply to all ADIs and PDIs across England, Scotland and Wales. The only additional requirement for those working in Scotland is the requirement imposed by Disclosure Scotland to be PVG registered.",
+                "tag": "p"
+            },
+            {
+                "content": "Q. What counts as an allegation or other matter that must be reported to DVSA, including whether a speed-awareness course is reportable, and what starts the 7-day notification period?",
+                "tag": "p"
+            },
+            {
+                "content": "A. Concerning information that might bring into question an instructor's fit and proper status and should be reported within 7 days of being made aware of this information. A breach of the code does not automatically mean someone is no longer fit and proper.",
+                "tag": "p"
+            },
+            {
+                "content": "Q. What form of consent is needed to take and publish pupil photographs, when should it be obtained, and what information should pupils be given about how and where their images will be used?",
+                "tag": "p"
+            },
+            {
+                "content": "A. Instructors must comply with GDPR and should familiarise themselves with these requirements. The revised code sets out getting written consent so instructors have a record should any concerns be raised regarding the sharing of data.",
+                "tag": "p"
+            },
+            {
+                "content": "Q. What data-protection requirements apply when instructors use pupil information or images, including privacy notices and ICO registration, and will DVSA provide a consent template or example wording?",
+                "tag": "p"
+            },
+            {
+                "content": "A. No, DVSA will not provide a template for gaining consent. The instructor is responsible for ensuring they comply with GDPR and the requirements will vary depending on how information is processed. Instructors could consider discussing this with their driving school or association.",
+                "tag": "p"
+            },
+            {
+                "content": "Q. How will DVSA communicate the code to learners and the wider public, and will instructors be given a standard summary or materials they can share with pupils?",
+                "tag": "p"
+            },
+            {
+                "content": "A. All information, resources and material are available to the public via the relevant pages on GOV.UK. DVSA will update the 'Find a driving instructor' page to reflect the revised code of practice and what it means for all instructors.",
+                "tag": "p"
+            },
+            {
+                "content": "Q. What checks are expected before using AI-generated learning or marketing material, and is any formal approval required?",
+                "tag": "p"
+            },
+            {
+                "content": "A. There is no formal approval required. However, instructors are required to ensure that any AI generated material is technically accurate and in line with official learning materials.",
+                "tag": "p"
+            },
+            {
+                "content": "Q. Is safeguarding training compulsory to comply with the code, and if not, why not?",
+                "tag": "p"
+            },
+            {
+                "content": "A. No, safeguarding training is not compulsory. However, DVSA does recommend completing a safeguarding course. While there are no plans to mandate safeguarding training, DVSA will continue to monitor the statutory requirements to become an ADI and engage with industry stakeholders.",
+                "tag": "p"
+            },
+            {
+                "content": "Changes to the ADI part 2 test",
+                "tag": "h3"
+            },
+            {
+                "content": "Q. When will the revised part 2 test start, and how much notice will candidates and trainers receive?",
+                "tag": "p"
+            },
+            {
+                "content": "A. The current aim is spring 2027, subject to implementation and final decisions. DVSA has committed to giving at least 3 months\u2019 notice before the revised test takes effect. The confirmed date and final requirements will be provided through formal DVSA communications.",
+                "tag": "p"
+            },
+            {
+                "content": "We will be publishing the guidance and test requirements as soon as possible. DVSA is committed to providing information to all stakeholders openly and consistently. Key information, guidance and implementation materials will be published through DVSA and GOV.UK channels, ensuring they are available to sole traders, independent trainers and larger training organisations at the same time.",
+                "tag": "p"
+            },
+            {
+                "content": "Q. What happens to candidates already training, waiting for a test or part-way through their permitted attempts when the new test begins?",
+                "tag": "p"
+            },
+            {
+                "content": "A. DVSA normally releases ADI part 2 test appointments around 12 weeks in advance. We intend to give at least 12 weeks' notice before introducing the revised test. This means that when a PDI receives a test date, they will know whether they are taking the current part 2 test or the revised part 2 test.",
+                "tag": "p"
+            },
+            {
+                "content": "Q. Why has reverse around a corner been selected, particularly if it is not part of the learner driving test?",
+                "tag": "p"
+            },
+            {
+                "content": "A. The manoeuvre sits within the current part 2 legislative framework and tests accurate vehicle position and control while reversing through a changing road environment. It also provides opportunities to assess observation, planning and responses to other road users.",
+                "tag": "p"
+            },
+            {
+                "content": "The ADI part 2 test is a separate assessment from the learner driving test and has different objectives. The inclusion of a manoeuvre in part 2 does not depend on whether it forms part of the learner driving test.",
+                "tag": "p"
+            },
+            {
+                "content": "Q. What training, briefing and standardisation will DVSA provide before implementation?",
+                "tag": "p"
+            },
+            {
+                "content": "A. DVSA recognises that consistency is critical to fair and effective assessment. Before implementation, examiners will receive training and standardisation to ensure assessments are conducted and marked consistently against the required standard.",
+                "tag": "p"
+            },
+            {
+                "content": "Externally, we will publish a comprehensive guide to the assessment and marking approach, alongside supporting guidance and implementation materials for PDIs and trainers.",
+                "tag": "p"
+            },
+            {
+                "content": "Further details will be shared as soon as they are available. We will set out exactly what is expected, giving PDIs, trainers and other stakeholders sufficient information and time to understand the requirements and prepare effectively for implementation.",
+                "tag": "p"
+            },
+            {
+                "content": "Q. Will existing ADIs be required to demonstrate the revised standard?",
+                "tag": "p"
+            },
+            {
+                "content": "A. Existing ADIs are already subject to the ADI standards check, which assesses their ability to deliver effective instruction and maintain the standards expected of a qualified instructor.",
+                "tag": "p"
+            },
+            {
+                "content": "Under the current ADI qualification framework, there is no requirement for qualified ADIs to take additional tests of driving ability. The revised part 2 assessment is intended for those seeking to enter the profession and does not create a requirement for existing ADIs to be reassessed against the new test.",
+                "tag": "p"
+            },
+            {
+                "content": "Qualified ADIs remain responsible for maintaining their professional competence and keeping their knowledge and skills up to date throughout their careers.",
+                "tag": "p"
+            },
+            {
+                "content": "Stay updated",
+                "tag": "h3"
+            },
+            {
+                "content": "You can read more about the updated code of practice on the Driving instructor code of practice page on GOV.UK.",
+                "tag": "p"
+            },
+            {
+                "content": "DVSA will be publishing the guidance and test requirements for the part 2 test in the new year.",
+                "tag": "p"
+            },
+            {
+                "content": "Thank you to everyone who joined the webinar, watched the recording or sent in questions.",
+                "tag": "p"
+            },
+            {
+                "content": "Your feedback is important to us, so if you attended or watched the webinar, please take a few minutes to complete our short feedback survey to help us improve future events.",
+                "tag": "p"
+            }
+        ],
+        "link": "https://despatch.blog.gov.uk/2026/12/15/updated-driving-instructor-code-of-practice-and-adi-part-2-test-webinar-recap/",
+        "blog": "Despatch for driver and rider trainers",
+        "blog_link": "https://despatch.blog.gov.uk",
+        "description": "Familiarise yourself with the joint webinar we held with the National Associations Strategic Partnership and read answers to questions we did not have time to cover during the session."
+    },
+    {
+        "title": "Looking ahead: how the Food Standards Agency is preparing for a changing food system",
+        "authors": [
+            "Emily Antcliffe, Director of Strategy, Trade and Food Systems Policy",
+            "Clare Dinnis, Director of System Resilience Strategy"
+        ],
+        "posted_on": "2026-12-15T10:05:07",
+        "categories": [
+            "Our mission",
+            "Science"
+        ],
+        "content": [
+            {
+                "content": "Cymraeg",
+                "tag": "p"
+            },
+            {
+                "content": "Climate change is disrupting growing seasons at home and abroad. For English and Welsh winemakers, 2025 was exceptional, with production up 55% thanks to the warmer summer. For other parts of farming, the same warming is far less kind. Heat and drought gave the UK its second-worst harvest on record, and in Spain, an important source of our fruit and vegetables, drought has cost 51,000 agricultural jobs.",
+                "tag": "p"
+            },
+            {
+                "content": "Climate is just one pressure. Conflict and trade tensions are pushing up the cost of fertiliser, feed and energy. A cyberattack on one retailer in 2025 affected the availability of goods for consumers. A poor harvest, a conflict and a cyberattack can compound one another, and a problem in one place can spread quickly across supply chains.",
+                "tag": "p"
+            },
+            {
+                "content": "This is the picture our latest Strategic Assessment paints, as it looks at how the food system could change over the next 10 to 15 years. The risks are not new. What has changed is the system around them, and the way those pressures now interact.",
+                "tag": "p"
+            },
+            {
+                "content": "The assessment is not a prediction. It provides a longer-term perspective on how the food system might change, helping inform our future strategy and wider work to understand and strengthen our contribution to the resilience of the food system.",
+                "tag": "p"
+            },
+            {
+                "content": "Why food safety can't be looked at in isolation",
+                "tag": "h2"
+            },
+            {
+                "content": "With 42% of our food and feed imported, we are exposed to what happens upstream. When supply falls and prices rise sharply, some people are tempted into fraud, and high-value products are most at risk. Changes in technology, trade, consumer behaviour, geopolitics and the wider economy all influence food safety risks and regulatory challenges.",
+                "tag": "p"
+            },
+            {
+                "content": "None of this means we should expect the worst. The food system has repeatedly shown its resilience, continuing to provide safe food through major disruptions including the UK leaving the EU and the COVID-19 pandemic, thanks to farmers, manufacturers, retailers and local authorities. But understanding the bigger picture and how it impacts that resilience is key to sustaining it.",
+                "tag": "p"
+            },
+            {
+                "content": "From foresight to action",
+                "tag": "h2"
+            },
+            {
+                "content": "Foresight is most valuable when it helps inform future decisions. Alongside this longer-term perspective, our new System Resilience Directorate is developing a more joined-up approach to understanding risks across the food system, helping the Food Standards Agency (FSA) anticipate and prevent those risks alongside preparing for disruption from risks we cannot stop. All whilst maintaining our ability to respond effectively when incidents occur.",
+                "tag": "p"
+            },
+            {
+                "content": "Across the FSA, we already have examples of how intelligence helps us identify and respond to emerging risks. Last year, our team processed 12,700 signals of emerging risk, from international alerts to import data. When salmonella outbreaks linked to pistachios appeared abroad, we spotted that existing import controls only checked for aflatoxins, and arranged targeted sampling at UK ports.",
+                "tag": "p"
+            },
+            {
+                "content": "When conflict, climate change and rising costs left the olive oil market vulnerable to fraud, early detection, working with partners and engagement with industry helped us provide assurances for food businesses and consumers.",
+                "tag": "p"
+            },
+            {
+                "content": "Grounds for confidence, and opportunities ahead",
+                "tag": "h2"
+            },
+            {
+                "content": "The UK has some of the safest and most authentic food in the world. 94% of people trust that the food they buy is safe to eat, and 71% feel positive about British agriculture, the highest since tracking began in 2019.",
+                "tag": "p"
+            },
+            {
+                "content": "The assessment also points to opportunities. Whole genome sequencing can help trace the source of foodborne illness faster, and smart QR codes could give people clearer information about what they buy. AI and data tools can help find contamination risks before food reaches shops, with research suggesting they could cut contamination risks in processing plants by up to 30%.",
+                "tag": "p"
+            },
+            {
+                "content": "New ways of making food, from precision fermentation to cell-cultivated products, could help the UK produce food more sustainably. We are supporting safe innovation through a regulatory sandbox for cell-cultivated products and a \u00a31.4 million innovation hub for precision fermentation. The aim is simple: clear routes for innovators and continued confidence for consumers.",
+                "tag": "p"
+            },
+            {
+                "content": "What this means for your business",
+                "tag": "h2"
+            },
+            {
+                "content": "A food system this interconnected needs regulators, industry, researchers and government to work together. The assessment contributes to our understanding of the longer-term challenges and opportunities we need to address together. It will provide longer-term evidence to inform our future strategy, research priorities and policy development, so that regulation keeps pace with a changing system and supports the food businesses working within it.",
+                "tag": "p"
+            },
+            {
+                "content": "For industry, our wider approach means you can expect earlier insight into the pressures likely to affect your supply chains, a regulator that engages with industry before problems materialise or escalate, and clear routes for innovation, with safety and confidence built in from the start.",
+                "tag": "p"
+            },
+            {
+                "content": "Shocks to the food system will keep coming, but a system that looks ahead will be better placed to protect people and the food businesses that serve them and we are optimistic that the FSA and partners can get therethrough strong partnerships.",
+                "tag": "p"
+            },
+            {
+                "content": "Mae newid hinsawdd yn tarfu ar dymhorau tyfu, yma a thramor. I wneuthurwyr gwin yng Nghymru a Lloegr, roedd 2025 yn flwyddyn eithriadol \u2013 gwnaethon nhw gynhyrchu 55% yn fwy, diolch i\u2019r haf cynhesach. Yn achos agweddau eraill ar ffermio, roedd tymereddau\u2019r haf yn llai caredig o lawer. Arweiniodd y gwres a\u2019r sychder at yr ail gynhaeaf gwaethaf erioed yn y DU, tra bo sychder yn Sbaen \u2013 sy\u2019n ffynhonnell bwysig o\u2019n ffrwythau a\u2019n llysiau \u2013 wedi golygu bod 51,000 o swyddi amaethyddol wedi\u2019u colli.",
+                "tag": "p"
+            },
+            {
+                "content": "Dim ond un o\u2019r heriau yw\u2019r hinsawdd. Mae gwrthdaro a thensiynau masnachu\u2019n gwthio costau gwrtaith (\u2018fertiliser\u2019), bwyd anifeiliaid ac ynni i fyny. Yn 2025, gwnaeth seiberymosodiad ar un manwerthwr effeithio ar argaeledd nwyddau i ddefnyddwyr. Mae cynhaeaf gwael, gwrthdaro a seiberymosodiad yn gallu dwys\u00e1u effeithiau ei gilydd, ac mae problem mewn un lle yn gallu lledaenu\u2019n gyflym ar draws cadwyni cyflenwi.",
+                "tag": "p"
+            },
+            {
+                "content": "Dyma\u2019r darlun yn \u00f4l ein Asesiad Strategol diweddaraf, wrth iddo edrych ar sut y gallai\u2019r system fwyd newid dros y 10 i 15 mlynedd nesaf. Nid risgiau newydd yw\u2019r rhain. Yr hyn sydd wedi newid yw\u2019r system o\u2019u cwmpas, a\u2019r ffordd y mae\u2019r pwysau hyn bellach yn effeithio ar ei gilydd.",
+                "tag": "p"
+            },
+            {
+                "content": "Nid rhagfynegiad yw\u2019r asesiad. Mae\u2019n rhoi persbectif hirdymor ar sut y gallai\u2019r system fwyd newid, gan helpu i lywio ein strategaeth at y dyfodol a\u2019n gwaith ehangach i ddeall a chryfhau ein cyfraniad at wydnwch y system fwyd.",
+                "tag": "p"
+            },
+            {
+                "content": "Pam nad oes modd edrych ar ddiogelwch bwyd ar ei ben ei hun",
+                "tag": "h2"
+            },
+            {
+                "content": "Gan ein bod ni\u2019n mewnforio 42% o\u2019n bwyd a\u2019n bwyd anifeiliaid, mae beth sy\u2019n digwydd yn gynharach yn y gadwyn yn effeithio arnon ni. Pan fo\u2019r cyflenwad yn gostwng a phrisiau\u2019n codi\u2019n sydyn, mae rhai pobl yn cael eu temtio i dwyllo, a chynhyrchion drud sy\u2019n wynebu\u2019r perygl mwyaf. Mae newidiadau i dechnoleg, masnach, ymddygiad defnyddwyr, geowleidyddiaeth, a\u2019r economi ehangach i gyd yn dylanwadu ar risgiau diogelwch bwyd a heriau rheoleiddiol.",
+                "tag": "p"
+            },
+            {
+                "content": "Nid yw hyn yn awgrymu am eiliad y dylen ni ddisgwyl y gwaethaf. Mae\u2019r system fwyd wedi dangos ei gwydnwch dro ar \u00f4l tro. Diolch i ffermwyr, gweithgynhyrchwyr, manwerthwyr ac awdurdodau lleol, mae\u2019r system wedi dal ati i ddarparu bwyd diogel yn ystod adegau o darfu mawr \u2013 gan gynnwys ymadawiad y DU \u00e2\u2019r UE, a phandemig COVID-19. Ond mae gweld y darlun cyflawn, a sut mae\u2019n effeithio ar wydnwch y system, yn hanfodol er mwyn gallu cynnal y gwydnwch hwnnw.",
+                "tag": "p"
+            },
+            {
+                "content": "O ragweld i weithredu",
+                "tag": "h2"
+            },
+            {
+                "content": "Mae gallu rhagweld y dyfodol yn arbennig o werthfawr pan mae\u2019n helpu i lywio penderfyniadau yn y dyfodol. Ochr yn ochr \u00e2\u2019r persbectif hirdymor hwn, mae ein Cyfarwyddiaeth Gwydnwch Systemau newydd yn datblygu dull mwy cydgysylltiedig o ddeall risgiau ar draws y system fwyd. Bydd yn helpu\u2019r ASB i ragweld ac atal y risgiau hynny, ond hefyd i fod yn barod pan fo risgiau na allwn ni eu hatal \u2013 a hyn oll ar yr un pryd \u00e2 chynnal ein gallu i ymateb yn effeithiol pan fo digwyddiadau\u2019n codi.",
+                "tag": "p"
+            },
+            {
+                "content": "Ar draws yr ASB, mae eisoes gennym enghreifftiau o sut mae cudd-wybodaeth yn ein helpu i nodi ac ymateb i risgiau sy\u2019n dod i\u2019r amlwg. Y llynedd, prosesodd ein t\u00eem 12,700 o signalau o risg sy\u2019n dod i\u2019r amlwg, o rybuddion rhyngwladol i ddata mewnforio. Pan wnaeth brigiadau o achosion o salmonela, mewn perthynas \u00e2 chnau pistasio, ymddangos dramor, gwelon ni fod y rheolaethau mewnforio presennol yn gwirio am afflatocsinau\u2019n unig, ac felly gwnaethon ni drefnu gwaith samplu wedi\u2019i dargedu mewn porthladdoedd yn y DU.",
+                "tag": "p"
+            },
+            {
+                "content": "Pan wnaeth gwrthdaro, newid hinsawdd, a chostau cynyddol adael y farchnad olew olewydd yn agored i dwyll, y pethau a wnaeth ein helpu i roi sicrwydd i fusnesau bwyd a defnyddwyr oedd gwaith canfod cynnar, gweithio gyda phartneriaid, ac ymgysylltu \u00e2\u2019r diwydiant.",
+                "tag": "p"
+            },
+            {
+                "content": "Rhesymau dros fod yn hyderus, a\u2019r cyfleoedd o\u2019n blaenau",
+                "tag": "h2"
+            },
+            {
+                "content": "Mae bwyd y DU gyda\u2019r mwyaf diogel a dilys yn y byd. Mae 94% o bobl yn ymddiried bod y bwyd maen nhw\u2019n ei brynu\u2019n ddiogel i\u2019w fwyta, ac mae 71% yn teimlo\u2019n gadarnhaol am amaethyddiaeth Prydain, y ganran uchaf ers i waith olrhain ddechrau yn 2019.",
+                "tag": "p"
+            },
+            {
+                "content": "Mae\u2019r asesiad hefyd yn tynnu sylw at ambell gyfle. Mae dilyniannu genom cyfan yn gallu cyflymu ein gwaith o olrhain ffynhonnell salwch a gludir gan fwyd, a gallai codau QR clyfar roi gwybodaeth gliriach i bobl am yr hyn maen nhw\u2019n ei brynu. Gall Deallusrwydd Artiffisial (AI) ac offer data helpu i ddod o hyd i risgiau halogi cyn i fwyd gyrraedd siopau, ac mae ymchwil yn awgrymu y gallai\u2019r rhain leihau\u2019r risgiau halogi mewn ffatr\u00efoedd prosesu hyd at 30%.",
+                "tag": "p"
+            },
+            {
+                "content": "Gallai ffyrdd newydd o wneud bwyd \u2013 o gynhyrchion wedi\u2019u heplesu\u2019n fanwl i gynhyrchion a wneir drwy feithrin celloedd \u2013 helpu\u2019r DU i fod yn fwy cynaliadwy wrth gynhyrchu bwyd. Rydyn ni\u2019n cefnogi arloesedd diogel drwy flwch tywod rheoleiddiol ar gyfer cynhyrchion a wneir drwy feithrin celloedd a thrwy hyb arloesi, gwerth \u00a31.4 miliwn, ar gyfer gwaith eplesu manwl. Mae\u2019r nod yn syml: llwybrau clir i arloeswyr a hyder parhaus i ddefnyddwyr.",
+                "tag": "p"
+            },
+            {
+                "content": "Beth mae hyn yn ei olygu i\u2019ch busnes",
+                "tag": "h2"
+            },
+            {
+                "content": "Ar gyfer system fwyd sydd mor ryng-gysylltiedig \u00e2 hyn, mae angen i reoleiddwyr, y diwydiant, ymchwilwyr, a\u2019r llywodraeth weithio gyda\u2019i gilydd. Mae\u2019r asesiad yn gwella ein",
+                "tag": "p"
+            },
+            {
+                "content": "dealltwriaeth o\u2019r heriau a\u2019r cyfleoedd hirdymor y mae angen i ni fynd i\u2019r afael \u00e2 nhw gyda\u2019n gilydd. Bydd yn rhoi tystiolaeth hirdymor i lywio ein strategaeth at y dyfodol, ein blaenoriaethau ymchwil, a\u2019n gwaith datblygu polis\u00efau, fel bod gwaith rheoleiddio\u2019n cydsymud \u00e2 system sy\u2019n newid a\u2019i fod yn cefnogi\u2019r busnesau bwyd sy\u2019n gweithio tu mewn i\u2019r system honno.",
+                "tag": "p"
+            },
+            {
+                "content": "Ar gyfer y diwydiant, mae ein dull ehangach yn golygu y gallwch chi ddisgwyl cael gwybod yn gynt am y pwysau sy\u2019n debygol o effeithio ar eich cadwyni cyflenwi, gweithio gyda rheoleiddiwr sy\u2019n ymgysylltu \u00e2\u2019r diwydiant cyn i broblemau godi neu waethygu, a gweld llwybrau clir ar gyfer arloesi, a hynny oll \u00e2 diogelwch a hyder wrth wraidd y cyfan o\u2019r cychwyn cyntaf.",
+                "tag": "p"
+            },
+            {
+                "content": "Bydd y system fwyd yn parhau i wynebu siociau, ond bydd system sy\u2019n edrych tua\u2019r dyfodol mewn sefyllfa well i ddiogelu pobl a\u2019r busnesau bwyd sy\u2019n eu gwasanaethu, a thrwy bartneriaethau cadarn rydyn ni\u2019n ffyddiog y gall yr ASB a\u2019n partneriaid gyrraedd y nod hwnnw.",
+                "tag": "p"
+            }
+        ],
+        "link": "https://food.blog.gov.uk/2026/12/15/looking-ahead-how-the-food-standards-agency-is-preparing-for-a-changing-food-system/",
+        "blog": "Food Standards Agency",
+        "blog_link": "https://food.blog.gov.uk",
+        "description": "A longer-term perspective on how the food system might change, and how that feeds into the Food Standards Agency's future strategy and wider work to understand and strengthen our contribution to the resilience of the food system."
+    },
+    {
         "title": "The road to \u00a33 billion \u2013 the story behind DVLA\u2019s record-breaking personalised registration sales\u00a0\u00a0",
         "authors": [
             "Jody Davies, Head of DVLA Personalised Registrations Sales"
