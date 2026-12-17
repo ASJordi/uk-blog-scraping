@@ -1,5 +1,542 @@
 [
     {
+        "title": "Developing a renewed area SEND inspection framework",
+        "authors": [
+            "Adam Sproston, HMI and Programme Director, Area SEND",
+            "Lucy Harte, Deputy Director, Multi-Agency Operations, Care Quality Commission"
+        ],
+        "posted_on": "2026-12-17T10:05:00",
+        "categories": [
+            "Area SEND"
+        ],
+        "content": [
+            {
+                "content": "It's 10 years since Ofsted and the Care Quality Commission (CQC) began inspecting how well local area partnerships support children and young people with special educational needs and/or disabilities (SEND).",
+                "tag": "p"
+            },
+            {
+                "content": "A decade on, we are beginning work to develop a renewed area SEND inspection framework, ready for the future.\u202fInspections will continue under the current framework while we develop its replacement. In this blog post, we share an update on behalf of both inspectorates and reflect on how these inspections have evolved over time.",
+                "tag": "p"
+            },
+            {
+                "content": "How did local area SEND inspections begin?",
+                "tag": "h2"
+            },
+            {
+                "content": "Local area SEND inspections were established in 2016 as a one-off programme to review how well local authorities and NHS partners were implementing the SEND reforms introduced in the Children and Families Act (2014).",
+                "tag": "p"
+            },
+            {
+                "content": "These inspections were carried out jointly by Ofsted education inspectors and CQC health inspectors. They focused on how well local areas were meeting their responsibilities to children and young people with SEND and their families.",
+                "tag": "p"
+            },
+            {
+                "content": "What are the current area SEND inspection arrangements?",
+                "tag": "h2"
+            },
+            {
+                "content": "In 2023, Ofsted and CQC began inspecting under the current area SEND inspection framework.",
+                "tag": "p"
+            },
+            {
+                "content": "We introduced a continuous cycle of inspections to support accountability and encourage local areas to consistently review and improve the experiences and outcomes of children and young people with SEND. We broadened our inspection teams to include social care inspectors so we could better evaluate multi-agency working and more fully understand the experiences of children and young people with SEND and their families.",
+                "tag": "p"
+            },
+            {
+                "content": "We also introduced monitoring inspections, engagement meetings and thematic visits. These help us to better identify examples of effective practice or weaknesses in the SEND system and drive continuous improvement.",
+                "tag": "p"
+            },
+            {
+                "content": "These changes to our inspections were designed to ensure a greater focus on the experiences and outcomes of children and young people with SEND.",
+                "tag": "p"
+            },
+            {
+                "content": "At the time, some questioned whether we should have waited for SEND reforms to be embedded before updating our framework. We knew that large-scale system reform can take many years. It would not have been right to wait until reforms were implemented, given the challenges that many children and families with SEND were experiencing.",
+                "tag": "p"
+            },
+            {
+                "content": "The framework continues to be a catalyst for improvement at a time of change. For example, our monitoring inspections have found that most of the local areas with widespread and/or systemic failings are taking effective action to address the priority actions that our inspectors identify.",
+                "tag": "p"
+            },
+            {
+                "content": "When will area SEND inspections change?",
+                "tag": "h2"
+            },
+            {
+                "content": "We will not make changes to our area SEND inspections until legislative reforms have been implemented. These are not expected to come into effect until September 2029.",
+                "tag": "p"
+            },
+            {
+                "content": "The government's white paper, \u2018Every Child Achieving and Thriving\u2019, sets out an ambitious vision for reforming education and SEND services in England. We welcome these efforts to reform a SEND system that too often does not provide children and young people with the right support when they need it.",
+                "tag": "p"
+            },
+            {
+                "content": "What would government reforms mean for area SEND inspections?",
+                "tag": "h2"
+            },
+            {
+                "content": "Our ambition is to develop a renewed inspection framework that continues to help improve the lives of children and young people with SEND for years to come while holding local area partnerships to account.",
+                "tag": "p"
+            },
+            {
+                "content": "A renewed area SEND framework will reflect future reforms, while still keeping its focus on the experiences and outcomes of children and young people. We want to build on what we know works well. Our goal is to retain the strengths of our current approach while improving aspects that we know could work better.",
+                "tag": "p"
+            },
+            {
+                "content": "We have heard consistently from families, practitioners and local area leaders about the aspects of the framework they value most, including our focus on the experiences and outcomes of children and young people with SEND.",
+                "tag": "p"
+            },
+            {
+                "content": "That focus on lived experiences will remain at the heart of a renewed framework.",
+                "tag": "p"
+            },
+            {
+                "content": "Our renewed framework must also fit coherently within a shifting national landscape. We will continue to adapt and shape our thinking as more detail about the proposed SEND reforms is confirmed by government.",
+                "tag": "p"
+            },
+            {
+                "content": "Who will Ofsted and CQC work with to develop a renewed framework?",
+                "tag": "h2"
+            },
+            {
+                "content": "Over the coming years, Ofsted and CQC will work with children and young people with SEND, parents and carers, practitioners, sector leaders and other stakeholders.",
+                "tag": "p"
+            },
+            {
+                "content": "We have already started engaging with these groups to understand what is working well in our current inspection framework and what we could improve.",
+                "tag": "p"
+            },
+            {
+                "content": "We want the renewed framework to reflect the realities of children's and young people's lives and the services that support them and their families. We will continue to listen carefully to their experiences and perspectives in lots of ways, including through a formal public consultation, to help us understand what will make the greatest difference to the system.",
+                "tag": "p"
+            },
+            {
+                "content": "Will the current area SEND inspections continue?",
+                "tag": "h2"
+            },
+            {
+                "content": "Yes, area SEND inspections will continue to take place under the current framework until legislative reforms have been implemented. We expect this to happen in September 2029.",
+                "tag": "p"
+            },
+            {
+                "content": "Accountability is arguably more important than ever during periods of change. Area SEND inspections provide an objective evaluation of the impact of a local area partnership\u2019s actions on children's and young people\u2019s experiences and outcomes. Inspections also allow us to understand what is working well across the country and where there are challenges.",
+                "tag": "p"
+            },
+            {
+                "content": "How will the views of children and young people with SEND be taken into account?",
+                "tag": "h2"
+            },
+            {
+                "content": "Through our inspection surveys, we have heard from more than 150,000 children and young people with SEND, parents and carers, practitioners and leaders across education, health and social care. This is not to mention the countless numbers we have spoken to during our inspections.",
+                "tag": "p"
+            },
+            {
+                "content": "These views have contributed to our inspection evidence, helping us report on the things local area partnerships are doing well and where changes need to be made to get better outcomes for children and young people with SEND.",
+                "tag": "p"
+            },
+            {
+                "content": "Our collective knowledge from the area SEND framework has also been used to steer national policy and help inform government of the need for the SEND system to be improved.",
+                "tag": "p"
+            },
+            {
+                "content": "We recognise that local areas are already navigating significant change, and we recognise the challenges that partnerships are facing. However, we believe that continuing to inspect is essential in maintaining accountability and supporting improvement.",
+                "tag": "p"
+            },
+            {
+                "content": "We are committed to working with the sector as the renewed area SEND framework is developed so that, together, we can continue to improve the lives of children and young people with SEND.",
+                "tag": "p"
+            }
+        ],
+        "link": "https://educationinspection.blog.gov.uk/2026/12/17/developing-a-renewed-area-send-inspection-framework/",
+        "blog": "Ofsted: education",
+        "blog_link": "https://educationinspection.blog.gov.uk",
+        "description": "It's 10 years since Ofsted and the Care Quality Commission (CQC) began inspecting how well local area partnerships support children and young people with special educational needs and/or disabilities (SEND). A decade on, we are beginning work to develop a \u2026"
+    },
+    {
+        "title": "Our year inside the courts: the Inside HMCTS round-up",
+        "authors": [
+            "HMCTS Communications"
+        ],
+        "posted_on": "2026-12-17T09:53:30",
+        "categories": [
+            "Podcast"
+        ],
+        "content": [
+            {
+                "content": "Listen to the best of Inside HMCTS from 2026.",
+                "tag": "p"
+            },
+            {
+                "content": "We tell you all you need to know about getting divorced, magistrates busting myths about their volunteer role, and how we support people to use the Welsh language in court. Spend a day in the custody suite at Manchester Magistrates Court, find out how we are opening up opportunities through social mobility, and learn how to spot a scam claiming to come from HMCTS. We finish with a tour of some very old court buildings, from Derby to London and Preston. ",
+                "tag": "p"
+            },
+            {
+                "content": "To hear the full episodes, search \"Inside HMCTS\" on GOV.UK or subscribe wherever you get your podcasts.",
+                "tag": "p"
+            },
+            {
+                "content": "Listen to the latest episode now, available wherever you get your podcasts from!",
+                "tag": "p"
+            },
+            {
+                "content": "Amazon",
+                "tag": "p"
+            },
+            {
+                "content": "Apple",
+                "tag": "p"
+            },
+            {
+                "content": "Buzzsprout",
+                "tag": "p"
+            },
+            {
+                "content": "Spotify",
+                "tag": "p"
+            },
+            {
+                "content": "A transcript of the podcast is also available.",
+                "tag": "p"
+            }
+        ],
+        "link": "https://insidehmcts.blog.gov.uk/2026/12/17/our-year-inside-the-courts-the-inside-hmcts-round-up/",
+        "blog": "Inside HMCTS",
+        "blog_link": "https://insidehmcts.blog.gov.uk",
+        "description": "We tell you all you need to know about getting divorced, magistrates busting myths about their volunteer role, and how we support people to use the Welsh language in court. Spend a day in the custody suite at Manchester Magistrates Court, find out how we are opening up opportunities through social mobility, and learn how \u2026"
+    },
+    {
+        "title": "Supporting safer food, at home and across borders",
+        "authors": [
+            "Professor Susan Jebb, FSA Chair"
+        ],
+        "posted_on": "2026-12-17T09:32:53",
+        "categories": [
+            "Our mission"
+        ],
+        "content": [
+            {
+                "content": "Cymraeg",
+                "tag": "p"
+            },
+            {
+                "content": "We held the final FSA Board meeting of the year last\u00a0week and it was a timely opportunity to discuss the new Sanitary and Phytosanitary (SPS) Agreement between the UK and the European Union. This agreement has significant implications for the future of food safety regulation, and it was useful for the Board to have chance to reflect on the changes it will bring for businesses, the FSA and the wider food system.",
+                "tag": "p"
+            },
+            {
+                "content": "The UK and the EU have some of the safest food systems in the world. The Board were confident that the agreement will uphold this level of food safety and public protection. Closer cooperation with European authorities, including better access to information systems and intelligence, will help the FSA identify and respond more quickly to food incidents and emerging risks. ",
+                "tag": "p"
+            },
+            {
+                "content": "It should also strengthen our ability to work with partners to tackle food crime, an important consideration as the agreement may mean the risks around criminal activity will evolve. The agreement will support the important work of the National Food Crime Unit in protecting the public and legitimate businesses.",
+                "tag": "p"
+            },
+            {
+                "content": "The agreement recognises the strength of the UK's scientific capability and the contribution that UK evidence and expertise can make to future food safety decisions. Although we have no voting rights, the agreement sets out that the UK shall be consulted by the European Commission when developing future rules within scope of the agreement. ",
+                "tag": "p"
+            },
+            {
+                "content": "While these arrangements give the UK the opportunity to provide decision-shaping input into the development of EU measures, Board members reflected that there is work to do with the EU to ensure this process works effectively in practice, and that UK scientific evidence remains an influential part of future risk management discussions.",
+                "tag": "p"
+            },
+            {
+                "content": "We were also updated on the extended transition arrangements which have been agreed for a number of important areas of innovation, including cell-cultivated products (CCP), precision breeding and CBD products. We want to continue to support these emerging businesses which promise to bring greater resilience to our food system. The Board were very pleased to hear that the Department for Business, Innovation, Science and Trade has extended funding for the FSA\u2019s regulatory sandbox on CCP, which also includes precision-fermentation.",
+                "tag": "p"
+            },
+            {
+                "content": "The Board were very conscious of the practical changes businesses will need to prepare for ahead of implementation and the importance of providing clear and timely guidance. Businesses will need to understand what the agreement will mean in practice so they can plan with confidence. ",
+                "tag": "p"
+            },
+            {
+                "content": "We discussed the forthcoming cross-government consultation on the new rules and agreed the elements relating to the FSA\u2019s work. Board members recognised that early access arrangements could provide significant benefits to businesses by helping to smooth the transition to the new regime and allowing earlier access to products already authorised in the EU.",
+                "tag": "p"
+            },
+            {
+                "content": "There is still a great deal of work ahead, both for the FSA and for businesses preparing for these changes. The Board were clear that we should make the most of the transition period and continue to make as much progress as possible on the remaining authorisation caseload. ",
+                "tag": "p"
+            },
+            {
+                "content": "The Board will continue to review implementation as the programme develops and reinforced the need to work with partners across the food system to ensure these changes are delivered in a way that maintains public confidence and our high standards of food safety.",
+                "tag": "p"
+            },
+            {
+                "content": "Gwnaethon ni gynnal cyfarfod olaf Bwrdd yr Asiantaeth Safonau Bwyd (ASB) yr wythnos diwethaf ac roedd yn gyfle amserol i drafod y Cytundeb Iechydol a Ffytoiechydol (SPS) newydd rhwng y DU a\u2019r Undeb Ewropeaidd. Mae goblygiadau sylweddol i ddyfodol rheoleiddio diogelwch bwyd yn perthyn i\u2019r cytundeb hwn, ac roedd hi\u2019n ddefnyddiol i\u2019r Bwrdd achub ar gyfle i fyfyrio ar y newidiadau a fydd yn dod ar ran busnesau, yr ASB a\u2019r system fwyd ehangach o\u2019i herwydd.",
+                "tag": "p"
+            },
+            {
+                "content": "Mae systemau bwyd y DU a\u2019r UE ymhlith y rhai mwyaf diogel yn y byd. Roedd y Bwrdd yn hyderus y bydd y cytundeb yn cynnal yr un lefel o ddiogelwch bwyd a diogelwch i\u2019r cyhoedd. Bydd cydweithio\u2019n agosach ag awdurdodau yn Ewrop, gan gynnwys gwell fynediad at systemau gwybodaeth a chudd-wybodaeth, yn helpu\u2019r ASB i ganfod ac ymateb yn gynt i ddigwyddiadau bwyd a risgiau sy\u2019n dod i\u2019r amlwg. ",
+                "tag": "p"
+            },
+            {
+                "content": "Dylai hyn hefyd gryfhau ein gallu i weithio gyda phartneriaid i fynd i\u2019r afael \u00e2 throseddau bwyd; ystyriaeth bwysig oherwydd efallai y bydd y cytundeb yn golygu bod risgiau ynghylch gweithgarwch troseddol yn esblygu. Bydd y cytundeb yn cefnogi\u2019r gwaith pwysig mae\u2019r Uned Genedlaethol Troseddau Bwyd yn ei wneud i ddiogelu\u2019r cyhoedd a busnesau cyfreithlon.",
+                "tag": "p"
+            },
+            {
+                "content": "Mae\u2019r cytundeb yn cydnabod cryfder galluoedd gwyddonol y DU, yn ogystal \u00e2 sut gall arbenigedd a thystiolaeth gan y DU gyfrannu at benderfyniadau ar ddiogelwch bwyd yn y dyfodol. Er nad oes hawl gennym bleidleisio, mae\u2019r cytundeb yn nodi y bydd y Comisiwn Ewropeaidd yn ceisio cyngor y DU wrth lunio rheolau newydd o fewn cwmpas y cytundeb. ",
+                "tag": "p"
+            },
+            {
+                "content": "Mae\u2019r trefniadau hyn yn rhoi cyfle i\u2019r DU gyfrannu at ddatblygu mesurau\u2019r UE mewn ffordd a allai ddylanwadu ar benderfyniadau. Ar y llaw arall, roedd y Bwrdd yn cydnabod bod gwaith i\u2019w wneud o hyd gyda\u2019r UE i sicrhau bod y broses hon yn gweithio\u2019n effeithiol yn ymarferol, a bod tystiolaeth wyddonol y DU yn parhau i ddylanwadu ar drafodaethau ynghylch rheoli risgiau yn y dyfodol.",
+                "tag": "p"
+            },
+            {
+                "content": "Ar ben hyn, cawson ni\u2019r diweddaraf am gytuno i ymestyn y trefniadau pontio ar gyfer nifer o feysydd arloesi pwysig, gan gynnwys cynhyrchion a wneir drwy feithrin celloedd (CCP), bridio manwl a chynhyrchion CBD. Hoffwn ni barhau i gefnogi\u2019r busnesau hyn sy\u2019n dod i\u2019r amlwg ac sy\u2019n addo gwydnwch gwell i\u2019n system fwyd. Roedd y Bwrdd yn falch o glywed bod yr Adran Busnes, Arloesedd, Gwyddoniaeth a Masnach wedi ymestyn yr arian sydd ar gael ar gyfer blwch tywod rheoleiddiol yr ASB ar gynhyrchion a wneir drwy feithrin celloedd, a fydd hefyd yn cynnwys eplesu manwl.",
+                "tag": "p"
+            },
+            {
+                "content": "Roedd y Bwrdd yn effro i\u2019r newidiadau ymarferol y bydd angen i fusnesau baratoi ar eu cyfer cyn i\u2019r cytundeb newydd gael ei roi ar waith a phwysigrwydd darparu canllawiau clir a phrydlon. Bydd angen i fusnesau ddeall beth mae\u2019r cytundeb yn ei olygu\u2019n ymarferol fel y gallan nhw gynllunio \u00e2 hyder. ",
+                "tag": "p"
+            },
+            {
+                "content": "Trafodon ni\u2019r ymgynghoriad trawslywodraethol sydd ar ddod, sy\u2019n edrych ar y rheolau newydd, a chytunon ni ar yr elfennau sy\u2019n ymwneud \u00e2 gwaith yr ASB. Roedd aelodau\u2019r Bwrdd yn cydnabod y gallai trefnu mynediad cynnar gynnig buddion sylweddol i fusnesau, drwy helpu sicrhau bod trosglwyddo i\u2019r weithdrefn newydd yn digwydd mor ddidrafferth \u00e2 phosib, ac y gallai ganiat\u00e1u mynediad cynnar at gynhyrchion sydd eisoes wedi\u2019u hawdurdodi yn yr UE.",
+                "tag": "p"
+            },
+            {
+                "content": "Mae cryn dipyn o waith yn dal i fod o\u2019n blaenau \u2013 i\u2019r ASB ac i fusnesau \u2013 wrth i ni baratoi ar gyfer y newidiadau hyn. Dywedodd y Bwrdd yn glir y dylen ni fanteisio ar y cyfnod pontio hwn a pharhau i weithio drwy gymaint o\u2019r awdurdodiadau sy\u2019n weddill \u00e2 phosib. ",
+                "tag": "p"
+            },
+            {
+                "content": "Bydd y Bwrdd yn parhau i adolygu\u2019r gwaith gweithredu wrth i\u2019r rhaglen ddatblygu, a phwysleisiodd yr angen i weithio gyda phartneriaid ar draws y system fwyd i sicrhau bod y newidiadau hyn yn cael eu cyflawni gan gynnal hyder y cyhoedd a\u2019n safonau uchel o ran diogelwch bwyd.",
+                "tag": "p"
+            }
+        ],
+        "link": "https://food.blog.gov.uk/2026/12/17/supporting-safer-food-at-home-and-across-borders/",
+        "blog": "Food Standards Agency",
+        "blog_link": "https://food.blog.gov.uk",
+        "description": "Roundup of topics discussed in the last Board meeting of the year, including the new New Sanitary and Phytosanitary (SPS) Agreement."
+    },
+    {
+        "title": "How better information could help government make smarter technology decisions",
+        "authors": [
+            "Ty Shadda, UKGEAR Service Owner, GDS"
+        ],
+        "posted_on": "2026-12-17T08:00:00",
+        "categories": [
+            "Architecture",
+            "Technology"
+        ],
+        "content": [
+            {
+                "content": "When a public sector team has a technology problem, how can it tell whether the problem is specific to its organisation or one that government should address more widely?",
+                "tag": "p"
+            },
+            {
+                "content": "Sometimes a team needs a local fix. Sometimes several teams could use the same guidance, design or product. To make that judgement, we need to understand which services are involved, what they rely on and the constraints teams face.",
+                "tag": "p"
+            },
+            {
+                "content": "Much of that information already exists. A service map shows how a service works. An application register tells us which software an organisation uses. Supplier records may tell us when support ends. At the Government Digital Service (GDS), we\u2019re exploring how to connect these records through the UK Government Enterprise Architecture Repository (UKGEAR). We\u2019re currently in discovery, so our first step is to find out whether linking this information helps teams make better decisions.",
+                "tag": "p"
+            },
+            {
+                "content": "Using data to inform decisions",
+                "tag": "h2"
+            },
+            {
+                "content": "Imagine a council deciding whether to replace an application before its supplier stops supporting it. Knowing when support ends gives the team a deadline. It doesn\u2019t tell them which services would be affected by a delay, what data those services exchange or whether another team already uses a suitable alternative.",
+                "tag": "p"
+            },
+            {
+                "content": "We\u2019ll start by working with one organisation to understand the questions it needs to answer and what information would help. Together, we\u2019ll look at the records it already holds, who owns them and what can be shared.",
+                "tag": "p"
+            },
+            {
+                "content": "Connecting services to their dependencies",
+                "tag": "h2"
+            },
+            {
+                "content": "Take that same application. A service team might know it helps residents apply for support. A colleague in another team might know that staff also use it to check the progress of applications received by phone. A link between those records could reveal a dependency neither team would see from the software\u2019s name alone.",
+                "tag": "p"
+            },
+            {
+                "content": "Using common definitions would help teams describe these connections in the same way, while recognising that organisations work differently. Each organisation would remain responsible for its own records, with government responsible for the shared model, definitions and standards.",
+                "tag": "p"
+            },
+            {
+                "content": "Informing architecture choices",
+                "tag": "h2"
+            },
+            {
+                "content": "If several organisations face the same difficulty connecting two systems, GDS could work with them to see whether a shared design or product would help. If teams repeatedly need an exception to a standard, we should understand why before proposing a change to guidance or to the checks teams use to assess their designs.",
+                "tag": "p"
+            },
+            {
+                "content": "The evidence might equally explain why two teams need different approaches. Services that look similar can have different users, security requirements or operating arrangements. We\u2019ll review findings with the teams involved before drawing wider conclusions.",
+                "tag": "p"
+            },
+            {
+                "content": "What this could mean for people using services",
+                "tag": "h2"
+            },
+            {
+                "content": "If the council replaces the application in our example, a resident should still be able to ring up and find out what has happened to their request. Knowing that the phone team relies on the same application gives both teams a reason to test that part of the service before the change. That could spare someone a second call or having to explain their circumstances again.",
+                "tag": "p"
+            },
+            {
+                "content": "The person using the service wouldn\u2019t need to know about UKGEAR. The test for us is whether the information helps the people running the service do something differently. In this example, we\u2019d ask whether the team spotted the dependency in time and whether it changed what they tested before switching systems.",
+                "tag": "p"
+            },
+            {
+                "content": "Informing the bigger picture",
+                "tag": "h2"
+            },
+            {
+                "content": "UKGEAR is part of the wider Future Architecture programme, which aims to build firmer foundations for public services. This isn\u2019t about making every organisation use the same technology. It\u2019s about understanding where teams can reuse what already exists, where services need to work together and where different approaches are needed.",
+                "tag": "p"
+            },
+            {
+                "content": "If we can better understand how services depend on technology, teams could plan changes together, avoid buying or building the same things more than once and spot risks earlier. For the public, that could mean fewer disruptions to the services they rely on, even when the technology behind them changes. Discovery will help us understand where UKGEAR could make a difference.",
+                "tag": "p"
+            },
+            {
+                "content": "Help shape UKGEAR",
+                "tag": "h2"
+            },
+            {
+                "content": "If you work in central or local government, or elsewhere in the public sector, we'd love to hear from you.",
+                "tag": "p"
+            },
+            {
+                "content": "Have you faced a technology decision where better information about how systems and services connect would have helped? Perhaps you've struggled to understand the impact of replacing a system or wondered whether another organisation has already solved a similar problem.",
+                "tag": "p"
+            },
+            {
+                "content": "What challenges did you encounter, and what information would have made the decision easier?",
+                "tag": "p"
+            },
+            {
+                "content": "Share your experiences with the team at publicsector.architecture@dsit.gov.uk.",
+                "tag": "p"
+            },
+            {
+                "content": "You can also join Architects Assemble, a community bringing together people from across the public sector to share experiences, exchange ideas and help shape the future of government technology and architecture. Register your interest in joining Architects Assemble",
+                "tag": "p"
+            }
+        ],
+        "link": "https://technology.blog.gov.uk/2026/12/17/how-better-information-could-help-government-make-smarter-technology-decisions/",
+        "blog": "Technology in government",
+        "blog_link": "https://technology.blog.gov.uk",
+        "description": "We\u2019re exploring how public sector teams could use information they already hold to make better technology decisions and protect the services people rely on."
+    },
+    {
+        "title": "Travelodge decision does not undermine progress on the Rough Sleeping Programme",
+        "authors": [
+            "mhclgpress"
+        ],
+        "posted_on": "2026-12-16T17:22:33",
+        "categories": [
+            "Homelessness"
+        ],
+        "content": [
+            {
+                "content": "There has been reports concerning Travelodge announcing it will no longer accept new bookings for people experiencing long-term, street-based homelessness.The Government has received concerns from charities and councils about broader changes to Travelodge\u2019s terms and conditions, which could result in vulnerable people being excluded from the hotel chain. We have asked Travelodge for an urgent meeting to discuss these concerns.Travelodge has said it will honour existing bookings and work with local authorities and charities to find alternative accommodation for those currently staying in its hotels.However, the Rough Sleeping Programme is not dependent on any single provider or type of accommodation. Local areas have flexibility to provide safe, good-quality accommodation and tailored support based on individual needs. This can include shared housing, supported accommodation and short-term hostel placements, alongside specialist support to help people move away from the streets.There is significant progress being made on the Prime Minister\u2019s pledge.Government figures show that 3,276 people had received at least one offer of a route off the streets by the end of October, with 4,251 offers made and almost 2,000 additional bedspaces funded.These figures cover just the first month of the programme, with funding only reaching local areas on 30 September. Councils and their partners have continued working to identify people sleeping rough and make offers of accommodation and support. We expect to see further progress reflected in the next published statistics.The Government is also investing in longer-term solutions to prevent people returning to the streets.Of the \u00a3874 million being provided through the Rough Sleeping Programme, \u00a3382 million has been allocated to local areas to continue providing routes off the streets in 2027/28 and 2028/29.The Programmes will also help fund more than 1,000 longer-term settled accommodation units, alongside the intensive support needed by people with the most complex and long-term experiences of rough sleeping.This takes the Government\u2019s total investment in homelessness and rough sleeping services to over \u00a34.4 billion over the next three years, building on the actions set out in A National Plan to End Homelessness.The Christmas pledge is the first step in a longer-term effort to ensure everyone sleeping rough has a genuine route off the streets, with the accommodation and support they need to leave homelessness behind for good.\u202f",
+                "tag": "p"
+            },
+            {
+                "content": "An MHCLG spokesperson said:\"We have had concerns raised to us from a number of charities and councils about broader changes to its terms and conditions that could result in those who are vulnerable to homelessness being excluded from the hotel chain. We have asked Travelodge for a meeting to discuss this as soon as possible.",
+                "tag": "p"
+            }
+        ],
+        "link": "https://mhclgmedia.blog.gov.uk/2026/12/16/travelodge-decision-does-not-undermine-progress-on-the-rough-sleeping-programme/",
+        "blog": "MHCLG in the Media",
+        "blog_link": "https://mhclgmedia.blog.gov.uk",
+        "description": "There has been reports concerning Travelodge announcing it will no longer accept new bookings for people experiencing long-term, street-based homelessness. The Government has received concerns from charities and councils about broader changes to Travelodge\u2019s terms and conditions, which could result \u2026"
+    },
+    {
+        "title": "Testing digital driving licences with verification providers",
+        "authors": [
+            "Carrie Hartnell-Grundy, Engagement Lead",
+            "Florian Chevoppe-Verdier, Engagement Lead"
+        ],
+        "posted_on": "2026-12-16T16:52:08",
+        "categories": [
+            "Digital Centre",
+            "GOV.UK One Login",
+            "GOV.UK Wallet"
+        ],
+        "content": [
+            {
+                "content": "The Government Digital Service (GDS) is developing the digital driving licence in partnership with the Driver and Vehicle Licensing Agency (DVLA). We will start to introduce it from next year.",
+                "tag": "p"
+            },
+            {
+                "content": "Creating a digital driving licence is not enough on its own. Our vision is that people will be able to use it confidently and conveniently when they choose to, whether that\u2019s to confirm their driving entitlements or to prove their identity or their age. This means making sure businesses are ready to accept digital documents as evidence.",
+                "tag": "p"
+            },
+            {
+                "content": "To do this, we need to work closely with digital verification services (DVS) providers. Only providers on the UK digital verification services register will be able to check a digital driving licence. Their technology will allow businesses and other organisations to securely check information shared from a digital driving licence. Digital credentials cannot be visually checked in the same way as physical ones, as there is no reliable way to confirm a digital credential is authentic just by looking at it. The digital check is a much more robust way to be sure the digital driving licence is genuine.",
+                "tag": "p"
+            },
+            {
+                "content": "On 9 December GDS brought together some of these registered providers to test how digital driving licences could be shared and verified in practice.",
+                "tag": "p"
+            },
+            {
+                "content": "The test event builds on the GOV.UK Wallet sandbox launched in October 2026 and marks an important step towards helping people use digital driving licences in everyday situations.",
+                "tag": "p"
+            },
+            {
+                "content": "Chris Bellamy, Interim Director General for Digital Products, welcomed DVS providers at the beginning of the day. She said:",
+                "tag": "p"
+            },
+            {
+                "content": "Why the test event mattered",
+                "tag": "h2"
+            },
+            {
+                "content": "The test event gave the DVS providers a chance to test how their technology will interact with a digital driving licence held in a government digital wallet.",
+                "tag": "p"
+            },
+            {
+                "content": "Providers used test digital driving licences and test data, not real personal information. They explored how information could be shared, received and verified securely. This took place in a secure environment, separate from live services and user data.",
+                "tag": "p"
+            },
+            {
+                "content": "While we are still undertaking a more detailed analysis of the findings from the test event, there are already several lessons we can share.",
+                "tag": "p"
+            },
+            {
+                "content": "Overall, the event demonstrated the value of the close working relationship that GDS and DVS providers have established. Bringing technical teams from government and industry together in person helped us discuss challenges, test scenarios and explore potential solutions in real time.",
+                "tag": "p"
+            },
+            {
+                "content": "Bryn Robinson-Morgan from iProov attended the event. He shared his feedback on the day:",
+                "tag": "p"
+            },
+            {
+                "content": "Testing with a range of providers showed us how DVS services and user journeys differ. This helps us make sure digital driving licences will work consistently across a range of services, devices and users. Working with DVS providers in this way will help us prepare for the digital driving licence being used in the real world.",
+                "tag": "p"
+            },
+            {
+                "content": "Through the testing we gathered constructive feedback from DVS providers on the technical guidance, range of test data and scenarios available, and how we communicate with providers as we move towards launch. We will give DVS providers brand guidance, to support a consistent approach to how the digital driving licence is described, communicated and presented to users.",
+                "tag": "p"
+            },
+            {
+                "content": "Next steps",
+                "tag": "h2"
+            },
+            {
+                "content": "We will use the findings from the event to make improvements to the digital driving licence. GDS and DVLA will continue working with DVS providers and the wider private sector, ahead of further testing events next year. We will soon begin engaging with key industry bodies across relevant sectors to help businesses understand what the digital driving licence will mean for them and how they can prepare to accept it ahead of its introduction. Testing in phases will help us create a digital driving licence that works well for the people who use it and the businesses that accept it.",
+                "tag": "p"
+            },
+            {
+                "content": "Recent changes to licensing legislation in England and Wales mean licensed premises can accept digital proof of age (which could include digital driving licences) for age checks when selling or supplying alcohol, provided the legal requirements are met. In future, digital driving licences are also expected to provide another way for businesses to check whether someone is eligible to buy tobacco and vaping products. This will support more secure age checks and help prevent underage sales.",
+                "tag": "p"
+            },
+            {
+                "content": "Businesses will be able to choose whether to offer digital age checks. People with driving licences in England, Scotland and Wales will also be able to choose whether to use their digital or physical driving licence.",
+                "tag": "p"
+            },
+            {
+                "content": "By testing and improving these journeys with industry, we can help ensure that the digital driving licence is secure and convenient to carry, and useful for age checks and other everyday interactions with businesses.",
+                "tag": "p"
+            }
+        ],
+        "link": "https://gds.blog.gov.uk/2026/12/16/testing-digital-driving-licences-with-verification-providers/",
+        "blog": "Government Digital Service",
+        "blog_link": "https://gds.blog.gov.uk",
+        "description": "We brought digital verification providers together to test how the digital driving licence will be shared and checked. Here's what we learned."
+    },
+    {
         "title": "Who gave the AI permission? Building trust in an agentic world",
         "authors": [
             "Michael Animashaun"
