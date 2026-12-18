@@ -1,5 +1,591 @@
 [
     {
+        "title": "Making digital work for social care",
+        "authors": [
+            "Peter Skinner"
+        ],
+        "posted_on": "2026-12-18T09:10:48",
+        "categories": [
+            "Digital skills and technologies",
+            "Technology and data"
+        ],
+        "content": [
+            {
+                "content": "How would you make the NHS the most digitally enabled health service in the world?",
+                "tag": "h3"
+            },
+            {
+                "content": "For the NHS, the way forward is to build on the progress we\u2019ve already made. But unlike the NHS, which was founded back in 1948, we have the chance to decide where we start for a National Care Service (NCS). We have a once in a lifetime opportunity to make technology part of someone\u2019s care where that\u2019s the best choice rather than treating it as a \u201cnice to have\u201d, and to design a system that\u2019s designed around using digital tools rather than adding them on later.",
+                "tag": "p"
+            },
+            {
+                "content": "It\u2019s not an entirely greenfield area. Telecare use is widespread and many providers are now using care technologies and tools to plan care and organise staff shifts. Many also use digital social care records: software that care staff use to keep and update information such as a person\u2019s care plan and day-to-day notes, instead of keeping paper records. So what we need to do next is focus on getting the existing infrastructure into a place where it provides a solid digital foundation for the NCS.",
+                "tag": "p"
+            },
+            {
+                "content": "We need to build on the work we\u2019ve done so far to help meet the government\u2019s ambition that, by the end of this parliament, all care providers will have an assured digital social care record. Assured\u2019 means NHS England has checked that the system meets national standards, including for safety, security and how it exchanges information with other systems. \u00a0\u00a0We need to increase access to evidence based technologies that help people live independent, fulfilling, lives for longer. And we need to link up systems so that information about someone\u2019s care is available where it is needed, when it is needed.",
+                "tag": "p"
+            },
+            {
+                "content": "I am therefore delighted that we have appointed the Health Innovation Network to work directly with local providers and health and care systems to help achieve these ambitions. They will provide local, hands on, support to those providers who need to move to an assured record system, help to spread innovative care tech, embedding it into day-to-day delivery of care and identify promising new technologies and innovations as they develop.",
+                "tag": "p"
+            },
+            {
+                "content": "The Health Innovation Networks are mobilising support across the country. Care providers, commissioners and partners can find out more about the programme and how to get involved by emailing digitalcareprogramme@healthinnovationsouthwest.com or by visiting https://thehealthinnovationnetwork.co.uk/programmes/digital-and-ai/digital-care-programme/",
+                "tag": "p"
+            }
+        ],
+        "link": "https://socialcare.blog.gov.uk/2026/12/18/making-digital-work-for-social-care/",
+        "blog": "Social care",
+        "blog_link": "https://socialcare.blog.gov.uk",
+        "description": "How would you make the NHS the most digitally enabled health service in the world?"
+    },
+    {
+        "title": "Professional Forester Apprenticeship: what you need to know",
+        "authors": [
+            "Gareth Hopkins"
+        ],
+        "posted_on": "2026-12-18T09:00:00",
+        "categories": [
+            "Careers"
+        ],
+        "content": [
+            {
+                "content": "Applications have opened once again for Forestry Commission places on the 3-year, degree-level Professional Forester Apprenticeship which we lead in partnership with the University of Cumbria and the Institute of Chartered Foresters.",
+                "tag": "p"
+            },
+            {
+                "content": "We\u2019re preparing for 8 more future foresters to join us on this programme next September. Might you be one of them? The closing date for applications is Sunday 21 February, 2027.",
+                "tag": "p"
+            },
+            {
+                "content": "Forestry needs skilled and enthusiastic workers, so if you have a passion to pursue a career in forestry and are looking for an exciting, supportive pathway into the industry, we\u2019d love to hear from you.",
+                "tag": "p"
+            },
+            {
+                "content": "Perhaps you\u2019re keen but unsure of what to expect? We\u2019ve answered some commonly asked questions here. If you\u2019re interested but have been talking yourself out of applying, keep reading\u2026",
+                "tag": "p"
+            },
+            {
+                "content": "I haven\u2019t studied for years. Will I have to take exams?",
+                "tag": "h2"
+            },
+            {
+                "content": "No. There are no exams. It\u2019s a continual assessment process with assignments submitted throughout the course.",
+                "tag": "p"
+            },
+            {
+                "content": "Each module has a tutor, offering expertise and support, and the programme has its own trainers, myself among them, who you\u2019ll be in regular contact with and who provide ongoing support throughout the course.",
+                "tag": "p"
+            },
+            {
+                "content": "Many of our current apprentices have joined us after a break from formal education. It\u2019s important to remember that only 20% of the course is academic study and 80% is on-the-job training. For most of the time, you\u2019ll be based with one of the Forestry Commission\u2019s area teams for hands-on learning among professionals.",
+                "tag": "p"
+            },
+            {
+                "content": "What if I haven\u2019t got any experience in forestry?",
+                "tag": "h2"
+            },
+            {
+                "content": "That\u2019s precisely what the course is for. We will help you gain the experience, qualifications and connections that will help you find a job in the industry when the course ends. Our current apprentices and graduates all joined us from a real mix of professions. We\u2019ve had former teachers, someone from the military, a company director, IT professionals...what really counts is having a passion for forestry and the commitment to see the 3-year course through.",
+                "tag": "p"
+            },
+            {
+                "content": "I can\u2019t afford to take time out from working to study.",
+                "tag": "h2"
+            },
+            {
+                "content": "This is a paid role (\u00a327,903 pa), so you\u2019ll earn as you learn and become qualified. Course fees are covered, as well as essential books, equipment and student membership to The Institute of Chartered Foresters. Every 8 weeks the group gets together for academic studies so travel and accommodation for these trips are all taken care of and meal expenses can be reclaimed.",
+                "tag": "p"
+            },
+            {
+                "content": "Will it improve my chances of getting a job in Forestry?",
+                "tag": "h2"
+            },
+            {
+                "content": "Yes. On completion, successful graduates will earn a Professional Forester Apprenticeship (equivalent to Level 6), a BSc (Hons) Professional Forester and the potential to be an accredited member of The Institute of Chartered Foresters. ",
+                "tag": "p"
+            },
+            {
+                "content": "You\u2019ll also have valuable first-hand experience and contacts. The Forestry sector is fully supportive of the apprenticeship because there\u2019s a real need for skilled foresters to enter the industry. It will open up some great opportunities.",
+                "tag": "p"
+            },
+            {
+                "content": "Will there be opportunities near me?",
+                "tag": "h2"
+            },
+            {
+                "content": "Apprentices will be based with one of our five area teams across England. You can apply to join more than one area team, but you\u2019ll need to be living and working in that area for the duration of the programme. Relocation expenses are not available.",
+                "tag": "p"
+            },
+            {
+                "content": "I already have a degree. Can I still apply?",
+                "tag": "h2"
+            },
+            {
+                "content": "You must have 96 UCAS points and GCSE English Language and Maths grade C/4 or above to be eligible to apply. If you already hold a degree, you can still apply, as long as your degree is not in forestry or a related subject. ",
+                "tag": "p"
+            },
+            {
+                "content": "If you have any queries regarding your eligibility in relation to qualifications and UCAS points, you can email: appandempskills@cumbria.ac.uk.",
+                "tag": "p"
+            },
+            {
+                "content": "How is the teaching delivered?",
+                "tag": "h2"
+            },
+            {
+                "content": "Face-to-face teaching happens in 1-week blocks held roughly every 8 weeks. These take place either at the National School of Forestry in Cumbria, or Cannock Chase in Staffordshire. Online tutorials, self-directed study and enrichment training occur in the weeks between these teaching blocks alongside your role with the Forestry Commission area team. There is no summer break. The final modules of years 1 and 2 run through July and August.",
+                "tag": "p"
+            },
+            {
+                "content": "I\u2019ve submitted my application, what now?",
+                "tag": "h2"
+            },
+            {
+                "content": "Once the closing date has passed on 21 February 2027, we\u2019ll spend time reading all the applications and choosing candidates to progress to the next stage. These people will be invited to one of our assessment days for an interview and to take part in a range of tasks. The assessment days are designed to help you show your passion and strengths \u2013 previous apprentices have said how much they enjoyed this part of the process!",
+                "tag": "p"
+            },
+            {
+                "content": "Conditional offers are made in June, with final offers made in late July or early August ready for a September start.",
+                "tag": "p"
+            },
+            {
+                "content": "Feeling more confident? Visit our apply for a forestry apprenticeship page to find out more about the programme, entry requirements, and how to apply. Applications close at 11.55pm on\u00a0Sunday 21 February, 2027.",
+                "tag": "p"
+            },
+            {
+                "content": "If you\u2019d like to explore other routes into a forestry career, check our collection of forestry careers resources and guidance.",
+                "tag": "p"
+            }
+        ],
+        "link": "https://forestrycommission.blog.gov.uk/2026/12/18/professional-forester-apprenticeship-what-you-need-to-know/",
+        "blog": "Forestry Commission",
+        "blog_link": "https://forestrycommission.blog.gov.uk",
+        "description": "Applications have opened for joining our Professional Forester Apprenticeship this September. Programme Manager Gareth offers advice for anyone considering applying."
+    },
+    {
+        "title": "Understanding the needs of people affected by someone else's gambling",
+        "authors": [
+            "Yashasri Sadagopan"
+        ],
+        "posted_on": "2026-12-17T16:41:32",
+        "categories": [
+            "Alpha",
+            "Discovery",
+            "Gambling harms",
+            "User research"
+        ],
+        "content": [
+            {
+                "content": "In our previous blog, Exploring how digital services can prevent gambling harms, we shared how a\u00a0multidisciplinary team at the\u00a0Department of Health and Social Care (DHSC) is exploring the role digital services can play in preventing and reducing gambling harms.\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "Our initial discovery research focused on understanding the experiences and needs of people who gamble, particularly those experiencing low to moderate levels of harm.\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "But gambling harms do not only affect the person who gambles. They can also have significant impact on partners, children, parents, siblings, friends and others around them, sometimes referred to as \u201caffected others\u201d. \u00a0Evidence suggests that for every person who gambles there are likely 6 affected others.\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "We wanted to better understand these experiences and what they mean for the digital services we're developing.\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "What we did\u00a0",
+                "tag": "h2"
+            },
+            {
+                "content": "Between October and early December, we carried out a focused piece of research with people affected by someone else's gambling.\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "We combined academic and existing research with interviews with five organisations working in gambling support, healthcare, public health and community services.\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "We also spoke directly with three people who had experienced gambling harms through a family member: a wife, a daughter and a sister.\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "Our research explored:\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "Although our participant sample was small, combining their perspectives with existing research and insights from support organisations helped us identify important themes to explore further during Alpha.\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "Gambling harms extend beyond the person gambling\u00a0",
+                "tag": "h2"
+            },
+            {
+                "content": "One of the biggest\u00a0findings was how interconnected gambling harms can be.\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "People may experience stress, isolation and uncertainty while also taking on additional responsibilities\u00a0either on behalf of a person who gambles, or to mitigate some of the harms experienced.\u00a0Financial difficulties can affect housing security, family relationships and emotional wellbeing.\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "In our interviews, we heard how deeply involved family members can become in managing the consequences of someone else's gambling. Some took on responsibility for managing household finances and taking over complete financial control, monitoring spending and setting budgets, alongside trying to maintain relationships and support recovery. \u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "One participant described the emotional weight of these responsibilities:\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "Our research also highlighted how experiences differ depending on someone's relationship with the person gambling.\u00a0For example, a partner managing shared household finances may face different challenges from a sibling trying to support a brother or sister.\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "We also heard from support organisations about more serious experiences, including financial manipulation, coercive control and domestic abuse.\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "These findings reinforce the importance of recognising friends and family as people who may need support in their own right, rather than only as people helping someone who gambles.\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "Finding the right support is not straightforward\u00a0",
+                "tag": "h2"
+            },
+            {
+                "content": "We found that people often begin by searching online, particularly when they do not know where else to turn.\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "Their initial focus is frequently on understanding or helping the person who\u00a0gambles, rather than recognising their own need for support.\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "As circumstances develop, their information needs can quickly become more practical, including managing debts, protecting finances and understanding what to do next.\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "People may piece together information from search engines, charities, peer-support groups, forums and personal recommendations.\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "While some participants valued peer support and connecting with others who had similar experiences, one of our participants found the repeated exposure to distressing stories difficult for their wellbeing.\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "Support organisations also told us that people affected by somebody else's\u00a0gambling may first seek help through food banks, housing and debt advice services, community organisations or their GP, without necessarily identifying gambling as the underlying issue.\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "People need practical guidance, not just information\u00a0",
+                "tag": "h2"
+            },
+            {
+                "content": "Another important finding was the difficulty of talking to someone about their gambling.\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "Participants described trying different approaches, including conversations, letters, emails and sharing information, sometimes without getting the response they hoped for.\u00a0The effectiveness of these conversations is\u00a0shaped by trust, family relationships, emotional responses and whether the person gambling is receptive to advice.\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "No single approach that works for everyone, and friends and family cannot control another person's decisions.\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "One participant described what could have helped:\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "People need practical, realistic guidance that helps them understand their options, navigate difficult conversations, establish boundaries and look after their own wellbeing. It also needs to acknowledge that people may not be ready or able to take a particular step.\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "How we communicate matters\u00a0",
+                "tag": "h2"
+            },
+            {
+                "content": "We also explored how language, tone and content influence people's experiences of seeking help.\u00a0Participants reviewed existing websites offering information for friends and family and shared their reactions to different terminology.\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "We explored the terms\u00a0affected others, friends and family of people who gamble which are\u00a0commonly used within gambling support services.\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "They valued content that accurately reflected the difficulties of living with gambling harms, acknowledged their experiences and offered realistic guidance.\u00a0However, they also wanted tone of voice to be approachable and information to be practical, concise and easy to navigate.\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "This is an important consideration as we develop digital content.\u00a0The language we use should help people recognise themselves, understand their experiences and feel comfortable exploring support, without introducing unnecessary confusion or judgement.\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "What this means for our digital services\u00a0",
+                "tag": "h2"
+            },
+            {
+                "content": "Our findings suggest several areas to explore as we move into the next phase of development.\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "We need to consider how digital services can:\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "These are opportunities to explore, rather than solutions we have already decided to build.\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "What happens next?\u00a0",
+                "tag": "h2"
+            },
+            {
+                "content": "We have now completed our discovery research and are preparing to move into alpha in January 2027. \u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "During alpha, we will explore and test different approaches to meeting the user needs identified through our research.\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "Two areas of focus will be:\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "The insights from our research with friends and family will contribute to this work alongside our wider discovery findings.\u00a0",
+                "tag": "p"
+            }
+        ],
+        "link": "https://digitalhealth.blog.gov.uk/2026/12/17/understanding-the-needs-of-people-affected-by-someone-elses-gambling/",
+        "blog": "Digital health and social care",
+        "blog_link": "https://digitalhealth.blog.gov.uk",
+        "description": "A team from the Department of Health and Social Care is researching how people's gambling affects those close to them. This will help us design better services for preventing gambling harms."
+    },
+    {
+        "title": "AI and Pensions Administration \u2013 The Changing World",
+        "authors": [
+            "Erin Slade - Pensions Technician"
+        ],
+        "posted_on": "2026-12-17T14:38:50",
+        "categories": [
+            "Artificial Intelligence (AI)",
+            "Pensions",
+            "Pensions administration"
+        ],
+        "content": [
+            {
+                "content": "AI is becoming an increasingly prominent part of everyday life. ",
+                "tag": "p"
+            },
+            {
+                "content": "Pension schemes have the opportunity to use this technology to enhance the efficiency and effectiveness of pensions administration, potentially improving experiences for scheme members. ",
+                "tag": "p"
+            },
+            {
+                "content": "For large schemes in particular, AI could support operational efficiencies in complex environments. ",
+                "tag": "p"
+            },
+            {
+                "content": "The greatest benefits may not initially be member-facing. Some schemes may find the strongest early returns come from supporting administrators and improving internal processes behind the scenes.",
+                "tag": "p"
+            },
+            {
+                "content": "How could AI support administration?",
+                "tag": "h2"
+            },
+            {
+                "content": "AI applications in pensions range from analysing data patterns to generating written content and automating routine tasks. These possibilities can understandably be daunting for schemes starting their AI journey. ",
+                "tag": "p"
+            },
+            {
+                "content": "The UK government\u2019s AI Playbook encourages organisations to begin with clearly defined problems and desired outcomes rather than the technology itself. A clear objective helps schemes assess where AI could be effective, and where it should be avoided. ",
+                "tag": "p"
+            },
+            {
+                "content": "As a first step, identify what the scheme is trying to achieve: improving member experience, operational efficiency or management information for decision makers. ",
+                "tag": "p"
+            },
+            {
+                "content": "Administrators deal with high volumes of member queries and calculations. Streamlining query handling and case management may be a useful starting point. For example, AI could help to:",
+                "tag": "p"
+            },
+            {
+                "content": "There is no one-size-fits-all approach: schemes should assess use cases against their specific needs before implementation.",
+                "tag": "p"
+            },
+            {
+                "content": "Governance, risk and regulatory considerations",
+                "tag": "h2"
+            },
+            {
+                "content": "AI also brings risks. Schemes must consider data security, cyber threats, bias and inaccurate outputs. Without sufficient oversight, these could lead to incorrect calculations or member communications. Historical errors or inconsistencies in training data could also be reproduced, potentially disadvantaging some members. ",
+                "tag": "p"
+            },
+            {
+                "content": "Schemes and administrators should not become overly reliant on AI-generated outputs. AI can identify patterns, summarise information or highlight issues, but should not replace professional judgement. Outputs affecting individual cases need appropriate checks. ",
+                "tag": "p"
+            },
+            {
+                "content": "Trustees and scheme managers need proportionate governance arrangements, with clear accountability, testing before implementation and ongoing monitoring and review. ",
+                "tag": "p"
+            },
+            {
+                "content": "The Pensions Regulator (TPR) published an AI Plan in May 2026 and further guidance in October 2026. It recognises AI\u2019s potential but emphasises that accountability remains with trustees and scheme managers. They should understand where AI is used, challenge providers and ensure appropriate controls are in place.",
+                "tag": "p"
+            },
+            {
+                "content": "The common denominator in successful implementation is data quality.",
+                "tag": "h2"
+            },
+            {
+                "content": "Accurate, complete and well-maintained data is fundamental to reliable AI outputs.",
+                "tag": "h3"
+            },
+            {
+                "content": "AI analyses information it receives. Where data is well maintained, it can identify trends and support automation. If underlying data is incomplete, inaccurate or outdated, errors and misleading outputs become more likely, limiting potential benefits. ",
+                "tag": "p"
+            },
+            {
+                "content": "Data audits and cleansing projects are therefore important preparatory steps. These can identify gaps and inconsistencies in member records. Preparations for the Pensions Dashboards Programme have already prompted many schemes to improve their data. ",
+                "tag": "p"
+            },
+            {
+                "content": "Better data can reduce administrator workload and improve member experience, even before AI is considered. ",
+                "tag": "p"
+            },
+            {
+                "content": "AI has the potential to transform pensions administration, as earlier technologies transformed record-keeping and member communications.",
+                "tag": "p"
+            },
+            {
+                "content": "Successful adoption will not be driven by technology alone.",
+                "tag": "h2"
+            },
+            {
+                "content": "Schemes need clear objectives, good data and strong governance to realise benefits while managing risks.",
+                "tag": "h3"
+            },
+            {
+                "content": "A data quality review, followed by a targeted improvement plan where needed, is a practical first step. ",
+                "tag": "p"
+            },
+            {
+                "content": "The schemes that benefit most may not be those that adopt AI fastest, but those that adopt it most responsibly. ",
+                "tag": "p"
+            },
+            {
+                "content": "GAD supports public service pension schemes with administration, data and governance challenges. ",
+                "tag": "p"
+            },
+            {
+                "content": "We can help scheme managers and administrators assess their needs and identify practical improvements. To discuss how we could support your scheme, contact Erin.Slade@gad.gov.uk or Isla.Coates@gad.gov.uk.",
+                "tag": "p"
+            },
+            {
+                "content": "Disclaimer",
+                "tag": "h4"
+            },
+            {
+                "content": "The views expressed are the author\u2019s own and the opinions in this blog post are not intended to provide specific advice. For our full disclaimer, please see the About this blog page. ",
+                "tag": "p"
+            }
+        ],
+        "link": "https://actuaries.blog.gov.uk/2026/12/17/ai-and-pensions-administration-the-changing-world/",
+        "blog": "Actuaries in government",
+        "blog_link": "https://actuaries.blog.gov.uk",
+        "description": "AI offers opportunities to improve pensions administration and member outcomes. We explore where it could add value, the risks schemes need to manage and why good-quality data matters."
+    },
+    {
+        "title": "Restoring the processes that help nature thrive",
+        "authors": [
+            "Professor Sallie Bailey FICFOR, FBES"
+        ],
+        "posted_on": "2026-12-17T12:46:01",
+        "categories": [
+            "Landscapes",
+            "Nature",
+            "Nature Recovery",
+            "Science and evidence",
+            "Wildlife"
+        ],
+        "content": [
+            {
+                "content": "By Professor Sallie Bailey, Chief Scientist, Natural England.",
+                "tag": "p"
+            },
+            {
+                "content": "Following the publication of a new article in Conservation Letters, co-authored with Natural England Board members Lynn Dicks and Clare Fitzsimmons, and subsequent presentation at the British Ecological Society Annual Meeting this week, Natural England Chief Scientist Sallie Bailey explains why lasting nature recovery requires us to protect species and habitats while restoring the natural processes that sustain whole ecosystems.",
+                "tag": "p"
+            },
+            {
+                "content": "Science increasingly shows that protecting nature\u2019s individual parts will not be enough unless we also restore the processes that connect and sustain them. Nature is our essential national infrastructure, underpinning our growth, health and security. ",
+                "tag": "p"
+            },
+            {
+                "content": "Our strategy published a year ago reaffirms Natural England\u2019s purpose to ensure that the natural environment is conserved, enhanced and managed for the benefit of present and future generations. It also marks an important evolution in how we pursue that purpose. Alongside targeted action for threatened species and habitats, we are placing greater emphasis on recovering nature across whole landscapes and seascapes.",
+                "tag": "p"
+            },
+            {
+                "content": "We need a deeper understanding of how to recover nature",
+                "tag": "p"
+            },
+            {
+                "content": "Fundamental to this significant shift in approach has been a better scientific understanding of ecosystems. Nature does not operate as a collection of separate sites and species. An ecosystem is a community of living things interacting with each other and their surroundings. Its health depends on processes such as pollination, decomposition, species movement and the cycling of water, carbon and nutrients.",
+                "tag": "p"
+            },
+            {
+                "content": "These processes can be easy to overlook, but they are what enable nature to function. They sustain clean air and water, food production and flood regulation. When pollution, habitat fragmentation, over-exploitation of resources or climate change disrupt them, both nature and people become more vulnerable.",
+                "tag": "p"
+            },
+            {
+                "content": "This is why lasting nature recovery requires us to look beyond individual interventions. We must continue protecting important species and sites, while also restoring the processes that underpin and connect them across whole landscapes and seascapes.",
+                "tag": "p"
+            },
+            {
+                "content": "Putting science \u00a0into practice",
+                "tag": "p"
+            },
+            {
+                "content": "The 2010 Lawton Review called for natural habitats to become \u2018bigger, better and more joined up\u2019. Since then, our ambitions for nature recovery have increasingly moved beyond the boundaries of individual sites. Our process-based conservation approach builds on that principle, supporting evolution, species movement and interactions, and the natural cycling of water, carbon and nutrients across larger areas. Just as importantly, it brings together the people who live in, work in and care for those places. Restoring ecological processes at this scale cannot be achieved by any one organisation or landowner acting alone.",
+                "tag": "p"
+            },
+            {
+                "content": "Through the voluntary, Government-funded Landscape Recovery scheme, farmers, land managers and other partners are delivering long-term nature recovery across large areas. These partnerships are rooted in places where there are significant opportunities to help natural processes function again. In West Cumbria, for example, the \u2018Upper Duddon\u2019 project is restoring a mosaic of natural habitats, such as temperate rainforest and blanket bogs, across 2,800 ha of uplands. By working with the natural movement and storage of water across the landscape, the project is helping to improve water quality and regulate flooding.",
+                "tag": "p"
+            },
+            {
+                "content": "Wildlife does not recognise artificial boundaries applied by society. A shift in our Protected Site Strategies provides an opportunity to tackle pressures across groups of protected sites rather than treating each site in isolation. In Sussex, Natural England is working with landowners across approximately 450 square kilometres to manage deer populations and enable ancient woodland to regenerate. Coordinated action should be more effective than site-by-site management, which can simply displace deer into neighbouring areas. The partnership is also exploring how a stronger venison market could support the long-term management needed.",
+                "tag": "p"
+            },
+            {
+                "content": "Building on what works",
+                "tag": "p"
+            },
+            {
+                "content": "None of this means turning away from the conservation measures that have protected rare species and habitats from extinction. Those protections remain essential and will continue to be at the heart of our work. Process-based conservation builds on that foundation. It asks us to consider not only the individual species or habitat in front of us, but also the wider system on which it depends. Inevitably, that will sometimes involve difficult choices and trade-offs. What works in one place may not work in another, so decisions must be grounded in local evidence and shaped with the people whose lives and livelihoods are connected to the landscape or seascape.",
+                "tag": "p"
+            },
+            {
+                "content": "For me, this is both the challenge and the promise of the approach. By protecting nature\u2019s constituent parts while restoring the processes that connect them, we can tackle the underlying causes of decline and give whole ecosystems a better chance to recover and adapt.",
+                "tag": "p"
+            },
+            {
+                "content": "That is how we can create healthier, more resilient places in which both nature and people can thrive.",
+                "tag": "p"
+            },
+            {
+                "content": "Read the full paper online, and the Chief Scientist Report for 2026.",
+                "tag": "p"
+            }
+        ],
+        "link": "https://naturalengland.blog.gov.uk/2026/12/17/restoring-the-processes-that-help-nature-thrive/",
+        "blog": "Natural England",
+        "blog_link": "https://naturalengland.blog.gov.uk",
+        "description": "Following the publication of a new article in Conservation Letters, and subsequent presentation at the British Ecological Society Winter Meeting this week, Natural England Chief Scientist Sallie Bailey explains why lasting nature recovery requires us to protect species and habitats while restoring the natural processes that sustain whole ecosystems."
+    },
+    {
         "title": "Developing a renewed area SEND inspection framework",
         "authors": [
             "Adam Sproston, HMI and Programme Director, Area SEND",
