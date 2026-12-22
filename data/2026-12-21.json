@@ -1,5 +1,1200 @@
 [
     {
+        "title": "Brown crab: minimum landing sizes rise from 1 January 2027",
+        "authors": [
+            "FMP policy team, Defra"
+        ],
+        "posted_on": "2026-12-22T10:40:31",
+        "categories": [
+            "- Defra led FMPs",
+            "Implementation"
+        ],
+        "content": [
+            {
+                "content": "If you fish for brown crab (Cancer pagurus, also known as edible crab), the minimum size will start to increase on 1 January 2027. The limit applies to the brown crab you can fish for, keep and land.",
+                "tag": "p"
+            },
+            {
+                "content": "This limit is also called the minimum conservation reference size (MCRS). The first changes include the Eastern and Western Channel.",
+                "tag": "p"
+            },
+            {
+                "content": "When and where the sizes change",
+                "tag": "h2"
+            },
+            {
+                "content": "The timetable below shows when the minimum size for brown crab changes in each sea area, using International Council for the Exploration of the Sea (ICES) division codes.",
+                "tag": "p"
+            },
+            {
+                "content": "From 1 January 2027: 150 mm",
+                "tag": "p"
+            },
+            {
+                "content": "This applies in English waters of ICES divisions 7d (Eastern Channel) and part of 7e (Western Channel) - see the south-west exception below.",
+                "tag": "p"
+            },
+            {
+                "content": "From 31 July 2027: 140 mm beyond 6 nautical miles",
+                "tag": "p"
+            },
+            {
+                "content": "This applies in UK and EU waters of ICES divisions 4b (Central North Sea), 4c (Southern North Sea), 7a (Irish Sea) and part of 7g (Northern Celtic Sea)- see the south-west exception below.",
+                "tag": "p"
+            },
+            {
+                "content": "From 31 December 2028: 150 mm beyond 6 nautical miles",
+                "tag": "p"
+            },
+            {
+                "content": "This applies in UK and EU waters 4a (Northern North Sea), 4b, 4c, 7a and parts of 7g and 7f (Bristol Channel) - see the south-west exception below.",
+                "tag": "p"
+            },
+            {
+                "content": "No change in parts of south-west English waters",
+                "tag": "p"
+            },
+            {
+                "content": "The minimum size stays at 150 mm for females and 160 mm for males within English waters of ICES divisions 7e, 7f, 7g, 7h, 7j2 and 8d when west of 2\u00b0 56.78\u2032 W and south of 52\u00b0 0\u2032 N.\u00a0",
+                "tag": "p"
+            },
+            {
+                "content": "Why the minimum size is rising",
+                "tag": "h2"
+            },
+            {
+                "content": "A higher MCRS gives more brown crabs, also known as edible crabs, time to breed before they are caught.",
+                "tag": "p"
+            },
+            {
+                "content": "Crab stocks in both EU and UK waters are vulnerable, according to reports by ICES and the Centre for Environment, Fisheries and Aquaculture Science (CEFAS).",
+                "tag": "p"
+            },
+            {
+                "content": "A higher limit can protect a greater part of the spawning stock, improve breeding opportunities, and help stocks cope with unexpected changes. It won\u2019t solve every problem facing brown crab. It gives stocks more protection now while we develop a longer-term plan to manage how much fishing takes place. Both are part of our wider plan to keep the fishery sustainable.",
+                "tag": "p"
+            },
+            {
+                "content": "Outside the Channel, we\u2019re raising the minimum size in stages over 2 years. The sustainability of crab stocks, local rules, coastal communities and impacts vary by area. The timetable takes account of higher immediate impacts of moving straight to the higher MCRS in the North Sea and Irish Sea while protecting stocks without undue delay. This supports the sustainability and precautionary objectives of the Fisheries Act 2020 and the crab and lobster fisheries management plan (FMP) - delivering on the FMPs commitment to giving stocks more protection while taking account of regional differences.",
+                "tag": "p"
+            }
+        ],
+        "link": "https://defrafmp.blog.gov.uk/2026/12/22/brown-crab-minimum-landing-sizes-rise-from-1-january-2027/",
+        "blog": "Fisheries Management Plans",
+        "blog_link": "https://defrafmp.blog.gov.uk",
+        "description": "Brown crab minimum conservation reference sizes (MCRS) start to rise on 1 January 2027. Find out what changes where you fish and which limits stay the same."
+    },
+    {
+        "title": "Explainer: Your First Home scheme - Everything first-time buyers need to know",
+        "authors": [
+            "mhclgpress"
+        ],
+        "posted_on": "2026-12-22T10:21:17",
+        "categories": [
+            "Housing"
+        ],
+        "content": [
+            {
+                "content": "Today pre-registration opens for Your First Home meaning tens of thousands of aspiring homeowners can take their first step towards getting the keys to their first home. Interested housebuilders can also now begin the process to become a participating developer.",
+                "tag": "p"
+            },
+            {
+                "content": "\ud83c\udfe0 What is Your First Home?",
+                "tag": "p"
+            },
+            {
+                "content": "Here's how the scheme will help:",
+                "tag": "p"
+            },
+            {
+                "content": "\ud83d\udcb0 How much could you save for a deposit?",
+                "tag": "p"
+            },
+            {
+                "content": "What does a government-backed equity loan mean?",
+                "tag": "p"
+            },
+            {
+                "content": "\ud83d\udd11 Who can apply?",
+                "tag": "p"
+            },
+            {
+                "content": "\ud83d\udcc5 When can you apply?",
+                "tag": "p"
+            },
+            {
+                "content": "\ud83d\udd0d How can you check if you're eligible?",
+                "tag": "p"
+            }
+        ],
+        "link": "https://mhclgmedia.blog.gov.uk/2026/12/22/explainer-your-first-home-scheme-everything-first-time-buyers-need-to-know/",
+        "blog": "MHCLG in the Media",
+        "blog_link": "https://mhclgmedia.blog.gov.uk",
+        "description": "Today pre-registration opens for Your First Home meaning tens of thousands of aspiring homeowners can take their first step towards getting the keys to their first home. Interested housebuilders can also now begin the process to become a participating developer. \u2026"
+    },
+    {
+        "title": "UK approach to digital public infrastructure (DPI)",
+        "authors": [
+            "Sonia Patel, Government Chief Technology Officer, Government Digital Service",
+            "George Clarke, International Policy Lead, Government Digital Service"
+        ],
+        "posted_on": "2026-12-22T10:05:46",
+        "categories": [
+            "Digital strategy",
+            "GDS team",
+            "Global Digital Marketplace"
+        ],
+        "content": [
+            {
+                "content": "Digital public infrastructure (DPI) is a key feature of international digital policy. The technologies behind it have existed for decades. DPI itself only became a coherent, mainstream concept in the early 2020s, notably during India's G20 Presidency in 2023.",
+                "tag": "p"
+            },
+            {
+                "content": "Subsequent G20 meetings, the Organisation for Economic Co-operation and Development's (OECD) Government at a Glance 2025 report, and the United Nations Development Programme's DPI Approach Playbook mean that we now have a comprehensive definition and understanding of DPI. At its simplest, DPI is the set of shared, interoperable and foundational digital systems that underpin inclusive public and private services across a society. These are typically digital identity, payments and data exchange.",
+                "tag": "p"
+            },
+            {
+                "content": "Multilateral organisations, including the World Bank and the United Nations (UN), now frame DPI as essential to sustainable development. Demand is increasing from countries that want to build or strengthen their own digital capabilities.",
+                "tag": "p"
+            },
+            {
+                "content": "The OECD takes a similar view. It treats these foundations as a marker of a country's digital maturity and places them at the heart of its biennial Digital Government Index. The UK ranked fourth in the latest 2025 edition.",
+                "tag": "p"
+            },
+            {
+                "content": "The UK has not formally adopted DPI as a national framework. But we recognise it as a valuable and increasingly influential model. It can help us shape our own approach to designing and running effective digital services. It is also a field in which we can share our experiences and insights.",
+                "tag": "p"
+            },
+            {
+                "content": "The UK has a strong track record in digital government. Through the Government Digital Service (GDS) and the wider public sector, we have developed many of the building blocks at the heart of what the international community now calls DPI.",
+                "tag": "p"
+            },
+            {
+                "content": "These are just some of the products GDS has developed to support the UK digital ecosystem.",
+                "tag": "p"
+            },
+            {
+                "content": "We designed them around a consistent set of principles. We start with user needs, build shared platforms rather than duplicate effort, use open standards where possible and iterate based on evidence. They are, in effect, components of a digital public infrastructure, even if we have not always described them in those terms.",
+                "tag": "p"
+            },
+            {
+                "content": "Our digital infrastructure has been shaped by the specific needs of people and departments, the priorities of successive governments, and the practical realities of transforming services at scale within a complex legacy landscape. This pragmatic, needs-driven approach has produced internationally recognised products such as GOV.UK.",
+                "tag": "p"
+            },
+            {
+                "content": "We are building on this track record through the GDS Firmer Foundations programme. This will strengthen the UK's common data, platform, cloud and compute capabilities. It will also strengthen the enterprise architecture and standards that hold them together.",
+                "tag": "p"
+            },
+            {
+                "content": "This will give us:",
+                "tag": "p"
+            },
+            {
+                "content": "Our context and environment shape what works well in the UK. Nonetheless, we can continue to learn from countries that have taken a different, more deliberately integrated approach. Examples include:",
+                "tag": "p"
+            },
+            {
+                "content": "Each of these offers lessons. But none is a direct blueprint for the UK, given our history, institutional complexity, devolution and diverse supplier landscape.",
+                "tag": "p"
+            },
+            {
+                "content": "As we develop our own digital foundations, we also recognise a responsibility, and an opportunity, to share our expertise with partners around the world. GDS works with the Foreign, Commonwealth and Development Office (FCDO) to contribute to its digital development projects.",
+                "tag": "p"
+            },
+            {
+                "content": "Through initiatives such as the Digital Access Programme, we draw on the UK's hands-on experience of building digital products and running digital government. This helps international partners make well-informed choices about their own digital transformation.",
+                "tag": "p"
+            },
+            {
+                "content": "That support is rooted in practical knowledge:",
+                "tag": "p"
+            },
+            {
+                "content": "Many of the countries we work with are at an earlier stage of their digital journey. The decisions they make now about identity systems, payment products and data exchange will shape their public services for the future. By sharing our insights, including the challenges we have faced, we can help overseas partners avoid common pitfalls and build infrastructure that is open, interoperable and inclusive.",
+                "tag": "p"
+            },
+            {
+                "content": "The UK may not have adopted a formal DPI framework, but our established user-centred approach to digital government is closely aligned with its principles. This has kept us at the forefront of international good practice, as shown by our continued strong performance in the OECD's and UN's international benchmarking. Since GDS was set up, the UK has been doing much of what the international community now advocates under the DPI banner.",
+                "tag": "p"
+            },
+            {
+                "content": "This does not mean that DPI has nothing to offer us. It helps us identify and address gaps in our own digital infrastructure. It is also a useful way to strengthen our international engagement and capacity-building work.",
+                "tag": "p"
+            },
+            {
+                "content": "Understanding our digital and data programmes in DPI terms helps us work more easily with international partners, so they can learn from the UK's experience. It also supports the wider objectives of the Department for Culture, Media and Sport (DCMS) and the UK Government. Working confidently with DPI is therefore an extension of our approach in GDS, not a departure from it.",
+                "tag": "p"
+            }
+        ],
+        "link": "https://gds.blog.gov.uk/2026/12/22/uk-approach-to-digital-public-infrastructure-dpi/",
+        "blog": "Government Digital Service",
+        "blog_link": "https://gds.blog.gov.uk",
+        "description": "What is digital public infrastructure, and where does the UK stand? Our approach, what we've built and how we're sharing our experience with partners."
+    },
+    {
+        "title": "Environment Agency investigation into sewage treatment works moves into final phase",
+        "authors": [
+            "Environment Agency"
+        ],
+        "posted_on": "2026-12-22T08:00:00",
+        "categories": [
+            "Regulated industry",
+            "Rivers",
+            "Water",
+            "Water Monitoring"
+        ],
+        "content": [
+            {
+                "content": "We\u2019ve reached the final phase of our largest ever criminal investigation into potential breaches of environmental permits by all water and sewerage companies discharging into English waters. These permits set rules on what companies can release into rivers and seas to limit pollution and protect people and wildlife.",
+                "tag": "p"
+            },
+            {
+                "content": "We\u2019re now inviting water companies to formal interviews under caution and have already completed several of these interviews. We\u2019ll then decide what action, if any, to take in each case.",
+                "tag": "p"
+            },
+            {
+                "content": "Today we\u2019re confirming our decision to prosecute Wessex Water Services Limited for alleged discharges and breaches of its permit. This is a major step forward in the investigation.",
+                "tag": "p"
+            },
+            {
+                "content": "This first case does not indicate what action, if any, we\u2019ll take in the other cases, and no significance should be attached to the fact that Wessex is the first company we've reached a decision on.",
+                "tag": "p"
+            },
+            {
+                "content": "No water company is above the law. We're investigating potential offences by every water company operating in England and we expect to announce our decision for each company over the coming months.",
+                "tag": "p"
+            },
+            {
+                "content": "What is the Environment Agency investigating?",
+                "tag": "p"
+            },
+            {
+                "content": "This is the largest criminal investigation the Environment Agency has ever carried out. It covers more than 2,200 wastewater treatment works across 10 water and sewerage companies. Our investigators have visited sites, gathered evidence and analysed around 2 billion data points.",
+                "tag": "p"
+            },
+            {
+                "content": "What happens after the interviews?",
+                "tag": "p"
+            },
+            {
+                "content": "We\u2019re investigating each company separately. We\u2019ll decide whether to take action once we\u2019ve completed the investigation and legal review for each company, without waiting for all 10 investigations to finish. We\u2019ll consider the options set out in our enforcement and sanctions policy.",
+                "tag": "p"
+            },
+            {
+                "content": "We know people want answers about what\u2019s entering their local rivers. We\u2019ll share updates when we can, but there are limits to what we can say while investigations are ongoing or cases are before the courts. In the meantime, our teams continue to inspect treatment works, check compliance with permits and respond to reports of pollution.",
+                "tag": "p"
+            },
+            {
+                "content": "How is the Environment Agency holding water companies to account?",
+                "tag": "p"
+            },
+            {
+                "content": "The prosecution comes as the government sets out its ten-year plan, Hope for Britain, which commits to ending the cycle of failure in England's water industry, with stronger oversight and tougher enforcement so that rivers and seas are cleaner by 2036.",
+                "tag": "p"
+            },
+            {
+                "content": "As part of the Environment Agency's wider work to tackle poor environmental performance in the water industry, we\u2019re carrying out more inspections and strengthening monitoring. This helps us identify failures, require companies to put them right and take enforcement action to protect the environment.",
+                "tag": "p"
+            },
+            {
+                "content": "In the past year, we carried out more than 10,000 inspections, which led to around 3,000 demands for improvement.",
+                "tag": "p"
+            },
+            {
+                "content": "Criminal cases against large organisations are complex. Investigators must gather and test evidence, and cases go through legal review and the court process. Fines can only follow a guilty plea or a conviction after trial. That takes time, but it delivers results: since 2015, we've concluded 77 prosecutions against water and sewerage companies, securing more than \u00a3175 million in fines, including more than \u00a324 million since July 2024.",
+                "tag": "p"
+            },
+            {
+                "content": "Enforcement action can also extend to individuals. In July 2026, we announced criminal proceedings against Southern Water and former employees, including its former chief executive, in connection with alleged environmental offences.",
+                "tag": "p"
+            },
+            {
+                "content": "Where can I find updates?",
+                "tag": "p"
+            },
+            {
+                "content": "We\u2019ll continue to provide regular updates here. Visit the Environment Agency Water Hub to follow our work to protect England\u2019s waters and hold water companies to account.",
+                "tag": "p"
+            }
+        ],
+        "link": "https://environmentagency.blog.gov.uk/2026/12/22/environment-agency-investigation-into-sewage-treatment-works-moves-into-final-phase/",
+        "blog": "Environment Agency: For homes and habitats.",
+        "blog_link": "https://environmentagency.blog.gov.uk",
+        "description": "We\u2019ve reached the final phase of our largest ever criminal investigation into potential breaches of environmental permits by all water and sewerage companies discharging into English waters. These permits set rules on what companies can release into rivers and seas \u2026"
+    },
+    {
+        "title": "Council funding: the facts behind the headlines",
+        "authors": [
+            "mhclgpress"
+        ],
+        "posted_on": "2026-12-21T21:55:10",
+        "categories": [
+            "Council finance",
+            "Uncategorized"
+        ],
+        "content": [
+            {
+                "content": "There has been commentary on the government\u2019s decision to propose new council tax referendum principles for six local authorities of 5 per cent plus \u00a3150, to ensure council taxpayers are not hit with extremely large rises in a single year.",
+                "tag": "p"
+            },
+            {
+                "content": "A new approach balances fairness for taxpayers and councils",
+                "tag": "p"
+            },
+            {
+                "content": "The requirement to have a referendum to increase council tax by more than 5 per cent was waived for six local authorities with historically low council tax to allow them to increase their spending power and adapt to Fair Funding Review 2.0 grant allocations. They are the City of London, Hammersmith and Fulham, Kensington and Chelsea, Wandsworth, Westminster, and Windsor and Maidenhead.",
+                "tag": "p"
+            },
+            {
+                "content": "However, recent months have seen proposals for extremely large increases from many of these councils, with some bills potentially set to double overnight.",
+                "tag": "p"
+            },
+            {
+                "content": "A decision has been taken to limit council tax increases to 5 per cent plus \u00a3150 amid concerns that bills could rise by very large amounts suddenly in these areas, which would in many cases have brought their spending power per person well above the average of London authorities.",
+                "tag": "p"
+            },
+            {
+                "content": "The government is determined to reduce the cost of living for households and believes even where bills are low it\u2019s unfair for households in these areas to have their bills go up so much, so suddenly. This limit also means that councils can spread any increase over two years rather than asking residents to absorb it in one go.",
+                "tag": "p"
+            },
+            {
+                "content": "The government is already providing significant transitional protections for these local authorities",
+                "tag": "p"
+            },
+            {
+                "content": "The government has already put in place protections to allow councils to adjust to the Fair Funding Review, with a guarantee that no council will see its main funding fall below 95 per cent of what it received before the reforms over the three-year,\u202fmulti-year settlement period. This guarantee is designed to protect authorities and council taxpayers from sharp cuts or tax increases.",
+                "tag": "p"
+            },
+            {
+                "content": "In 2027-2028, authorities in receipt of transitional protections will receive no less than 95 per cent of their previous income, with City of London (\u00a332.4 million in income protection), Hammersmith and Fulham (\u00a311.8 million), Kensington and Chelsea (\u00a333.7 million), Wandsworth (\u00a37.8 million)\u202fand Westminster (\u00a319m) all receiving substantial support. In the case of Windsor and Maidenhead, its Core Spending Power is expected to increase from \u00a3137.2 million to \u00a3144.3 million.",
+                "tag": "p"
+            },
+            {
+                "content": "In most cases, spending power for these councils will still go up for next year because of other changes in the Settlement",
+                "tag": "p"
+            },
+            {
+                "content": "Our new, more balanced approach takes account of the need for fairness to national taxpayers and protection for households in these areas, by setting a limit of 5 per cent plus \u00a3150 per household for the average Band D home in these six areas for the next two years.",
+                "tag": "p"
+            },
+            {
+                "content": "The new cap still means that in the vast majority of these cases, Core Spending Power in these areas will be the same or greater than it was last year. Any council wanting to go further can do so by putting the proposal to residents to approve the rise in a referendum.",
+                "tag": "p"
+            },
+            {
+                "content": "The government is backing councils with \u00a380 billion in spending power and investment in SEND reform",
+                "tag": "p"
+            },
+            {
+                "content": "Over \u00a380 billion has also\u202fbeen made available for local authorities in 2027/2028 across England through the Provisional Local Government Finance Settlement to help back vital services communities rely on. This is the second year of a multi-year settlement, and recognising the pressures that councils face, the government will cover 95 per cent of Special Educational Needs and Disabilities deficits this year worth more than \u00a34 billion.",
+                "tag": "p"
+            },
+            {
+                "content": "Affected councils also have other ways to manage their budgets. They benefit from income from sales, fees and charges, such as parking, planning and licensing, which is separate from their Core Spending Power. Many councils that benefited under the previous funding system have also built up substantial financial reserves that can be used to mitigate the impact on households. And in two cases, councils raised their council tax by less than the referendum threshold last year, which will have affected the funding available to them this year.",
+                "tag": "p"
+            },
+            {
+                "content": "What\u2019s more, by not using central government funding to subsidise these councils\u2019 very low bills, we are able to direct an additional \u00a3250 million towards public services in areas of higher need. This is why the government originally\u202fset out that it would remove limits on council tax rises for these councils in 2027-28 and 2028-29.",
+                "tag": "p"
+            },
+            {
+                "content": "The Fair Funding Review 2.0 is rebalancing an outdated council funding system to make it work better across the country",
+                "tag": "p"
+            },
+            {
+                "content": "The changes the government is making to the way local authorities are funded through the Fair Funding Review 2.0 will ultimately increase fairness in the system.\u202fThe outdated system, which allowed some councils to build up savings while others faced financial collapse, was replaced by an evidence-based system that reflects the pressures councils face, including deprivation, demand for services and local costs such as wages and rents.",
+                "tag": "p"
+            },
+            {
+                "content": "Our changes also mean that nine in 10 councils will receive funding that broadly matches their assessed relative need by the end of the multi-year Settlement, up from around a third before our reforms.",
+                "tag": "p"
+            },
+            {
+                "content": "The government will continue to work in partnership with local authorities, and has always been clear any authority that has concerns about its ability to set or maintain a balanced budget should approach the department in the first instance.",
+                "tag": "p"
+            },
+            {
+                "content": "An MHCLG spokesperson said:\u202f ",
+                "tag": "p"
+            },
+            {
+                "content": "\"Even where bills are low, it's not fair for residents to absorb a sharp rise in one go. We have made a decision that balances the needs of these councils while also protecting taxpayers from some of the sudden, very large rises that have been proposed.",
+                "tag": "p"
+            },
+            {
+                "content": "\u201cCouncils can put their proposals to a local referendum, and they are also set to benefit from the more than \u00a380 billion of funding we are making available to local government, as well as wider support for SEND costs.",
+                "tag": "p"
+            },
+            {
+                "content": "\"These councils also benefit from significant transitional protections in the multi-year settlement to prevent funding cliff edges. And core spending power in the vast majority of these authorities will still be the same or higher in the coming financial year.\"",
+                "tag": "p"
+            }
+        ],
+        "link": "https://mhclgmedia.blog.gov.uk/2026/12/21/council-funding-the-facts-behind-the-headlines/",
+        "blog": "MHCLG in the Media",
+        "blog_link": "https://mhclgmedia.blog.gov.uk",
+        "description": "There has been commentary on the government\u2019s decision to propose new council tax referendum principles for six local authorities of 5 per cent plus \u00a3150, to ensure council taxpayers are not hit with extremely large rises in a single year. \u2026"
+    },
+    {
+        "title": "Private Finance Taskforce convenes to improve farm profitability in England",
+        "authors": [
+            "Will Lockhart",
+            "Katie Leach"
+        ],
+        "posted_on": "2026-12-21T17:22:01",
+        "categories": [
+            "Conversations we're having",
+            "Farming and Countryside Team",
+            "Private Finance Taskforce",
+            "Webinars"
+        ],
+        "content": [
+            {
+                "content": "Last week, the new 'Farming Profitability and Private Finance Taskforce' met for the first time in London. The group will work to identify effective actions to increase investment in sustainable agriculture in England.",
+                "tag": "p"
+            },
+            {
+                "content": "The taskforce was established in response to a recommendation from Baroness Batters\u2019 independent Farming Profitability Review, published in December 2025. It is the Government\u2019s next step in delivering the Farming Roadmap 2050: Growing England\u2019s Future.",
+                "tag": "p"
+            },
+            {
+                "content": "The taskforce\u2019s mission is to help unlock practical opportunities to diversify farm revenue, build resilience and protect the environment through private financial flows.",
+                "tag": "p"
+            },
+            {
+                "content": "This includes exploring how private finance could support investment in more productive, resilient and sustainable farming businesses, and create new income opportunities for farmers from environmental outcomes.",
+                "tag": "p"
+            },
+            {
+                "content": "Convened by Defra and co-chaired with Lloyds Banking Group, the Taskforce brings together experts from farming, the agri-food supply chain, innovation, and the wider private sector.",
+                "tag": "p"
+            },
+            {
+                "content": "The Taskforce will operate over approximately nine months.",
+                "tag": "p"
+            },
+            {
+                "content": "Speaking on the taskforce, Agriculture Minister Stephen Morgan MP said:",
+                "tag": "p"
+            },
+            {
+                "content": "On-the-ground experiences will be central to the work of the taskforce. It will meet in a variety of locations around England, including on farms.",
+                "tag": "p"
+            },
+            {
+                "content": "The group will speak to farmers and land managers about how actions the group proposes could work in practice.\u00a0 We want to hear what the opportunities and challenges are to secure private finance for farming businesses.",
+                "tag": "p"
+            },
+            {
+                "content": "If you have any experience or views you\u2019d like to share with the Taskforce, you can email us on privatefinancetaskforce@defra.gov.uk.",
+                "tag": "p"
+            },
+            {
+                "content": "Drawing on these insights and experience across farming, the wider industry and finance, the taskforce will turn insights into policy recommendations and practical action.",
+                "tag": "p"
+            },
+            {
+                "content": "We have already identified some common barriers that can hold back investment, including cost, availability of finance, risks and uncertainties.",
+                "tag": "p"
+            },
+            {
+                "content": "Katie Leach, Taskforce Co-Chair and Head of Nature, Lloyds Banking Group said:",
+                "tag": "p"
+            },
+            {
+                "content": "We will continue to update the Defra Farming Blog as the Taskforce continues its work and develops actions. Make sure you subscribe to never miss an update.",
+                "tag": "p"
+            },
+            {
+                "content": "Join our private finance webinar in 2027",
+                "tag": "h2"
+            },
+            {
+                "content": "On Wednesday 3 February 2027, between 5 \u2013 6:30pm, Defra is hosting a free webinar: \u2018Navigating Green Finance for Your Farm: practical guidance from private finance providers, industry experts and local farmers\u2019.",
+                "tag": "p"
+            },
+            {
+                "content": "Farmers and land managers will hear about the growing range of green and private finance opportunities available, how these work alongside government support, and how they could support investment in more sustainable farming practices, including improving soil health.",
+                "tag": "p"
+            },
+            {
+                "content": "Sign up to attend the webinar here.",
+                "tag": "p"
+            },
+            {
+                "content": "In this session, you\u2019ll hear advice and real-world insights from private finance providers, industry experts and local farming groups on how to navigate green finance, access the support available and make it work for your farm business.",
+                "tag": "p"
+            },
+            {
+                "content": "There will also be a live Q&A at the end of the session with all our speakers to give attendees the opportunity to ask specific questions on the range of topics covered or related questions.",
+                "tag": "p"
+            },
+            {
+                "content": "Submit any questions you have for our panel of experts in advance of the webinar.",
+                "tag": "p"
+            },
+            {
+                "content": "Please note, this webinar is intended to provide general information about green and private finance opportunities. It does not constitute financial advice or a recommendation of any individual provider, product or funding option, and the inclusion of speakers does not imply Defra endorsement. Farmers and land managers are encouraged to consider their own circumstances, compare the options available and seek appropriate independent advice where needed.",
+                "tag": "p"
+            },
+            {
+                "content": "Members of the taskforce",
+                "tag": "h2"
+            }
+        ],
+        "link": "https://defrafarming.blog.gov.uk/2026/12/21/private-finance-taskforce-convenes-to-improve-farm-business-profitability-in-england/",
+        "blog": "Farming",
+        "blog_link": "https://defrafarming.blog.gov.uk",
+        "description": "We share insights from the first meeting of a new taskforce looking at how to increase private sector financing for sustainable agriculture."
+    },
+    {
+        "title": "How the government is supporting the NHS with winter pressures",
+        "authors": [
+            "dhscpressoffice"
+        ],
+        "posted_on": "2026-12-21T16:22:23",
+        "categories": [
+            "Winter"
+        ],
+        "content": [
+            {
+                "content": "The NHS is facing a difficult winter. Flu has hit early and hard, adding to the pressure on hospitals following a summer of record demand. Staff are working incredibly hard to care for patients, but the challenges facing our health service are significant.",
+                "tag": "p"
+            },
+            {
+                "content": "We go into winter with thousands more doctors and nurses and record numbers of appointments and treatments being delivered. That is important progress, but we know there is more to do. Staff need a system that works with them and patients deserve safe, timely and dignified care.",
+                "tag": "p"
+            },
+            {
+                "content": "That\u2019s why the government is investing in additional urgent and emergency care capacity, strengthening support for vulnerable patients and helping more people get protected against flu.",
+                "tag": "p"
+            },
+            {
+                "content": "Here's what we're doing to support the NHS through winter and build a service that is there for everyone when they need it.",
+                "tag": "p"
+            },
+            {
+                "content": "\u00a3140 million extra to boost urgent care",
+                "tag": "p"
+            },
+            {
+                "content": "The government is investing an additional \u00a3140 million in 14 urgent care schemes across England, including new urgent treatment centres, same-day emergency care services and improvements to A&E departments. A further 25 new or expanded urgent care sites will open this winter, which are expected to handle more than 90,000 attendances over three months. These additional services will help more patients receive the care they need quickly, while easing pressure on busy A&E departments and allowing emergency staff to focus on those who need them most.",
+                "tag": "p"
+            },
+            {
+                "content": "The NHS also received \u00a3190 million through the Autumn Budget to help manage winter pressures. The funding will support hospitals and NHS services to respond to increased demand, improve the flow of patients through hospitals and help ensure beds are available for those who need them most.",
+                "tag": "p"
+            },
+            {
+                "content": "Read more about the \u00a3140 million investment in urgent care.",
+                "tag": "p"
+            },
+            {
+                "content": "Making it easier to get your flu vaccine",
+                "tag": "h3"
+            },
+            {
+                "content": "The government is working to increase flu vaccination uptake, helping protect people against serious illness and reduce pressure on NHS services.",
+                "tag": "p"
+            },
+            {
+                "content": "More than 18 million flu vaccinations have already been delivered this autumn and winter, over half a million more than at the same point last year.",
+                "tag": "p"
+            },
+            {
+                "content": "And more than 600,000 additional flu vaccinations have been delivered to school-aged children compared with the same point last year. This progress has been supported by a range of measures to make vaccination easier, including the rollout of a new digital consent tool to around 14,000 schools, helping parents and carers give permission for their children to be vaccinated more quickly and easily.",
+                "tag": "p"
+            },
+            {
+                "content": "More community pharmacies are offering flu vaccinations, giving eligible people greater choice over where they can get protected. The NHS is also introducing simpler digital booking tools and targeted invitations to make arranging a vaccination easier. For the first time, people aged 16 and over experiencing homelessness, including those sleeping rough or staying in hostels and night shelters, are eligible for free flu and pneumococcal vaccinations, helping protect some of the most vulnerable people this winter.",
+                "tag": "p"
+            },
+            {
+                "content": "Getting vaccinated remains one of the best ways eligible people can protect themselves and their loved ones against flu, reducing their risk of serious illness and helping ease pressure on hospitals.",
+                "tag": "p"
+            },
+            {
+                "content": "Find out if you're eligible and book your flu vaccination.",
+                "tag": "p"
+            },
+            {
+                "content": "\u00a330 million boost to flu hit hospitals",
+                "tag": "h3"
+            },
+            {
+                "content": "The government has provided an additional \u00a330 million to help hospitals facing the greatest pressures this winter free up beds and get patients home safely. ",
+                "tag": "p"
+            },
+            {
+                "content": "The funding supports short-term care packages, including home adaptations, temporary care and rehabilitation, helping patients who are well enough to leave hospital access the support they need sooner. ",
+                "tag": "p"
+            },
+            {
+                "content": "With flu cases rising sharply and almost 14,000 patients remaining in hospital on any given day despite no longer needing hospital care, this investment aims to free up thousands of hospital bed days, reduce pressure on A&E departments and help tackle corridor care.",
+                "tag": "p"
+            },
+            {
+                "content": "Flu hit hospitals to get \u00a330 million boost - GOV.UK",
+                "tag": "p"
+            },
+            {
+                "content": "Supporting up to 300,000 of the most vulnerable patients",
+                "tag": "h3"
+            },
+            {
+                "content": "The government is reinvesting \u00a340 million in a new programme to help GPs proactively support up to 300,000 of the most frail and vulnerable patients this winter. ",
+                "tag": "p"
+            },
+            {
+                "content": "The programme will help GPs identify patients who may be at greater risk of becoming seriously unwell and provide additional support before their health deteriorates. By offering more proactive care, the programme aims to help vulnerable patients stay well at home, avoid unnecessary hospital visits and reduce pressure on NHS services.",
+                "tag": "p"
+            },
+            {
+                "content": "Read more about the \u00a340 million programme to support vulnerable patients.",
+                "tag": "p"
+            },
+            {
+                "content": "Tackling corridor care",
+                "tag": "h3"
+            },
+            {
+                "content": "The government is also taking action to tackle corridor care, where patients are treated in hospital corridors and other unsuitable spaces because appropriate beds or treatment areas are unavailable. New targets announced on 7 December aim to eradicate corridor care across NHS hospitals in England by December 2028, bringing forward the government's previous ambition.",
+                "tag": "p"
+            },
+            {
+                "content": "Under the plans, 40 NHS trusts will be supported to reach zero corridor care in emergency departments by March 2027, rising to 72 trusts by March 2028. Hospital leaders must also agree plans by Christmas to tackle corridor care, with specialist teams providing targeted support to hospitals facing the greatest challenges. The NHS will continue publishing hospital-level corridor care figures to track progress and identify where further improvements are needed.",
+                "tag": "p"
+            },
+            {
+                "content": "These measures aim to ensure more patients receive safe, timely and dignified care, while helping hospitals manage demand more effectively throughout the year.",
+                "tag": "p"
+            },
+            {
+                "content": "Read more about the government's plan to eradicate corridor care.",
+                "tag": "p"
+            },
+            {
+                "content": "Community care",
+                "tag": "h3"
+            },
+            {
+                "content": "The government is working to ease pressure on hospitals and help more people get the care they need in the community. The NHS's December Home for Christmas initiative is bringing together hospitals, local authorities and social care providers to help patients return home safely as soon as they are ready, reducing unnecessary hospital stays and freeing up beds for those who need urgent treatment.",
+                "tag": "p"
+            },
+            {
+                "content": "Recent research from the NIHR found that almost one in five (18.9%) Emergency Department attendances in England are classified as \u201cnon-urgent.\" The public can also play an important role by using the most appropriate NHS service for their needs. Community pharmacies can provide advice and treatment for common conditions, while urgent treatment centres and NHS 111 can help people access care for urgent but non-life-threatening problems.",
+                "tag": "p"
+            },
+            {
+                "content": "The government is also making it easier for patients to access care closer to home through Pharmacy First, helping people get treatment for common conditions at their local pharmacy without needing a GP appointment. Alongside this, more than 2,800 additional GPs are now in post compared with July 2024, with millions more appointments being delivered and improved online booking making it easier for patients to access the care they need.",
+                "tag": "p"
+            },
+            {
+                "content": "A&E and 999 remain there for serious or life-threatening emergencies.",
+                "tag": "p"
+            },
+            {
+                "content": "Bringing care closer to home for almost two million people",
+                "tag": "h3"
+            },
+            {
+                "content": "Looking ahead, the government's new Neighbourhood Support Teams will transform care for almost two million people in England with the greatest health and care needs.",
+                "tag": "p"
+            },
+            {
+                "content": "These teams will bring together health and care professionals to provide more personalised, coordinated support for patients who are most at risk of becoming seriously unwell. By helping people manage their health conditions and access the right care closer to home, the teams aim to prevent avoidable hospital admissions and help more people remain safe and well in their own homes.",
+                "tag": "p"
+            },
+            {
+                "content": "Read more about the government's plans to bring personalised care closer to home.",
+                "tag": "p"
+            }
+        ],
+        "link": "https://healthmedia.blog.gov.uk/2026/12/21/how-the-government-is-supporting-the-nhs-with-winter-pressures/",
+        "blog": "Department of Health and Social Care Media Centre",
+        "blog_link": "https://healthmedia.blog.gov.uk",
+        "description": "The NHS is facing a difficult winter. Flu has hit early and hard, adding to the pressure on hospitals following a summer of record demand. Staff are working incredibly hard to care for patients, but the challenges facing our health \u2026"
+    },
+    {
+        "title": "King scallop dredging: what\u2019s changing in 2027",
+        "authors": [
+            "FMP policy team, Defra"
+        ],
+        "posted_on": "2026-12-21T15:31:11",
+        "categories": [
+            "- Defra led FMPs",
+            "Implementation"
+        ],
+        "content": [
+            {
+                "content": "If you fish for king scallops (Pecten maximus) using a dredge, you need to be aware of two changes planned for 2027: a longer closure in the eastern English Channel and a new limit on dredges in English offshore waters.",
+                "tag": "p"
+            },
+            {
+                "content": "Eastern English Channel: longer closure",
+                "tag": "h3"
+            },
+            {
+                "content": "The annual closure of the king scallop fishery in the eastern English Channel (ICES division 7d) will apply from 15 May to 30 September from 2027. The closure will apply to all scallop dredging vessels.",
+                "tag": "p"
+            },
+            {
+                "content": "The longer closure will provide increased protection to scallops while they spawn. Matching the dates on both sides of the Channel should mean fewer vessels switch to English waters when grounds on the other side are closed.",
+                "tag": "p"
+            },
+            {
+                "content": "English offshore waters: 14 dredges a side",
+                "tag": "h2"
+            },
+            {
+                "content": "From 31 July 2027, a maximum dredge limit will be introduced in the English offshore area.",
+                "tag": "p"
+            },
+            {
+                "content": "The limit will be a maximum of 14 dredges on each side of the vessel when fishing for king scallops in English waters beyond 12 nautical miles. \u00a0The dredge limit aims to provide increased protection to stocks and seabed by limiting the maximum amount of gear that can be used.",
+                "tag": "p"
+            },
+            {
+                "content": "There is currently no cap on dredge numbers in English offshore waters. The cap will affect larger vessels that tow more than 14 a side. It could also affect seafood processors and other coastal businesses that rely on those vessels for supply.",
+                "tag": "p"
+            },
+            {
+                "content": "What happens next?",
+                "tag": "h2"
+            },
+            {
+                "content": "These measures have been agreed between the UK and the EU under a 'written record\u2019 agreement. You can read the written record of the 2027 UK\u2013EU fisheries consultations. That document does not, on its own, change the rules for fishing vessels.",
+                "tag": "p"
+            },
+            {
+                "content": "The closure will continue to be introduced through fishing licence conditions, as it has been in previous years. Those conditions will tell you when each rule starts and which vessels it applies to. We then plan to introduce the dredge limit through a change to the Scallop Fishing (England) Order 2012.",
+                "tag": "p"
+            },
+            {
+                "content": "Why act now rather than wait for the long-term framework?",
+                "tag": "h2"
+            },
+            {
+                "content": "Work is ongoing to develop longer-term limits on catches or fishing activity, which takes time. We need better evidence to set those limits and a way to check how well they work. The longer closure and dredge limit can help protect the fishery in the meantime. These measures will not affect the longer-term considerations of management.\u202f",
+                "tag": "p"
+            },
+            {
+                "content": "These are first steps under the king scallop fisheries management plan (FMP). We\u2019ll track where vessels fish and what they land and look at the effects on scallop stocks and businesses. What we learn will help shape any future limits on catches or fishing activity.",
+                "tag": "p"
+            },
+            {
+                "content": "For updates on the new rules, subscribe to the FMP blog.",
+                "tag": "p"
+            }
+        ],
+        "link": "https://defrafmp.blog.gov.uk/2026/12/21/king-scallop-dredging-whats-changing-in-2027/",
+        "blog": "Fisheries Management Plans",
+        "blog_link": "https://defrafmp.blog.gov.uk",
+        "description": "What a longer eastern Channel closure and an offshore dredge limit could mean for you."
+    },
+    {
+        "title": "Taking libraries into the heart of communities during the National Year of Reading",
+        "authors": [
+            "The Reading Agency"
+        ],
+        "posted_on": "2026-12-21T14:53:40",
+        "categories": [
+            "Case study"
+        ],
+        "content": [
+            {
+                "content": "The National Year of Reading 2026 is a campaign to address the steep decline in reading amongst children, young people and adults. As part of the campaign, The Reading Agency was appointed to deliver and support public library engagement.\u00a0 This is the second blog from The Reading Agency to illustrate how libraries are creating new routes into reading during the National Year of Reading",
+                "tag": "p"
+            },
+            {
+                "content": "What happens when libraries take books, activities and expertise beyond their usual settings - or transform the library itself into a destination for the whole community?",
+                "tag": "p"
+            },
+            {
+                "content": "Through National Year of Reading microgrants, delivered by The Reading Agency with funding from the Department for Digital, Culture, Media and Sport, library services in Darlington, Wirral and Cornwall have been finding new ways to connect with families who have had little or no previous contact with their local library. Their projects range from a large-scale family takeover day, to mobile library services visiting parks, Family Hubs and holiday programmes.",
+                "tag": "p"
+            },
+            {
+                "content": "The funding has enabled library teams to work in places where families already feel comfortable, remove practical barriers to participation and build relationships that continue beyond a single event. Together, these projects show how locally designed activity can introduce new audiences to reading while creating lasting connections with library services.",
+                "tag": "p"
+            },
+            {
+                "content": "Welcoming new families in Darlington",
+                "tag": "h2"
+            },
+            {
+                "content": "Darlington Libraries used its microgrant to provide a full programme of free activities for its Library Takeover Day.",
+                "tag": "p"
+            },
+            {
+                "content": "Running from 11am to 3pm, the event offered something for children of different ages and their families. Main-stage activities included a storytelling adventure, an illustrator draw-along, a character dance party and a performance by a local performing arts group.",
+                "tag": "p"
+            },
+            {
+                "content": "Across the library, families could meet local authors and have books signed, take part in crafts and face painting, encounter animals, enjoy magic performances and meet popular characters. Stalls from local businesses and partners, including Learning & Skills, the 0\u201319 Health Team and BookTrust, also connected visitors with other sources of local information and support.",
+                "tag": "p"
+            },
+            {
+                "content": "The event had originally been planned for Darlington Market Square, but adverse weather meant it had to be moved inside the library. Despite the last-minute change, approximately 600 adults and children attended throughout the day.",
+                "tag": "p"
+            },
+            {
+                "content": "Alongside existing library users, the event attracted many families who were completely new to the service and led to a significant number of new library memberships. By creating a lively and inclusive experience, the Takeover Day introduced more families to the library as a place for reading, creativity, connection and enjoyment.",
+                "tag": "p"
+            },
+            {
+                "content": "Building relationships beyond the library walls in Wirral",
+                "tag": "h2"
+            },
+            {
+                "content": "Wirral Libraries used its microgrant, alongside additional funding, to develop a mobile micro-library programme delivered in parks, Family Hubs, hospitals and community venues throughout the summer and into the autumn. ",
+                "tag": "p"
+            },
+            {
+                "content": "The programme combined book borrowing and storytelling with sensory play, story-inspired den building and information about digital library services. Taking this activity into familiar and trusted spaces allowed the team to connect with families who might not otherwise have engaged with their local library. ",
+                "tag": "p"
+            },
+            {
+                "content": "Consistency was central to the programme\u2019s success. Regular visits from a recognisable member of library staff allowed children and families to build trust over time. This encouraged repeat participation and helped families feel more confident about attending outreach sessions and visiting library buildings.",
+                "tag": "p"
+            },
+            {
+                "content": "Feedback highlighted increased enthusiasm for reading, particularly among reluctant readers and people who had not previously used libraries. Families also developed a greater awareness of services such as Wirral\u2019s e-library and Home Reader service, while demand for the outreach programme to continue was strong.",
+                "tag": "p"
+            },
+            {
+                "content": "The project has helped strengthen partnerships with Family Hubs, parks services and community organisations. It has also informed the development of the library service\u2019s new Early Years Engagement role and created a sustainable model for reaching communities beyond traditional library settings.",
+                "tag": "p"
+            },
+            {
+                "content": "Removing barriers to library participation in Cornwall",
+                "tag": "h2"
+            },
+            {
+                "content": "Cornwall Libraries focused its funding on reaching families during the six-week summer holiday. Working with Active Cornwall, the service funded visits from a mobile library to free holiday programmes in areas experiencing some of the county\u2019s highest levels of deprivation. These programmes were available to families receiving benefits-related free school meals.",
+                "tag": "p"
+            },
+            {
+                "content": "Transport can be a significant barrier for families in rural areas, particularly where public transport is limited or irregular. Bringing the mobile library directly to holiday activities allowed children to join the library, register for the reading challenge, and borrow and return books without needing to make a separate journey.",
+                "tag": "p"
+            },
+            {
+                "content": "Across 24 visits to approximately 12 locations, the mobile library welcomed 423 visitors. A total of 153 children joined the reading challenge and 355 books were borrowed.",
+                "tag": "p"
+            },
+            {
+                "content": "The remaining funding is extending the partnership with Active Cornwall, providing a free book and access to library services for every child attending Christmas 2026 holiday programmes in two of Cornwall\u2019s most deprived areas.",
+                "tag": "p"
+            },
+            {
+                "content": "Routes into reading that last",
+                "tag": "h2"
+            },
+            {
+                "content": "Although the three projects took different forms, each succeeded by making library engagement easier, more visible and more welcoming. ",
+                "tag": "p"
+            },
+            {
+                "content": "The funding enabled services to work with trusted partners, take activity into community settings and create memorable experiences that changed how families saw their local library. It also supported longer-term change, from new memberships and strengthened partnerships to sustainable outreach models and new library roles. ",
+                "tag": "p"
+            },
+            {
+                "content": "Together, the projects show how locally led investment can do more than support a single event or activity. It can create lasting routes into reading and help libraries build relationships with communities long after the initial funding has been spent.",
+                "tag": "p"
+            },
+            {
+                "content": "This initiative is supported by UK Government funding as part of the National Year of Reading 2026 programme.",
+                "tag": "p"
+            }
+        ],
+        "link": "https://dcmslibraries.blog.gov.uk/2026/12/21/taking-libraries-into-the-heart-of-communities-during-the-national-year-of-reading/",
+        "blog": "DCMS Libraries",
+        "blog_link": "https://dcmslibraries.blog.gov.uk",
+        "description": "The National Year of Reading 2026 is a campaign to address the steep decline in reading amongst children, young people and adults. As part of the campaign, The Reading Agency was appointed to deliver and support public library engagement.\u00a0 This \u2026"
+    },
+    {
+        "title": "From cartel crackdowns to agentic AI: how we\u2019re closing out 2026",
+        "authors": [
+            "Sarah Cardell"
+        ],
+        "posted_on": "2026-12-21T12:34:17",
+        "categories": [
+            "CMA Digital",
+            "Competition Act 1998 and cartels",
+            "Consumer protection",
+            "Markets",
+            "Mergers"
+        ],
+        "content": [
+            {
+                "content": "As the out-of-office replies start to roll in and many wind down for a festive break, the last month or so at the Competition and Markets Authority (CMA) has been anything but quiet. Capping off a busy year full of change and impact, I believe the breadth of our activity in recent weeks really encapsulates the scale and ambition of our strategy overall.",
+                "tag": "p"
+            },
+            {
+                "content": "From mergers and competition enforcement to a drumbeat of consumer cases and some of our most complex markets work to date, we are ending the year with a bang \u2013 and setting the tone for what\u2019s to come in 2027. Because whether it\u2019s a public procurement contract, dental work, an AI agent or booking some winter sun, people across the UK deserve to have real choice in the decisions they make every day. Here\u2019s where we\u2019ve been focusing our efforts as 2026 draws to a close.",
+                "tag": "p"
+            },
+            {
+                "content": "Busting the bid riggers",
+                "tag": "h2"
+            },
+            {
+                "content": "When a school needs a new roof or a hospital needs repairs, we as taxpayers should be able to trust that construction firms will compete fairly for the contract. Unfortunately, this doesn\u2019t always happen \u2013 the good news is we are getting better at uncovering suspicious bids.",
+                "tag": "p"
+            },
+            {
+                "content": "In our most recent enforcement case, the CMA provisionally found that 13 contractors and building surveyors broke the law by forming an illegal cartel and rigging construction bids. We provisionally estimate that more than 1,100 tenders for building work were affected, including at schools, hospitals and care homes.",
+                "tag": "p"
+            },
+            {
+                "content": "When companies rig bids, it can result in inflated prices, lower quality work, and less pressure to innovate. Ultimately, this type of illegal activity risks diverting taxpayer money for essential services into the pockets of colluding firms. As we wrote in September in a report about the real costs of rigged bids, better access to tender data can help us spot suspicious patterns and stop collusion early.",
+                "tag": "p"
+            },
+            {
+                "content": "It\u2019s not only the public sector at risk. In November we fined 3 major fragrance firms \u00a385 million after they admitted breaking competition law. These companies supply fragrances for a host of everyday products from laundry detergent to perfume. When firms coordinate commercial strategies instead of competing, this can raise the cost of doing business and ultimately feed through to higher prices for consumers.",
+                "tag": "p"
+            },
+            {
+                "content": "Keeping an eye on agentic AI",
+                "tag": "h2"
+            },
+            {
+                "content": "One of the benefits of having a wide range of competition tools at our disposal is the ability to act quickly and flexibly as our context evolves. This has proven particularly important in a year when technologies including AI have accelerated at pace. In December we leveraged our competition powers to impose interim measures requiring Meta to keep WhatsApp open to rival AI agents while we investigate whether it has broken the law.",
+                "tag": "p"
+            },
+            {
+                "content": "Meta has already put changes to its commercial terms on hold after the CMA launched an investigation over concerns about how it could use content from news publishers and other businesses, including for its AI features.",
+                "tag": "p"
+            },
+            {
+                "content": "More broadly, we have been thinking deeply about the ways agentic AI represents a transformational shift \u2014 from tools that help us make decisions to agents acting on our behalf. By helping people navigate increasingly complex markets, secure better deals and reduce time and effort, these technologies could make markets work better for millions of people. But we are also acutely alive to the risks. So, we will continue to closely scrutinise the rollout of agentic products in the UK and will not hesitate to act to protect consumers where we have concerns.",
+                "tag": "p"
+            },
+            {
+                "content": "Making the full price clear upfront",
+                "tag": "h2"
+            },
+            {
+                "content": "As we think about how we protect consumers from harm, our work has had to move into dynamic and novel areas such as AI. But we haven\u2019t lost sight of the staples under our consumer protection regime. Whether you\u2019re buying a concert ticket or booking a holiday, when people see a price, they should expect to pay that price. Adding compulsory charges later \u2014 known as drip pricing \u2014 makes it harder to compare deals.",
+                "tag": "p"
+            },
+            {
+                "content": "We have carried on our work against unfair pricing practices in recent months. We provisionally found that viagogo added mandatory fees later in the checkout process, and we opened investigations into Bannatyne Health Club, Secret Escapes and Caledonian Travel. Even if unexpected charges are relatively small, they matter \u2014 for people\u2019s household budgets, for their sense of fairness, and for the vast majority of fair-dealing businesses who should feel confident they are operating on a level playing-field.",
+                "tag": "p"
+            },
+            {
+                "content": "What we found in dentistry and road fuel",
+                "tag": "h2"
+            },
+            {
+                "content": "In some markets, people have too few realistic alternatives. 2 of our recent market studies have revealed just how stark this can be. Our study into the \u00a38 billion private dentistry market found that patients face significant affordability pressures, difficulties comparing prices and providers, and shortages of dentists. We are proposing reforms to improve transparency, strengthen consumer protections and make essential dental care more affordable.",
+                "tag": "p"
+            },
+            {
+                "content": "At the pump, our latest road fuel report found that retailers tend to charge more where they face less local competition. If you\u2019re driving over Christmas, it\u2019s worth checking a fuel price comparison app or map before you set off. I\u2019m pleased that off the back of the significant publicity this announcement received, Google searches for fuel prices jumped by 5000%, suggesting many more people will start to benefit from the savings you can get if you shop around. Our analysis suggests that some drivers who regularly fill up at expensive forecourts could save around \u00a3200 a year on petrol by switching to a cheaper one nearby.",
+                "tag": "p"
+            },
+            {
+                "content": "Why we blocked a broadband merger",
+                "tag": "h2"
+            },
+            {
+                "content": "The last couple of weeks have also seen a flurry of activity in our mergers regime. Last week, an independent CMA inquiry group blocked nexfibre\u2019s proposed acquisition of Substantial, which includes Netomnia. The group found that the deal would substantially reduce competition between networks supplying broadband providers, particularly in parts of the Midlands and northern England. That could have meant higher bills, worse service and less choice.",
+                "tag": "p"
+            },
+            {
+                "content": "Reliable, affordable broadband is essential for households and businesses. Cases such as this highlight how competition plays a vital role in delivering better prices and services for people across the UK.",
+                "tag": "p"
+            },
+            {
+                "content": "Looking ahead to 2027",
+                "tag": "h2"
+            },
+            {
+                "content": "The breadth of activity in the final months of the year demonstrates what\u2019s at stake when competition doesn\u2019t work well. In 2027, we\u2019ll keep focusing on the areas where we can have a real impact and implement our strategy of promoting competition and protecting consumers with a clear end goal: to drive economic growth and improve household prosperity. We\u2019ll go into more detail about this in our 2027 to 2028 Annual Plan, which we\u2019ll be publishing soon.",
+                "tag": "p"
+            },
+            {
+                "content": "We also welcome the government's commitment to strong competition and an independent CMA, as reiterated in its 10-year plan. Strong competition is essential for UK businesses to innovate, grow and compete, including in fast-moving markets like AI. We look forward to working with government as it develops the revised strategic steer.",
+                "tag": "p"
+            },
+            {
+                "content": "I\u2019d like to thank everyone across the CMA for their hard work this year, and all those who have shared evidence, responded to a consultation or told us how a market works for them. The Christmas break is often a welcome opportunity to pause, but that doesn\u2019t mean we\u2019re slowing down. We plan to keep up this considerable momentum heading into the New Year.",
+                "tag": "p"
+            }
+        ],
+        "link": "https://competitionandmarkets.blog.gov.uk/2026/12/21/from-cartel-crackdowns-to-agentic-ai-how-were-closing-out-2026/",
+        "blog": "Competition and Markets Authority",
+        "blog_link": "https://competitionandmarkets.blog.gov.uk",
+        "description": "From mergers and competition enforcement to a drumbeat of consumer cases and some of our most complex markets work to date, we are ending the year with a bang."
+    },
+    {
+        "title": "Delivering for nature and for people: looking back on 2026",
+        "authors": [
+            "Neil Hornby"
+        ],
+        "posted_on": "2026-12-21T11:48:43",
+        "categories": [
+            "Coast and access",
+            "Connecting People with Nature",
+            "Development",
+            "Farming",
+            "Green Infrastructure",
+            "Growth",
+            "Licensing",
+            "National Nature Reserve",
+            "Nature Recovery",
+            "Planning",
+            "Species recovery"
+        ],
+        "content": [
+            {
+                "content": "By Neil Hornby, Natural England CEO",
+                "tag": "p"
+            },
+            {
+                "content": "Natural England CEO Neil Hornby looks back on 2026: planning advice, wildlife licensing, nature recovery, farming support and access to nature.",
+                "tag": "p"
+            },
+            {
+                "content": "When I started at Natural England in October, I said I wanted Natural England to be ambitious for nature and straightforward in how we work. \u00a0Since then, I've seen first-hand the dedication and expertise our colleagues and partners bring to restoring nature and supporting growth, health and security. I\u2019ve also been struck by their commitment to changing how we work, improving the service we provide to our customers and looking for innovative and pragmatic ways to solve the challenges we face.",
+                "tag": "p"
+            },
+            {
+                "content": "As 2026 draws to a close, I want to reflect on what Natural England colleagues have made possible this year.",
+                "tag": "p"
+            },
+            {
+                "content": "We\u2019re helping to build homes and infrastructure while protecting nature",
+                "tag": "p"
+            },
+            {
+                "content": "One thing that's struck me is the determination of our teams to find practical solutions. Protecting nature and enabling development shouldn't be competing ambitions. Our job is to help deliver both.",
+                "tag": "p"
+            },
+            {
+                "content": "This year, we've made our planning advice faster despite growing demand. We responded to planning consultations in under 9 days on average, with nearly 95% answered within 21 days or an agreed deadline, up from 89% the previous year. That's despite handling around 31,000 cases annually, with demand rising 37% over the past decade.",
+                "tag": "p"
+            },
+            {
+                "content": "We've also streamlined routine casework, recording 7,700 fewer hours spent on medium-risk planning cases over six months. That means quicker answers for developers and more time for our specialists to focus on complex environmental challenges.",
+                "tag": "p"
+            },
+            {
+                "content": "Of the tens of thousands of planning applications we're consulted on each year, 99% result in Natural England and developers finding a way for development to proceed while protecting nature.",
+                "tag": "p"
+            },
+            {
+                "content": "One particularly exciting development has been England's first Environmental Delivery Plan in Norfolk. The proposed plan could help unlock up to 15,780 new homes, while securing more than \u00a330 million to restore rivers, wetlands and wildlife habitats. This builds on the success of our District Level Licensing scheme for great crested newts which has enabled more than 54,000 new homes to be built. These are both a great example of how strategic approaches can support housing growth while delivering lasting improvements for nature.",
+                "tag": "p"
+            },
+            {
+                "content": "This year we were also appointed as the Lead Environmental Regulator for the Lower Thames Crossing, one of the UK\u2019s largest infrastructure projects. As Lead Regulator we\u2019ve managed to streamline processes so that consultations that used to take twenty days now take just two days. As Lead Regulator we\u2019ve also helped deliver England's fastest Development Consent Order changes to date. For developers, that means quicker answers, greater certainty and fewer unnecessary delays. For our specialists, it means more time to focus on the developments where their expertise can make the biggest difference for nature.",
+                "tag": "p"
+            },
+            {
+                "content": "We\u2019ve made it simpler and faster to work with us",
+                "tag": "p"
+            },
+            {
+                "content": "I want it to be easy for our customers to deal with us, and I'm pleased that we\u2019ve made \u00a0progress in this space this year. For example, we\u2019ve simplified how survey licences are renewed, which has meant that we are now processing 99.85% of survey licenses on time. In addition, we have moved 14 types of wildlife licence online, saving customers an average of 35 minutes per application. We\u2019ve also expanded our Earned Recognition schemes including for badgers and bats and this is already saving customers around 1,800 working days a year.",
+                "tag": "p"
+            },
+            {
+                "content": "And through our Earned Autonomy pilot, we've issued 20 simplified permissions covering 467 protected wildlife sites, reducing paperwork so conservation organisations can spend more time restoring nature.",
+                "tag": "p"
+            },
+            {
+                "content": "These changes might sound technical, but their impact is straightforward, meaning quicker answers and greater certainty for our customers and more time for our experts to focus where their knowledge makes the biggest difference.",
+                "tag": "p"
+            },
+            {
+                "content": "We\u2019re recovering nature at scale",
+                "tag": "p"
+            },
+            {
+                "content": "Alongside making our services simpler, we have also been busy making a difference \u00a0for nature itself.",
+                "tag": "p"
+            },
+            {
+                "content": "This year, we've declared five new National Nature Reserves, bringing us to 17 reserves declared through the King's Series, against our ambition of 25 new or expanded reserves by 2028. Our newest reserve in the North Chilterns, opened only last week, will protect and connect 1,915 hectares of precious chalk landscape, helping create bigger, better and more connected spaces for wildlife while providing greater access to nature to over 750,000 people in the local area.",
+                "tag": "p"
+            },
+            {
+                "content": "We are also investing a record \u00a360 million over the next three years through our Species Recovery Programme, supporting 130 projects that will help support and recover 364 threatened species. And earlier this year, we issued licences enabling beavers to be released into the wild in Somerset and Cornwall, another exciting step towards restoring natural processes in our landscapes.",
+                "tag": "p"
+            },
+            {
+                "content": "We're working with farmers and land managers to support food security",
+                "tag": "p"
+            },
+            {
+                "content": "Nature recovery and productive farming must go hand in hand. Healthy soils, clean water and thriving wildlife are essential to the long-term resilience of our food system. That's why we're working with farmers and land managers across England to support their businesses and make nature-friendly farming part of everyday agricultural practice.",
+                "tag": "p"
+            },
+            {
+                "content": "Our support is making a difference right across the country. Higher Level Environmental Stewardship and Higher Tier Countryside Stewardship agreements supported by Natural England now cover more than 1.6 million hectares of England. Since the new Countryside Stewardship Higher Tier scheme launched in September 2025, we've supported around 600 new agreements, helping farmers protect and restore important wildlife habitats and landscapes.",
+                "tag": "p"
+            },
+            {
+                "content": "We're also providing practical advice and helping farmers invest in environmental improvements. In 2026, our Catchment Sensitive Farming advisers have undertaken 4,823 engagements with farmers, helping them tackle pollution, improve soil health and adopt more sustainable practices. We've also supported 2,300 Countryside Stewardship Capital Grants worth around \u00a345 million, helping farmers invest in measures to protect soil and water quality.",
+                "tag": "p"
+            },
+            {
+                "content": "This is how practical advice, investment and evidence can support farm businesses and help farmers protect the natural resources on which food production depends, while giving wildlife more opportunities to thrive.",
+                "tag": "p"
+            },
+            {
+                "content": "We\u2019re connecting people more people with nature",
+                "tag": "p"
+            },
+            {
+                "content": "I've always believed nature should be for everyone. Whether it's a walk along the coast or time in a local park, access to nature can make an enormous difference to our lives.",
+                "tag": "p"
+            },
+            {
+                "content": "This year we opened another 250 miles of the King Charles III England Coast Path for people to explore. More than 82.5% of the 2,700-mile route is now complete. And in March we launched the 190-mile Coast to Coast Path, England's newest National Trail which is already boosting the local economy through an increase in tourism to the Lake District, Yorkshire Dales and the North York Moors.",
+                "tag": "p"
+            },
+            {
+                "content": "Closer to home, our work with partners on the Nature Towns and Cities programme has helped secure \u00a315.4 million for 19 towns and cities, reaching communities totalling 11.2 million people. More than 10,000 schools have signed up to the National Education Nature Park, helping young people build a stronger connection with the natural world.",
+                "tag": "p"
+            },
+            {
+                "content": "We\u2019re also making huge strides forwards in harnessing nature to improve public health. Our cross-government Green Social Prescribing programme supported more than 8,300 people experiencing mental health difficulties, with participants reporting improvements in anxiety and depression.",
+                "tag": "p"
+            },
+            {
+                "content": "Just last month we announced a new partnership with the Department for Work and Pensions (DWP) to help people build skills, improve wellbeing and move towards employment. For example, in Sunderland, young people referred through local Job centres and Youth Hubs will take part in a six-week programme of outdoor practical skill development on Natural England sites designed to build confidence and develop skills which increase employability.",
+                "tag": "p"
+            },
+            {
+                "content": "Looking ahead to 2027",
+                "tag": "p"
+            },
+            {
+                "content": "There's no shortage of challenges ahead. Nature is still in decline, communities need homes and infrastructure, and farmers and businesses need confidence to invest in a more sustainable future.",
+                "tag": "p"
+            },
+            {
+                "content": "There is also more we need to do in Natural England to continue reforming how we work to deliver our ambitions for nature recovery and to improve the service our customers receive. But what I've seen since joining Natural England gives me real confidence. We have extraordinary expertise, committed colleagues and partners, and a determination to find practical solutions that work for people and nature.",
+                "tag": "p"
+            },
+            {
+                "content": "My ambition for 2027 is to build on that progress: recovering nature at greater scale, making it easier for people to work with us, and showing that a thriving natural environment is the foundation of a thriving country.",
+                "tag": "p"
+            },
+            {
+                "content": "Thank you to everyone who has helped make this progress possible.",
+                "tag": "p"
+            }
+        ],
+        "link": "https://naturalengland.blog.gov.uk/2026/12/21/delivering-for-nature-and-for-people-looking-back-on-2026/",
+        "blog": "Natural England",
+        "blog_link": "https://naturalengland.blog.gov.uk",
+        "description": "Natural England CEO Neil Hornby looks back on 2026: planning advice, wildlife licensing, nature recovery, farming support and access to nature."
+    },
+    {
         "title": "News coverage: progress towards the Prime Minister\u2019s rough sleeping Christmas pledge",
         "authors": [
             "mhclgpress"
